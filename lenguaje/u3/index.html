@@ -2184,6 +2184,632 @@ const units = [
         ]
       },
       {
+        "title": "Preparación prueba de síntesis (9 dic)",
+        "goal": "Practica las preguntas de la U3 según la tabla de especificación: comprensión de un texto argumentativo, su estructura y la producción de tu propio texto.",
+        "steps": [
+          {
+            "title": "Cómo será la prueba (U3: 21 puntos)",
+            "text": [
+              "Comprensión lectora (6 puntos, selección única): información explícita, hecho y opinión, y causa y consecuencia. Son 2 preguntas de cada tipo.",
+              "Estructura del texto argumentativo (4 puntos): tesis, argumento, introducción, desarrollo, conclusión y tema polémico. Producción de un texto argumentativo (11 puntos): es la parte que más vale de toda la prueba."
+            ],
+            "flow": [
+              "Leer",
+              "→ comprender",
+              "→ reconocer estructura",
+              "→ escribir"
+            ]
+          },
+          {
+            "title": "Tres preguntas de comprensión",
+            "text": [
+              "Información explícita: la respuesta está escrita tal cual en el texto. Búscala y compárala palabra por palabra.",
+              "Hecho u opinión: el hecho se puede comprobar; la opinión es un juicio de quien escribe. Causa y consecuencia: la causa explica por qué ocurre algo; busca conectores como «porque», «ya que», «como», «por eso», «por lo tanto»."
+            ],
+            "flow": [
+              "Explícita: está escrito",
+              "Hecho: se comprueba",
+              "Causa → consecuencia"
+            ]
+          },
+          {
+            "title": "Conectores (aparecen mucho en el cuestionario de la profesora)",
+            "text": [
+              "Causales: introducen la razón o causa. Ejemplos: porque, ya que, dado que, puesto que, debido a que.",
+              "Ordinales: ordenan los argumentos: en primer lugar, en segundo lugar, además, finalmente. Conclusivos: cierran o sacan una conclusión: en conclusión, en síntesis, por lo tanto, por consiguiente, así pues, en definitiva. Ojo: «por lo tanto» es conclusivo, no causal."
+            ],
+            "flow": [
+              "Causa: porque / ya que",
+              "Orden: en primer lugar…",
+              "Cierre: en conclusión / por lo tanto"
+            ]
+          },
+          {
+            "title": "Pauta para escribir tu texto (planificación de la profesora)",
+            "text": [
+              "Título: contiene la idea principal y la tesis, escrito como afirmación. Introducción: presenta el tema con información objetiva y explica por qué es polémico (hay opiniones opuestas, tiene impacto, divide a la sociedad y no tiene una solución única).",
+              "Desarrollo: la tesis clara, como afirmación, y dos argumentos que la sostengan. Conclusión: empieza con un conector conclusivo (en conclusión, en síntesis, por lo tanto), reafirma la tesis con otras palabras y resume los argumentos."
+            ],
+            "flow": [
+              "Título",
+              "→ Introducción",
+              "→ Desarrollo (tesis + 2 argumentos)",
+              "→ Conclusión"
+            ]
+          }
+        ],
+        "worked": {
+          "prompt": "Tema polémico: «¿Debe haber tareas para la casa?». ¿Cómo se arma el esqueleto del texto?",
+          "steps": [
+            "Título como afirmación: «Las tareas para la casa ayudan a aprender».",
+            "Introducción: qué son las tareas y por qué hay opiniones divididas entre familias, estudiantes y profesores.",
+            "Desarrollo: tesis + argumento 1 (practicar fija lo aprendido) + argumento 2 (forma hábitos de estudio), cada uno con un ejemplo o dato.",
+            "Conclusión: «En síntesis, …» + la tesis con otras palabras + resumen de los dos argumentos."
+          ],
+          "result": "Con este esqueleto cubres todo lo que la pauta pide antes de empezar a redactar."
+        },
+        "intro": "Elige una parte de la prueba para ver qué se evalúa.",
+        "visual": {
+          "kind": "scenes",
+          "choices": [
+            [
+              "Comprensión",
+              [
+                "Texto leído",
+                "→",
+                "Explícito · hecho/opinión · causa"
+              ],
+              "6 preguntas de selección única (6 puntos)."
+            ],
+            [
+              "Estructura",
+              [
+                "Texto argumentativo",
+                "→",
+                "Tesis · argumento · partes · tema polémico"
+              ],
+              "4 preguntas de selección única (4 puntos)."
+            ],
+            [
+              "Producción",
+              [
+                "Tu texto",
+                "→",
+                "Título · introducción · desarrollo · conclusión"
+              ],
+              "1 texto argumentativo propio (11 puntos)."
+            ]
+          ]
+        },
+        "exercises": [
+          {
+            "id": "l3-sint-1",
+            "title": "Información explícita",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "Según el texto, ¿qué porcentaje de estudiantes dice que ahora juega o conversa más en el patio?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "El 32 %",
+                      "El 50 %",
+                      "El 68 %",
+                      "No lo dice"
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca la cifra exacta en el segundo argumento.",
+                "why": "El texto lo dice literalmente: «el 68 % de los estudiantes dice que ahora juega o conversa más en el patio».",
+                "pasosSolucion": [
+                  "Ubica la palabra «encuesta» en el texto.",
+                  "Copia la cifra que aparece junto a ella."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-2",
+            "title": "Información explícita",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "Según la autora, ¿qué cambio ocurrió desde marzo?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Se alargaron los recreos.",
+                      "Se prohibió usar celulares en los recreos.",
+                      "Se cerró la inspectoría.",
+                      "Se creó el centro de alumnos."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "La respuesta está en la primera oración.",
+                "why": "La primera oración dice que el colegio prohíbe usar celulares en los recreos desde marzo.",
+                "pasosSolucion": [
+                  "Lee la primera oración del texto.",
+                  "Descarta las opciones que no aparecen escritas."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-3",
+            "title": "Hecho u opinión",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Cuál de estas afirmaciones del texto es una opinión?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Desde marzo, el colegio prohíbe usar celulares en los recreos.",
+                      "El 68 % dice que ahora juega o conversa más.",
+                      "Los recreos sin celular son lo mejor que nos ha pasado.",
+                      "Existe la inspectoría."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca un juicio de valor que no se puede comprobar.",
+                "why": "«Lo mejor que nos ha pasado» es una valoración personal de la autora; las otras se pueden verificar.",
+                "pasosSolucion": [
+                  "Pregúntate de cada opción: ¿cómo lo compruebo?",
+                  "La que depende de quién lo dice es la opinión."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-4",
+            "title": "Hecho u opinión",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Cuál de estas afirmaciones es un hecho?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Recuperar el recreo vale más que las redes sociales.",
+                      "La medida es lo mejor que nos ha pasado.",
+                      "Desde marzo el colegio prohíbe los celulares en los recreos.",
+                      "Los que reclaman están equivocados."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca algo que se pueda comprobar con un reglamento o una fecha.",
+                "why": "La prohibición desde marzo se puede comprobar en el reglamento del colegio.",
+                "pasosSolucion": [
+                  "Descarta las opciones con palabras valorativas («vale más», «lo mejor», «equivocados»).",
+                  "Elige la que se puede verificar."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-5",
+            "title": "Causa y consecuencia",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "Según la autora, ¿por qué los estudiantes llegan más descansados a clases?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Porque los recreos son más largos.",
+                      "Porque ya no están pendientes de la pantalla.",
+                      "Porque juegan más fútbol.",
+                      "Porque hay menos clases."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Busca el conector «como» en el segundo argumento.",
+                "why": "«Como ya no estamos pendientes de la pantalla» es la causa; «llegamos a clases más descansados» es la consecuencia.",
+                "pasosSolucion": [
+                  "Encuentra la oración que habla de llegar descansados.",
+                  "Identifica qué parte explica el porqué."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-6",
+            "title": "Causa y consecuencia",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Qué consecuencia tuvo la medida según la encuesta?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Más estudiantes juegan o conversan en el patio.",
+                      "Aumentaron las emergencias.",
+                      "Se perdieron celulares.",
+                      "Bajaron las notas."
+                    ],
+                    "answer": 0
+                  }
+                ],
+                "hint": "La consecuencia aparece junto al dato de la encuesta.",
+                "why": "La encuesta muestra que, tras la medida, la mayoría juega o conversa más en el patio.",
+                "pasosSolucion": [
+                  "Ubica la causa: la prohibición.",
+                  "Busca el efecto que el texto le atribuye."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-7",
+            "title": "Tesis",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Cuál es la tesis del texto?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Los celulares sirven para emergencias.",
+                      "Los recreos sin celular son una buena medida para los estudiantes.",
+                      "El centro de alumnos hizo una encuesta.",
+                      "Muchos compañeros reclaman."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "La tesis es la postura que la autora defiende en todo el texto.",
+                "why": "Todo el texto defiende que la prohibición es positiva; esa es la tesis.",
+                "pasosSolucion": [
+                  "Pregúntate: ¿qué quiere convencer la autora?",
+                  "Comprueba que los argumentos apoyen esa idea."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-8",
+            "title": "Argumento",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Cuál de estas ideas es un argumento que sostiene la tesis?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Muchos compañeros reclaman.",
+                      "Desde marzo existe la medida.",
+                      "Ahora los estudiantes conversan y juegan más en el patio.",
+                      "En conclusión, recuperar el recreo vale más."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Un argumento es una razón a favor de la tesis.",
+                "why": "Conversar y jugar más es una razón que apoya que la medida es buena.",
+                "pasosSolucion": [
+                  "Descarta lo que solo presenta el tema o cierra el texto.",
+                  "Elige la razón que apoya la postura."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-9",
+            "title": "Partes del texto",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "La oración «En conclusión, recuperar el recreo vale más que unos minutos de redes sociales» corresponde a:",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "La introducción",
+                      "El desarrollo",
+                      "La conclusión",
+                      "El título"
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Fíjate en el conector con que empieza.",
+                "why": "Empieza con un conector conclusivo y reafirma la tesis: es la conclusión.",
+                "pasosSolucion": [
+                  "Busca el conector inicial.",
+                  "Relaciónalo con la parte del texto que cierra."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-10",
+            "title": "Tema polémico",
+            "excerpt": "«Los recreos sin celular» (columna de una estudiante). Desde marzo, nuestro colegio prohíbe usar celulares en los recreos. Muchos compañeros reclaman y otros aplauden la medida, porque el tema divide al curso. En mi opinión, los recreos sin celular son lo mejor que nos ha pasado. En primer lugar, volvimos a conversar: según la encuesta del centro de alumnos, el 68 % de los estudiantes dice que ahora juega o conversa más en el patio. En segundo lugar, como ya no estamos pendientes de la pantalla, llegamos a clases más descansados. Algunos dicen que el celular es necesario para avisar emergencias, pero para eso existe la inspectoría. En conclusión, recuperar el recreo vale más que unos minutos de redes sociales.",
+            "prompt": "¿Por qué el uso del celular en los recreos es un tema polémico?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Porque tiene una sola respuesta correcta.",
+                      "Porque hay opiniones opuestas y divide al curso.",
+                      "Porque es un tema científico.",
+                      "Porque nadie opina sobre él."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Recuerda los criterios de tema polémico de la pauta.",
+                "why": "Es polémico porque genera opiniones opuestas, divide al curso y no tiene una solución única.",
+                "pasosSolucion": [
+                  "Repasa los criterios: opiniones opuestas, impacto, división y sin solución única.",
+                  "Busca en el texto la frase que lo muestra."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c1",
+            "title": "Conector causal",
+            "excerpt": "",
+            "prompt": "«Suspendieron la clase de educación física ____ el gimnasio se inundó.»",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "por lo tanto",
+                      "porque",
+                      "en segundo lugar",
+                      "en síntesis"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Lo que sigue al espacio explica el porqué.",
+                "why": "«Porque» introduce la causa (el gimnasio inundado).",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c2",
+            "title": "Conector causal",
+            "excerpt": "",
+            "prompt": "«La feria se llenó de público, ____ la entrada era gratuita.»",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "en conclusión",
+                      "en primer lugar",
+                      "dado que",
+                      "sin embargo"
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca el que introduce una causa.",
+                "why": "«Dado que» presenta la razón por la que se llenó.",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c3",
+            "title": "Conector ordinal",
+            "excerpt": "",
+            "prompt": "«En primer lugar, el reciclaje reduce basura. ____, enseña hábitos responsables.»",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "En segundo lugar",
+                      "Por lo tanto",
+                      "Ya que",
+                      "En resumen"
+                    ],
+                    "answer": 0
+                  }
+                ],
+                "hint": "Está enumerando argumentos.",
+                "why": "Tras «En primer lugar» viene «En segundo lugar»: ordena los argumentos.",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c4",
+            "title": "Conector ordinal",
+            "excerpt": "",
+            "prompt": "¿Qué conector sirve para presentar el ÚLTIMO argumento de una lista?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Debido a que",
+                      "Finalmente",
+                      "Puesto que",
+                      "Por el contrario"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Piensa en orden: primero, luego, …",
+                "why": "«Finalmente» (o «por último») cierra la enumeración.",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c5",
+            "title": "Conector conclusivo",
+            "excerpt": "",
+            "prompt": "«Las áreas verdes bajan el calor y reducen el ruido; ____, debemos cuidarlas.»",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "porque",
+                      "en primer lugar",
+                      "por lo tanto",
+                      "mientras"
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Lo que sigue es la conclusión que se saca de lo anterior.",
+                "why": "«Por lo tanto» introduce la consecuencia o conclusión.",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-c6",
+            "title": "Conector conclusivo",
+            "excerpt": "",
+            "prompt": "¿Con cuál conector conviene empezar la conclusión de tu texto argumentativo?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "En conclusión",
+                      "Ya que",
+                      "En segundo lugar",
+                      "Además"
+                    ],
+                    "answer": 0
+                  }
+                ],
+                "hint": "Recuerda la pauta de la profesora.",
+                "why": "La conclusión parte con un conector conclusivo: en conclusión, en síntesis, en definitiva, así pues, por consiguiente.",
+                "pasosSolucion": [
+                  "Lee la oración completa con el espacio en blanco.",
+                  "Pregúntate qué relación hay entre las dos ideas: causa, orden o cierre.",
+                  "Elige el conector de ese tipo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-sint-11",
+            "title": "Producción: tu texto argumentativo",
+            "excerpt": "",
+            "prompt": "Elige un tema polémico (por ejemplo: uniforme escolar obligatorio, celulares en clases, tareas para la casa) y escribe un texto argumentativo con título, introducción, desarrollo y conclusión.",
+            "reference": "",
+            "cases": [
+              {
+                "kind": "written",
+                "label": "",
+                "fields": [],
+                "hint": "Sigue la pauta de la profesora: título como afirmación, introducción con el tema y por qué es polémico, tesis y dos argumentos, y conclusión con conector.",
+                "rubric": "Mi texto tiene título con la tesis; la introducción presenta el tema y explica por qué es polémico; el desarrollo tiene la tesis como afirmación y dos argumentos con ejemplo o dato; la conclusión empieza con un conector conclusivo, reafirma la tesis con otras palabras y resume los argumentos; usé conectores y revisé ortografía.",
+                "why": "Un buen texto cumple los cuatro bloques de la pauta y usa conectores (en primer lugar, además, por otra parte, en conclusión). Esta parte vale 11 puntos: revisa cada punto de la pauta antes de entregar.",
+                "pasosSolucion": [
+                  "Elige el tema y escribe tu tesis en una oración.",
+                  "Anota dos argumentos con un ejemplo o dato cada uno.",
+                  "Redacta la introducción, el desarrollo y la conclusión.",
+                  "Revisa con la rúbrica que no falte ningún elemento."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Autoevaluación",
         "recap": true,
         "goal": "Cierra la unidad con un repaso de verdadero o falso.",
@@ -2324,6 +2950,99 @@ const units = [
                 "pasosSolucion": [
                   "Distingue el tema del texto, que es el asunto, de lo que el autor afirma sobre él.",
                   "Identifica qué parte buscan sostener las razones y ejemplos. Esa es la postura central del texto."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-aplicacion-1",
+            "title": "Distinguir una pista de una hipótesis",
+            "excerpt": "Al abrir la biblioteca, Inés encontró agua bajo la ventana y una huella de barro junto a la puerta. La ventana estaba cerrada. «Tal vez alguien entró por la puerta con los zapatos mojados», pensó.",
+            "prompt": "¿Cuál es la hipótesis de Inés?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Había agua bajo la ventana.",
+                      "La ventana estaba cerrada.",
+                      "Alguien pudo entrar por la puerta con los zapatos mojados.",
+                      "Había una huella de barro junto a la puerta."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca la explicación que aún necesita comprobarse.",
+                "why": "La entrada de una persona es una explicación provisional. El agua, la huella y la ventana cerrada son datos observados.",
+                "pasosSolucion": [
+                  "Subraya lo que Inés pudo ver directamente.",
+                  "Identifica la explicación que propone a partir de esos datos."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-aplicacion-2",
+            "title": "Elegir la evidencia más útil",
+            "excerpt": "La detective cree que alguien entró antes de las ocho por la puerta del patio. Un testigo dice que el ruido le pareció raro y el registro electrónico indica una apertura a las 7:42 en esa puerta.",
+            "prompt": "¿Qué dato respalda mejor la hipótesis y con qué límite?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "La opinión del testigo prueba quién entró.",
+                      "El registro confirma una apertura a esa hora, pero no identifica a nadie.",
+                      "El registro demuestra que todas las entradas del día ocurrieron por el patio.",
+                      "El comentario del testigo establece la hora exacta."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Distingue lo que permite concluir un registro de lo que queda abierto.",
+                "why": "El registro respalda el lugar y la hora. La identidad de quien abrió la puerta requiere evidencia adicional.",
+                "pasosSolucion": [
+                  "Relaciona las 7:42 y la puerta del patio con la hipótesis.",
+                  "Comprueba si el texto ofrece algún dato sobre la identidad."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l3-aplicacion-3",
+            "title": "Distinguir tesis y argumento",
+            "excerpt": "La biblioteca debería abrir durante el recreo largo. El mes pasado, 28 de 35 estudiantes encuestados dijeron que ese era el único horario en que podían usarla. Por eso conviene probar la medida durante un mes.",
+            "prompt": "¿Cuál es la tesis que el dato de la encuesta respalda?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "La biblioteca debería abrir durante el recreo largo.",
+                      "Se encuestó a 35 estudiantes.",
+                      "Veintiocho estudiantes tenían un horario disponible.",
+                      "La encuesta se hizo el mes pasado."
+                    ],
+                    "answer": 0
+                  }
+                ],
+                "hint": "Pregúntate qué quiere defender el autor.",
+                "why": "Abrir la biblioteca en el recreo es la propuesta. La encuesta aporta evidencia para justificarla.",
+                "pasosSolucion": [
+                  "Encuentra la oración que propone un cambio.",
+                  "Separa esa postura del dato que busca convencer al lector."
                 ]
               }
             ]

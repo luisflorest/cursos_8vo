@@ -2072,6 +2072,472 @@ const units = [
         ]
       },
       {
+        "title": "Preparación prueba de síntesis (9 dic)",
+        "goal": "Practica las preguntas de la U4 según la tabla de especificación: comprensión de un texto dramático, su estructura, los recursos cómicos y la virtualidad teatral.",
+        "steps": [
+          {
+            "title": "Cómo será la prueba (U4: 19 puntos)",
+            "text": [
+              "Comprensión lectora de un texto dramático (6 puntos, selección única entre 4 opciones): información explícita, hecho y opinión, y causa y consecuencia.",
+              "Estructura del texto dramático (4 puntos): fuerza protagonista y antagonista, conflicto, estructura externa y recursos cómicos. Análisis (9 puntos): 3 preguntas abiertas de desarrollo breve sobre el conflicto, la virtualidad teatral y la estructura externa."
+            ],
+            "flow": [
+              "Leer la escena",
+              "→ comprender",
+              "→ identificar",
+              "→ analizar"
+            ]
+          },
+          {
+            "title": "Recursos cómicos",
+            "text": [
+              "Son las técnicas que usa la comedia para hacer reír: exageración (agrandar un rasgo o situación), situación absurda o ridícula, malentendido o equívoco (un personaje entiende otra cosa), enredo (los problemas se encadenan), personaje tipo o caricatura (un defecto muy marcado), ironía y juegos de palabras, y humor físico (caídas, golpes, gestos).",
+              "En la prueba no basta con nombrarlo: hay que mostrar dónde aparece en el texto."
+            ],
+            "flow": [
+              "Exageración",
+              "Malentendido",
+              "Enredo",
+              "Personaje tipo",
+              "Ironía",
+              "Humor físico"
+            ]
+          },
+          {
+            "title": "Virtualidad teatral",
+            "text": [
+              "Es la característica del texto dramático de estar escrito para ser representado: aunque lo leamos, ya contiene todo lo necesario para llevarlo a un escenario.",
+              "Se nota sobre todo en las acotaciones (lugar, vestuario, gestos, sonidos, luces) y en que la historia avanza por el diálogo de los personajes, sin narrador."
+            ],
+            "flow": [
+              "Texto dramático",
+              "→ acotaciones + diálogo",
+              "→ se puede representar"
+            ]
+          }
+        ],
+        "worked": {
+          "prompt": "En el fragmento de la práctica, ¿dónde se ve la virtualidad teatral?",
+          "steps": [
+            "Busca las acotaciones: «Cocina de la casa de los Pérez», «delantal y un gorro de chef enorme», «Suena el timbre».",
+            "Explica qué le dicen al montaje: escenografía (cocina), vestuario (gorro), sonido (timbre) y gestos (se pone pálido).",
+            "Agrega que la acción avanza solo por el diálogo entre Marta y don Julio."
+          ],
+          "result": "Respuesta modelo: «El texto tiene virtualidad teatral porque sus acotaciones indican la escenografía, el vestuario, los sonidos y los gestos, y la historia avanza por el diálogo, así que está listo para representarse»."
+        },
+        "intro": "Elige una parte de la prueba para ver qué se evalúa.",
+        "visual": {
+          "kind": "scenes",
+          "choices": [
+            [
+              "Comprensión",
+              [
+                "Escena leída",
+                "→",
+                "Explícito · hecho/opinión · causa"
+              ],
+              "6 preguntas de selección única (6 puntos)."
+            ],
+            [
+              "Estructura",
+              [
+                "Texto dramático",
+                "→",
+                "Fuerzas · conflicto · actos y escenas · recursos cómicos"
+              ],
+              "4 preguntas de selección única (4 puntos)."
+            ],
+            [
+              "Análisis",
+              [
+                "Respuesta breve",
+                "→",
+                "Conflicto · virtualidad · estructura externa"
+              ],
+              "3 preguntas abiertas, 3 puntos cada una (9 puntos)."
+            ]
+          ]
+        },
+        "exercises": [
+          {
+            "id": "l4-sint-1",
+            "title": "Información explícita",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Para quién prepara la cena don Julio?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Para Marta",
+                      "Para los bomberos",
+                      "Para su jefe y la señora del jefe",
+                      "Para los vecinos"
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Búscalo en lo que responde don Julio.",
+                "why": "Don Julio dice: «Hoy preparo la cena para el jefe y su señora».",
+                "pasosSolucion": [
+                  "Ubica el parlamento de don Julio sobre la cena.",
+                  "Copia a quién nombra."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-2",
+            "title": "Información explícita",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Qué hace don Julio cuando suena el timbre?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Abre la puerta",
+                      "Esconde la olla en el refrigerador",
+                      "Llama a los bomberos",
+                      "Sale corriendo"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Está en la última acotación.",
+                "why": "La acotación final dice que se pone pálido y esconde la olla en el refrigerador.",
+                "pasosSolucion": [
+                  "Lee la última línea entre paréntesis.",
+                  "Identifica la acción de don Julio."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-3",
+            "title": "Hecho u opinión",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Cuál de estas frases expresa una opinión de un personaje?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Suena el timbre.",
+                      "Don Julio revuelve una olla.",
+                      "El horno es muy sensible.",
+                      "Marta entra a la cocina."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Busca una afirmación que depende de quien la dice.",
+                "why": "Que el horno sea «muy sensible» es la excusa y opinión de don Julio, no un hecho comprobado.",
+                "pasosSolucion": [
+                  "Separa las acciones que muestran las acotaciones (hechos) de lo que dicen los personajes.",
+                  "Elige el juicio personal."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-4",
+            "title": "Hecho u opinión",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Cuál es un hecho dentro de la escena?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "El plato es francés y elegante.",
+                      "La olla echa humo.",
+                      "El jefe lo va a ascender.",
+                      "Don Julio cocina muy bien."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Los hechos suelen estar en las acotaciones.",
+                "why": "La acotación muestra que la olla echa humo; las otras son suposiciones u opiniones.",
+                "pasosSolucion": [
+                  "Revisa la primera acotación.",
+                  "Descarta lo que es un deseo o un juicio."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-5",
+            "title": "Causa y consecuencia",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Por qué don Julio quiere que la cena salga bien?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Porque es su cumpleaños.",
+                      "Porque si a los invitados les gusta, lo ascienden.",
+                      "Porque Marta tiene hambre.",
+                      "Porque quiere ser chef."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Busca la oración con «si».",
+                "why": "Él lo explica: «Si les gusta, me ascienden». El ascenso es la causa de su esfuerzo.",
+                "pasosSolucion": [
+                  "Encuentra el parlamento sobre el jefe.",
+                  "Identifica el motivo que da."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-6",
+            "title": "Causa y consecuencia",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Qué provoca que don Julio se ponga pálido?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "El humo de la olla",
+                      "El sonido del timbre, porque llegan los invitados",
+                      "Lo que dice Marta del horno",
+                      "El pollo de juguete"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Mira qué ocurre justo antes en la acotación.",
+                "why": "Suena el timbre (llegan los invitados) y él aún no tiene una cena real: esa es la causa.",
+                "pasosSolucion": [
+                  "Lee la acotación final en orden.",
+                  "Relaciona el timbre con su reacción."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-7",
+            "title": "Fuerzas en pugna",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Cuál es la fuerza antagonista principal de don Julio?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Marta",
+                      "Su falta de habilidad en la cocina (y el tiempo que se acaba)",
+                      "Los bomberos",
+                      "El refrigerador"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "La fuerza antagonista es lo que se opone a su objetivo.",
+                "why": "Lo que le impide lograr su objetivo (una buena cena) es su torpeza cocinando y la llegada de los invitados.",
+                "pasosSolucion": [
+                  "Escribe el objetivo de don Julio.",
+                  "Pregúntate qué se lo impide."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-8",
+            "title": "Conflicto",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "¿Cuál es el conflicto de la escena?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Marta quiere salir.",
+                      "Don Julio quiere impresionar a su jefe con una cena, pero no sabe cocinar.",
+                      "Los bomberos llegan a la casa.",
+                      "El horno se rompió."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "El conflicto enfrenta el deseo del protagonista con lo que se le opone.",
+                "why": "Querer impresionar con la cena choca con que no sabe cocinar.",
+                "pasosSolucion": [
+                  "Une el objetivo del protagonista con su obstáculo.",
+                  "Redáctalo en una oración."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-9",
+            "title": "Estructura externa",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "El texto empieza con «ESCENA 3». ¿Qué marca normalmente un cambio de escena?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Un cambio de escenografía",
+                      "La entrada o salida de personajes",
+                      "La caída del telón",
+                      "El final de la obra"
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Recuerda: acto > cuadro > escena.",
+                "why": "La escena cambia cuando entran o salen personajes; el cuadro, con la escenografía; el acto, con el telón.",
+                "pasosSolucion": [
+                  "Repasa la definición de cada división.",
+                  "Elige la que corresponde a la escena."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-10",
+            "title": "Recursos cómicos",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "«Eso es una naranja con un pollo de juguete». ¿Qué recurso cómico predomina aquí?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Situación absurda",
+                      "Tragedia",
+                      "Narrador omnisciente",
+                      "Rima consonante"
+                    ],
+                    "answer": 0
+                  }
+                ],
+                "hint": "Piensa en qué hace reír de ese momento.",
+                "why": "Presentar un pollo de juguete como «pollo a la naranja» es una situación absurda (con exageración) que provoca risa.",
+                "pasosSolucion": [
+                  "Descarta lo que no es un recurso cómico.",
+                  "Explica por qué la situación es ridícula."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-11",
+            "title": "Análisis: el conflicto",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "Explica el conflicto de la escena: quién es la fuerza protagonista, qué quiere, qué se le opone y en qué momento del conflicto termina el fragmento.",
+            "reference": "",
+            "cases": [
+              {
+                "kind": "written",
+                "label": "",
+                "fields": [],
+                "hint": "Nombra al protagonista, su objetivo y su obstáculo; luego ubica el momento (presentación, desarrollo, clímax o desenlace).",
+                "rubric": "Nombré a la fuerza protagonista y a la antagonista, expliqué el objetivo y el obstáculo con una cita del texto e indiqué el momento del conflicto.",
+                "why": "Don Julio (protagonista) quiere impresionar a su jefe con una cena para que lo asciendan; se le oponen su torpeza en la cocina y la llegada de los invitados. El fragmento termina en el desarrollo, cerca del clímax: suena el timbre y no hay cena real.",
+                "pasosSolucion": [
+                  "Escribe quién es el protagonista y qué quiere.",
+                  "Escribe qué se le opone, con una cita.",
+                  "Ubica el momento del conflicto y justifícalo."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-12",
+            "title": "Análisis: virtualidad teatral",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "Explica cómo se manifiesta la virtualidad teatral en el fragmento. Usa al menos dos ejemplos de acotaciones.",
+            "reference": "",
+            "cases": [
+              {
+                "kind": "written",
+                "label": "",
+                "fields": [],
+                "hint": "Relaciona cada acotación con un elemento del montaje: escenografía, vestuario, sonido o gestos.",
+                "rubric": "Definí virtualidad teatral, di dos acotaciones del texto y expliqué qué indican para la representación.",
+                "why": "La virtualidad teatral es que el texto está escrito para representarse. Se ve en acotaciones como «Cocina de la casa de los Pérez» (escenografía), «gorro de chef enorme» (vestuario), «Suena el timbre» (sonido) y «se pone pálido» (gesto), y en que la acción avanza solo por el diálogo.",
+                "pasosSolucion": [
+                  "Escribe la definición.",
+                  "Copia dos acotaciones.",
+                  "Explica qué elemento del montaje indica cada una."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-sint-13",
+            "title": "Análisis: estructura externa",
+            "excerpt": "ESCENA 3. (Cocina de la casa de los Pérez. Don Julio, con delantal y un gorro de chef enorme, revuelve una olla que echa humo. Entra Marta, su hija.)\nMARTA. — ¡Papá! ¿Otra vez estás cocinando? La última vez llegaron los bomberos.\nDON JULIO. — (Ofendido.) Esa vez fue culpa del horno, que es muy sensible. Hoy preparo la cena para el jefe y su señora. Si les gusta, me ascienden.\nMARTA. — ¿Y qué estás haciendo?\nDON JULIO. — Un plato francés: «pollo a la naranja».\nMARTA. — (Mirando dentro de la olla.) Papá… eso es una naranja con un pollo de juguete.\n(Suena el timbre. Don Julio se pone pálido y esconde la olla en el refrigerador.)",
+            "prompt": "Explica qué es una escena y cómo sabes cuándo empieza una nueva. ¿Qué cambiaría si en la siguiente parte la acción pasara al comedor?",
+            "reference": "",
+            "cases": [
+              {
+                "kind": "written",
+                "label": "",
+                "fields": [],
+                "hint": "Distingue escena (personajes) de cuadro (escenografía) y acto (telón).",
+                "rubric": "Definí escena, expliqué qué la marca y razoné que un cambio de lugar implica un cambio de cuadro.",
+                "why": "La escena es la unidad menor y cambia con la entrada o salida de personajes (por ejemplo, cuando entren los invitados). Si la acción pasa al comedor cambia la escenografía, así que empezaría un nuevo cuadro.",
+                "pasosSolucion": [
+                  "Define escena.",
+                  "Explica la señal de cambio de escena.",
+                  "Aplica la definición de cuadro al cambio de lugar."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Autoevaluación",
         "recap": true,
         "goal": "Cierra la unidad con un repaso de verdadero o falso.",
@@ -2212,6 +2678,99 @@ const units = [
                 "pasosSolucion": [
                   "Compara el punto en que el problema se complica con el momento en que la tensión es más alta.",
                   "Separa ese punto de lo que pasa después, cuando el problema se resuelve y se ve su consecuencia."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-aplicacion-1",
+            "title": "Leer una acotación",
+            "excerpt": "(Julia esconde un pastel debajo de la mesa. Entra Tomás.)\nTOMÁS: ¿Guardaste el pastel en el refrigerador?\nJULIA: Por supuesto. (Mira hacia la mesa.)",
+            "prompt": "¿Qué información añade la última acotación a la representación?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Tomás debe decir el nombre de Julia.",
+                      "La escena cambia a la cocina.",
+                      "La obra necesita un narrador fuera del escenario.",
+                      "La mirada de Julia puede delatar la contradicción entre sus palabras y sus actos."
+                    ],
+                    "answer": 3
+                  }
+                ],
+                "hint": "Imagina qué ve el público mientras Julia habla.",
+                "why": "La mirada dirige la atención hacia el escondite. Esa contradicción se comunica mediante la actuación.",
+                "pasosSolucion": [
+                  "Distingue la frase que Julia dice de la indicación entre paréntesis.",
+                  "Relaciona la mirada con el lugar donde Julia ocultó el pastel."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-aplicacion-2",
+            "title": "Identificar un cambio de escena",
+            "excerpt": "En un acto situado por completo en una biblioteca, Julia y Tomás conversan junto al mesón. Luego entra la bibliotecaria. El decorado sigue igual y la acción continúa en ese mismo lugar.",
+            "prompt": "¿Qué división permite señalar la entrada de la bibliotecaria?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Un cuadro nuevo por cambio de decorado.",
+                      "Una escena nueva por cambio de personajes presentes.",
+                      "Un acto nuevo porque entra otro personaje.",
+                      "Un desenlace porque termina el conflicto."
+                    ],
+                    "answer": 1
+                  }
+                ],
+                "hint": "Identifica qué cambió y qué se mantuvo.",
+                "why": "La entrada cambia quiénes están en escena. El espacio se mantiene y el fragmento no marca un cambio de acto.",
+                "pasosSolucion": [
+                  "Observa que entra un personaje.",
+                  "Descarta un cambio de cuadro porque el decorado permanece igual."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "l4-aplicacion-3",
+            "title": "Reconocer las fuerzas en pugna",
+            "excerpt": "MARTA quiere anunciar una fiesta sorpresa sin que Leo se entere. LEO insiste en que le expliquen por qué todos esconden las bolsas cuando él entra. Al final, Leo descubre que las bolsas contienen libros y cree que la sorpresa es una venta escolar.",
+            "prompt": "¿Cuál es el conflicto principal?",
+            "reference": "",
+            "cases": [
+              {
+                "label": "",
+                "fields": [
+                  {
+                    "label": "Elige tu respuesta",
+                    "kind": "pick",
+                    "options": [
+                      "Que las bolsas son demasiado pesadas.",
+                      "Que Marta y Leo quieren vender los mismos libros.",
+                      "Que Marta quiere guardar el secreto y Leo quiere averiguar qué ocurre.",
+                      "Que Leo quiere trasladar la fiesta a la biblioteca."
+                    ],
+                    "answer": 2
+                  }
+                ],
+                "hint": "Describe qué quiere conseguir cada personaje.",
+                "why": "Las metas se oponen. Para proteger la sorpresa, Marta necesita ocultar la información que Leo intenta conseguir.",
+                "pasosSolucion": [
+                  "Identifica el objetivo de Marta.",
+                  "Compara ese objetivo con el de Leo y explica por qué chocan."
                 ]
               }
             ]
