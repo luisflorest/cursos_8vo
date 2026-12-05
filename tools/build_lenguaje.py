@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera el rediseño editorial de Lenguaje (vista previa) desde los cuadernillos v2.
+"""Genera el rediseño editorial de Lenguaje desde los cuadernillos v2.
 Uso: python3 tools/build_lenguaje.py <carpeta '3 Lenguaje' con U3.../U4...> [salida=preview]
 Fuente de contenido: los HTML v2 (const units = [...]). Extras propios: tools/lenguaje_extras.py"""
 import html, json, os, re, sys
@@ -9,6 +9,8 @@ import lenguaje_extras as X
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = sys.argv[1]
 OUT = os.path.join(REPO, sys.argv[2] if len(sys.argv) > 2 else "preview")
+LIVE = os.path.abspath(OUT) == REPO
+DL = "../../descargas/" if LIVE else "../../../descargas/"
 UNITS = [("l3", "u3", "U3 Relatos de misterio", "Cuadernillo_Lenguaje_U3_v2.html"),
          ("l4", "u4", "U4 Teatro la comedia", "Cuadernillo_Lenguaje_U4_v2.html")]
 E = lambda s: html.escape(str(s), quote=True)
@@ -93,7 +95,8 @@ def render_lesson(u, li, l, extras):
     return "\n".join(o)
 
 def render_refs(uid):
-    r = X.REFS[uid]; seen = set(); o = ['<section id="referencias" aria-labelledby="h-refs" class="refs"><h2 id="h-refs">Referencias</h2><h3>Ruta mínima</h3><ul>']
+    r = {k: v for k, v in X.REFS[uid].items()}
+    r["minima"] = [(a, b.replace("../../../descargas/", DL) if b else b) for a, b in r["minima"]]; seen = set(); o = ['<section id="referencias" aria-labelledby="h-refs" class="refs"><h2 id="h-refs">Referencias</h2><h3>Ruta mínima</h3><ul>']
     for t, url in r["minima"]:
         if url in seen: continue
         seen.add(url); o.append(f'<li><a href="{E(url)}"{"" if url.startswith("..") else " rel=\"noopener\" target=\"_blank\""}>{E(t)}</a></li>')
@@ -167,11 +170,11 @@ def build_unit(uid, slug, folder, fname):
 {pager}
 </div>
 </div>
-<footer class="site-foot">Vista previa del rediseño editorial · Contenido generado desde los cuadernillos V2 · Tus avances se guardan solo en este navegador.</footer>
+<footer class="site-foot">Contenido generado desde los cuadernillos V2 · Tus avances se guardan solo en este navegador.</footer>
 <dialog class="search" id="search-dialog" closedby="any" aria-label="Buscar"><label class="sr-only" for="search-input">Buscar en el cuadernillo</label><input id="search-input" type="search" placeholder="Buscar un tema, actividad o término…" autocomplete="off"><p class="meter search-info" role="status"></p><ul></ul></dialog>
 <script type="application/json" id="search-index">{jdump(idx)}</script>
 <script type="application/json" id="unit-data">{jdump(data)}</script>'''
-    out = page(f"Lenguaje · {u['unit']} · {u['title']} (vista previa)", body, scripts).replace("{ASSETS}", "../../assets/")
+    out = page(f"Lenguaje · {u['unit']} · {u['title']}", body, scripts).replace("{ASSETS}", "../../assets/")
     d = os.path.join(OUT, "lenguaje", slug); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
     return {"id": uid, "slug": slug, "unit": u["unit"], "title": u["title"], "desc": u.get("description", ""), "total": total_ex, "lessons": N}
@@ -184,13 +187,13 @@ def build_portal(infos):
 <p class="meter"><span data-card-done>0</span> de {i["total"]} actividades · <span data-card-read>0</span> de {i["lessons"]} secciones leídas</p>
 <a class="btn btn-primary" href="{i["slug"]}/">Abrir cuadernillo</a></article>'''
     body = f'''{topbar("./", False, False)}
-<main class="portal" id="main"><p class="eyebrow">Vista previa del rediseño</p><h1>Lenguaje y Literatura</h1>
+<main class="portal" id="main"><p class="eyebrow">Síntesis 2S 2026</p><h1>Lenguaje y Literatura</h1>
 <p class="lead">Prueba de síntesis del miércoles 9 de diciembre. Elige una unidad para estudiar; tu avance se guarda en este navegador.</p>
-<ul class="chips"><li class="chip"><span>Contenido:</span> <b>versión V2</b></li><li class="chip">Rediseño editorial en vista previa</li></ul>
+<ul class="chips"><li class="chip"><span>Contenido:</span> <b>versión V2</b></li><li class="chip"><a href="../">← Todos los ramos</a></li></ul>
 <div class="unit-cards">{cards}</div>
-<p class="meter">Los cuadernillos actuales siguen disponibles en <a href="../../lenguaje/u3/">Unidad 3</a> y <a href="../../lenguaje/u4/">Unidad 4</a>.</p></main>
-<footer class="site-foot">Vista previa del rediseño editorial.</footer>'''
-    out = page("Lenguaje y Literatura · vista previa", body, ["core.js", "portal.js"]).replace("{ASSETS}", "../assets/")
+<p class="meter">Versión anterior de los cuadernillos: <a href="u3/clasico/">Unidad 3</a> y <a href="u4/clasico/">Unidad 4</a>.</p></main>
+<footer class="site-foot">Tus avances se guardan solo en este navegador.</footer>'''
+    out = page("Lenguaje y Literatura · Síntesis 2S 2026", body, ["core.js", "portal.js"]).replace("{ASSETS}", "../assets/")
     open(os.path.join(OUT, "lenguaje", "index.html"), "w", encoding="utf-8").write(out)
 
 if __name__ == "__main__":

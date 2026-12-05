@@ -17,8 +17,7 @@ Sitio estático sin compilación, publicado en Vercel desde la rama `main`. Los 
 
 Para actualizar: reemplazar el HTML de la unidad (por ejemplo `matematica/u3/index.html`) y hacer push a `main`.
 
-## Vista previa del rediseño editorial (Lenguaje)
+## Lenguaje: cuadernillos con diseño editorial
 
-- Portal: `/preview/lenguaje/` · Unidades: `/preview/lenguaje/u3/` y `/preview/lenguaje/u4/`.
-- Se genera desde los cuadernillos V2 con `python3 tools/build_lenguaje.py "<carpeta 3 Lenguaje>"`. El contenido sigue editándose en los V2; los glosarios, laboratorios y esquemas viven en `tools/lenguaje_extras.py`.
-- Los datos estructurados quedan en `data/lenguaje-u3.json` y `data/lenguaje-u4.json`; el código común en `preview/assets/` (`core.js`, `unit.js`, `tts.js`, `lab-*.js`).
+- Páginas del menú: `/lenguaje/` (portada), `/lenguaje/u3/` y `/lenguaje/u4/`. La versión anterior queda en `/lenguaje/u3/clasico/` y `/lenguaje/u4/clasico/`.
+- Se generan al final de `build_site.py` con `tools/build_lenguaje.py`, a partir de los cuadernillos V2 (que siguen siendo la fuente de contenido). Glosarios, laboratorios y esquemas viven en `tools/lenguaje_extras.py`; los datos en `data/`; el código común en `assets/`.
