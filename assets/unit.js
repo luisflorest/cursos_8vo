@@ -17,15 +17,23 @@
   const fb = () => el("p", { class: "feedback", role: "status" });
   const setFb = (n, ok, msg) => { n.className = "feedback " + (ok ? "ok" : "bad"); n.textContent = msg; };
 
-  function caseFields(e, c, ci, finish) {
+  function matchesNumber(value, expected, tolerance = 1e-7) {
+    const input = String(value).trim().replace(/\u2212/g, "-");
+    const candidates = [];
+    if (/^[+-]?\d+(?:[.,]\d+)?$/.test(input)) candidates.push(Number(input.replace(",", ".")));
+    if (/^[+-]?\d{1,3}(?:[.\u00a0 ]\d{3})+(?:,\d+)?$/.test(input)) candidates.push(Number(input.replace(/[.\u00a0 ]/g, "").replace(",", ".")));
+    return candidates.some((candidate) => Math.abs(candidate - Number(expected)) < tolerance);
+  }
+
+  function buildFieldRows(e, c, ci) {
     const wrap = el("div");
     const rows = [];
     c.fields.forEach((f, fi) => {
       const name = `${e.id}-${ci}-${fi}`;
       if (f.kind === "number") {
-        const input = el("input", { type: "number", id: name, inputmode: "numeric" });
+        const input = el("input", { type: "text", id: name, inputmode: "decimal", autocomplete: "off", spellcheck: "false" });
         wrap.append(el("div", { class: "field-row" }, el("label", { for: name, text: f.label }), input));
-        rows.push({ ok: () => Number(input.value) === Number(f.answer) && input.value !== "", has: () => input.value !== "", mark: (g) => { input.setAttribute("aria-invalid", String(!g)); } });
+        rows.push({ control: input, ok: () => input.value.trim() !== "" && matchesNumber(input.value, f.answer, f.tolerance), has: () => input.value.trim() !== "", mark: (g) => { input.setAttribute("aria-invalid", String(!g)); } });
       } else {
         const opts = f.options.map((o, oi) => {
           const r = el("input", { type: "radio", name, value: String(oi) });
@@ -39,6 +47,10 @@
         });
       }
     });
+    return { wrap, rows };
+  }
+
+  function gradeCase(wrap, rows, c, finish) {
     const out = fb();
     const check = el("button", { type: "button", class: "btn btn-primary", text: "Comprobar" });
     check.addEventListener("click", () => {
@@ -52,6 +64,36 @@
     });
     wrap.append(el("div", { class: "actions" }, check), out, hintBox(c), solution(c));
     return wrap;
+  }
+
+  function caseFields(e, c, ci, finish) {
+    const { wrap, rows } = buildFieldRows(e, c, ci);
+    return gradeCase(wrap, rows, c, finish);
+  }
+
+  function boxValues(rows) {
+    return rows.slice(0, 5).map((r) => {
+      if (!r.control) return null;
+      const value = r.control.value.trim().replace(/\u2212/g, "-").replace(",", ".");
+      return /^[+-]?\d+(?:\.\d+)?$/.test(value) ? Number(value) : null;
+    });
+  }
+
+  function caseBoxBuild(e, c, ci, finish) {
+    const { wrap, rows } = buildFieldRows(e, c, ci);
+    const panel = el("div", { class: "lab-math-builder" });
+    wrap.prepend(panel);
+    const canDraw = () => window.LabMath && typeof window.LabMath.boxPlot === "function";
+    const draw = () => {
+      if (!canDraw()) return;
+      const values = boxValues(rows);
+      if (values.every((item, i) => item !== null && (i === 0 || item >= values[i - 1]))) window.LabMath.boxPlot(panel, values);
+      else panel.textContent = "Completa los cinco valores ordenados de menor a mayor para dibujar el cajón.";
+    };
+    rows.slice(0, 5).forEach((r) => r.control?.addEventListener("input", draw));
+    draw();
+    setTimeout(() => { draw(); if (canDraw()) window.LabMath.register(draw); }, 0);
+    return gradeCase(wrap, rows, c, finish);
   }
 
   function caseOrder(e, c, ci, finish) {
@@ -121,7 +163,7 @@
     };
     e.cases.forEach((c, ci) => {
       const finish = (ok) => { flags[ci] = ok; mark(); };
-      const node = c.kind === "order" ? caseOrder(e, c, ci, finish) : c.kind === "written" ? caseWritten(e, c, ci, finish) : caseFields(e, c, ci, finish);
+      const node = c.kind === "order" ? caseOrder(e, c, ci, finish) : c.kind === "written" ? caseWritten(e, c, ci, finish) : c.kind === "boxBuild" ? caseBoxBuild(e, c, ci, finish) : caseFields(e, c, ci, finish);
       if (c.label) body.append(el("p", { class: "meter", text: c.label }));
       body.append(node);
     });

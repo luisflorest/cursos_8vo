@@ -21,3 +21,8 @@ Para actualizar: reemplazar el HTML de la unidad (por ejemplo `matematica/u3/ind
 
 - Páginas del menú: `/lenguaje/` (portada), `/lenguaje/u3/` y `/lenguaje/u4/`. La versión anterior queda en `/lenguaje/u3/clasico/` y `/lenguaje/u4/clasico/`.
 - Se generan al final de `build_site.py` con `tools/build_lenguaje.py`, a partir de los cuadernillos V2 (que siguen siendo la fuente de contenido). Glosarios, laboratorios y esquemas viven en `tools/lenguaje_extras.py`; los datos en `data/`; el código común en `assets/`.
+
+## Matemática: cuadernillos con diseño editorial
+
+- Páginas del menú: `/matematica/` (portada), `/matematica/u3/` y `/matematica/u4/`. La versión anterior queda en `/matematica/u3/clasico/` y `/matematica/u4/clasico/`.
+- Se generan con `node tools/build_matematica.mjs "proyecto/4 Matematica" .`, a partir de los cuadernillos V2. Glosarios, laboratorios y esquemas viven en `tools/matematica_extras.mjs`; la preparación de la prueba de síntesis en `tools/matematica_prep.mjs`; la guía de la profesora en `tools/matematica_guia.mjs`; los interactivos en `assets/lab-math.js`.

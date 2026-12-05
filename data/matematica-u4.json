@@ -1,0 +1,2507 @@
+{
+ "unit": {
+  "id": "m4",
+  "unit": "Unidad 4",
+  "title": "Pitágoras, isometrías y volumen",
+  "description": "Calcula lados, mueve figuras y distingue el área de la superficie del espacio interior.",
+  "lessons": [
+   {
+    "title": "Teorema de Pitágoras",
+    "goal": "Identifica catetos e hipotenusa y elige cuándo sumar o restar.",
+    "steps": [
+     {
+      "title": "Cuadrado y raíz cuadrada",
+      "text": [
+       "Elevar al cuadrado significa multiplicar el número por sí mismo: 7² = 49. La raíz cuadrada de 49 es 7 porque 7² = 49.",
+       "Un triángulo rectángulo tiene un ángulo de 90°. Los dos lados que lo forman son catetos. El lado de enfrente, y el más largo, es la hipotenusa."
+      ],
+      "flow": [
+       "Cateto · a",
+       "Cateto · b",
+       "Hipotenusa · c"
+      ]
+     },
+     {
+      "title": "Cuando falta un lado",
+      "text": [
+       "En un triángulo rectángulo, a² + b² = c². Para encontrar la hipotenusa, suma los cuadrados de los catetos y saca la raíz.",
+       "Si conoces la hipotenusa y un cateto, resta sus cuadrados y aplica la raíz. Una escalera contra una pared puede ser la hipotenusa. La pared y el suelo forman el ángulo recto."
+      ],
+      "flow": [
+       "Hipotenusa · raíz de la suma",
+       "Cateto · raíz de la resta"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Un triángulo rectángulo tiene catetos 5 cm y 12 cm. ¿Cuánto mide la hipotenusa?",
+     "steps": [
+      "El lado buscado está frente a 90°.",
+      "Suma 5² + 12² = 25 + 144 = 169.",
+      "Aplica raíz cuadrada: √169 = 13."
+     ],
+     "result": "La hipotenusa mide 13 cm."
+    },
+    "intro": "Selecciona un lado y compara su cuadrado con los demás.",
+    "visual": {
+     "kind": "pythagoras",
+     "intro": "Selecciona un lado y compara su cuadrado con los demás."
+    },
+    "exercises": [
+     {
+      "id": "m4-1",
+      "title": "Cuadrados y raíces",
+      "prompt": "Calcula: (a) 9²; (b) 15²; (c) √81; (d) √196; (e) √225.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "9²",
+          "kind": "number",
+          "answer": 81
+         },
+         {
+          "label": "15²",
+          "kind": "number",
+          "answer": 225
+         },
+         {
+          "label": "√81",
+          "kind": "number",
+          "answer": 9
+         },
+         {
+          "label": "√196",
+          "kind": "number",
+          "answer": 14
+         },
+         {
+          "label": "√225",
+          "kind": "number",
+          "answer": 15
+         }
+        ],
+        "hint": "Eleva multiplicando por sí mismo. La raíz busca qué número produjo ese cuadrado.",
+        "label": "",
+        "why": "81; (b) 225; (c) 9; (d) 14; (e) 15.",
+        "pasosSolucion": [
+         "Para un cuadrado, multiplica el número por sí mismo. Aplica eso a 9 y a 15.",
+         "Para cada raíz, busca un número positivo que multiplicado por sí mismo dé 81, 196 o 225, respectivamente."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-2",
+      "title": "Identifica la hipotenusa",
+      "prompt": "En un triángulo rectángulo de lados 9, 12 y 15, ¿cuál es la hipotenusa? ¿Por qué?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Hipotenusa",
+          "kind": "number",
+          "answer": 15
+         },
+         {
+          "label": "Elige una respuesta",
+          "kind": "pick",
+          "options": [
+           "Está frente a 90° y es el lado mayor",
+           "Forma el ángulo recto con el segundo cateto"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "La hipotenusa no toca el vértice de 90°.",
+        "label": "",
+        "why": "15, porque es el lado más largo (y 81 + 144 = 225).",
+        "pasosSolucion": [
+         "En un triángulo rectángulo, la hipotenusa está frente al ángulo recto y es el lado más largo.",
+         "Compara 9, 12 y 15. Si quieres comprobarlo con Pitágoras, verifica que los cuadrados de los otros dos suman el cuadrado del mayor."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-3",
+      "title": "Hipotenusa de 6 y 8",
+      "prompt": "Calcula la hipotenusa de un triángulo de catetos 6 cm y 8 cm.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Hipotenusa (cm)",
+          "kind": "number",
+          "answer": 10
+         }
+        ],
+        "hint": "Calcula √(6² + 8²).",
+        "label": "",
+        "why": "√(36 + 64) = 10 cm.",
+        "pasosSolucion": [
+         "Los dos datos son catetos. La hipotenusa es la incógnita, así que parte de c² = 6² + 8².",
+         "Eleva al cuadrado, suma y, al final, saca la raíz positiva para pasar de c² a la longitud c."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-4",
+      "title": "Cateto con hipotenusa de 13",
+      "prompt": "Calcula el cateto que falta: hipotenusa 13 cm, cateto 5 cm.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Cateto (cm)",
+          "kind": "number",
+          "answer": 12
+         }
+        ],
+        "hint": "Calcula √(13² − 5²).",
+        "label": "",
+        "why": "√(169 − 25) = 12 cm.",
+        "pasosSolucion": [
+         "Identifica 13 cm como hipotenusa y 5 cm como el cateto conocido. Escribe x² + 5² = 13².",
+         "Resta 5² de ambos lados. Saca la raíz positiva del resultado para hallar x."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-5",
+      "title": "Cateto con hipotenusa de 10",
+      "prompt": "Calcula el cateto que falta: hipotenusa 10 cm, cateto 6 cm.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Cateto (cm)",
+          "kind": "number",
+          "answer": 8
+         }
+        ],
+        "hint": "Calcula √(10² − 6²).",
+        "label": "",
+        "why": "√(100 − 36) = 8 cm.",
+        "pasosSolucion": [
+         "Identifica 10 cm como hipotenusa y 6 cm como cateto conocido. Escribe x² + 6² = 10².",
+         "Despeja x² restando 6² al cuadrado de la hipotenusa. Saca la raíz positiva para obtener la medida."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-6",
+      "title": "Una escalera y una pared",
+      "prompt": "Una escalera de 13 m se apoya en una pared y su base queda a 5 m. ¿A qué altura llega?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Altura de la pared alcanzada (m)",
+          "kind": "number",
+          "answer": 12
+         }
+        ],
+        "hint": "La escalera de 13 m es la hipotenusa y el suelo aporta el cateto de 5 m.",
+        "why": "La altura es √(13² − 5²) = √144 = 12 m.",
+        "label": "",
+        "pasosSolucion": [
+         "La pared y el piso son los catetos. La escalera de 13 m es la hipotenusa y el tramo de 5 m es el cateto horizontal.",
+         "Para hallar la altura, resta el cuadrado del tramo horizontal al cuadrado de la escalera y saca la raíz."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-7",
+      "title": "Diagonal de la pantalla",
+      "prompt": "Una pantalla mide 80 cm de ancho y 60 cm de alto. ¿Cuánto mide su diagonal?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Diagonal (cm)",
+          "kind": "number",
+          "answer": 100
+         }
+        ],
+        "hint": "La diagonal está frente al ángulo recto del rectángulo.",
+        "label": "",
+        "why": "√(6.400 + 3.600) = √10.000 = 100 cm.",
+        "pasosSolucion": [
+         "El ancho y el alto de la pantalla forman un ángulo recto. La diagonal es la hipotenusa.",
+         "Suma 80² y 60². Saca la raíz positiva de la suma para hallar la diagonal en centímetros."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Recíproco de Pitágoras",
+    "goal": "Decide si tres lados forman un triángulo rectángulo.",
+    "steps": [
+     {
+      "title": "Usar Pitágoras al revés",
+      "text": [
+       "El teorema parte de un ángulo recto y calcula relaciones entre lados. El recíproco parte de tres lados y pregunta si el triángulo es rectángulo.",
+       "Elige el lado mayor para c. Eleva los tres al cuadrado. Si a² + b² = c², el triángulo es rectángulo. Si son distintos, no lo es."
+      ],
+      "flow": [
+       "Lado mayor",
+       "Eleva al cuadrado",
+       "Compara"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "¿Los lados 9, 12 y 15 forman un triángulo rectángulo?",
+     "steps": [
+      "El mayor es 15.",
+      "9² + 12² = 81 + 144 = 225.",
+      "15² = 225."
+     ],
+     "result": "Sí. La igualdad verifica que el triángulo es rectángulo."
+    },
+    "intro": "Elige una vista para comparar las ideas del tema.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Igualdad",
+       [
+        "3² + 4² = 25",
+        "5² = 25",
+        "Rectángulo"
+       ],
+       "La suma y el cuadrado mayor coinciden."
+      ],
+      [
+       "No coincide",
+       [
+        "4² + 6² = 52",
+        "7² = 49",
+        "No rectángulo"
+       ],
+       "Los dos resultados son distintos."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "m4-8",
+      "title": "Comprueba cuatro ternas",
+      "prompt": "¿Son triángulos rectángulos? Justifica: (a) 7, 24, 25; (b) 5, 6, 8; (c) 8, 15, 17; (d) 4, 5, 6.",
+      "cases": [
+       {
+        "label": "7, 24, 25",
+        "fields": [
+         {
+          "label": "Suma de los cuadrados de los dos menores",
+          "kind": "number",
+          "answer": 625
+         },
+         {
+          "label": "Cuadrado del lado mayor",
+          "kind": "number",
+          "answer": 625
+         },
+         {
+          "label": "¿Es rectángulo?",
+          "kind": "pick",
+          "options": [
+           "Sí",
+           "No"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Eleva por separado los tres lados antes de comparar.",
+        "why": "7² + 24² = 625. 25² = 625. Coinciden: es rectángulo.",
+        "pasosSolucion": [
+         "De 7, 24 y 25, toma 25 como candidato a hipotenusa por ser el lado mayor. Calcula su cuadrado.",
+         "Suma 7² y 24². Si coincide con 25², los lados forman un triángulo rectángulo. Si difiere, no lo forman."
+        ]
+       },
+       {
+        "label": "5, 6, 8",
+        "fields": [
+         {
+          "label": "Suma de los cuadrados de los dos menores",
+          "kind": "number",
+          "answer": 61
+         },
+         {
+          "label": "Cuadrado del lado mayor",
+          "kind": "number",
+          "answer": 64
+         },
+         {
+          "label": "¿Es rectángulo?",
+          "kind": "pick",
+          "options": [
+           "Sí",
+           "No"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Eleva por separado los tres lados antes de comparar.",
+        "why": "5² + 6² = 61. 8² = 64. Difieren: no es rectángulo.",
+        "pasosSolucion": [
+         "De 5, 6 y 8, toma 8 como candidato a hipotenusa por ser el lado mayor. Calcula su cuadrado.",
+         "Suma 5² y 6². Si coincide con 8², los lados forman un triángulo rectángulo. Si difiere, no lo forman."
+        ]
+       },
+       {
+        "label": "8, 15, 17",
+        "fields": [
+         {
+          "label": "Suma de los cuadrados de los dos menores",
+          "kind": "number",
+          "answer": 289
+         },
+         {
+          "label": "Cuadrado del lado mayor",
+          "kind": "number",
+          "answer": 289
+         },
+         {
+          "label": "¿Es rectángulo?",
+          "kind": "pick",
+          "options": [
+           "Sí",
+           "No"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Eleva por separado los tres lados antes de comparar.",
+        "why": "8² + 15² = 289. 17² = 289. Coinciden: es rectángulo.",
+        "pasosSolucion": [
+         "De 8, 15 y 17, toma 17 como candidato a hipotenusa por ser el lado mayor. Calcula su cuadrado.",
+         "Suma 8² y 15². Si coincide con 17², los lados forman un triángulo rectángulo. Si difiere, no lo forman."
+        ]
+       },
+       {
+        "label": "4, 5, 6",
+        "fields": [
+         {
+          "label": "Suma de los cuadrados de los dos menores",
+          "kind": "number",
+          "answer": 41
+         },
+         {
+          "label": "Cuadrado del lado mayor",
+          "kind": "number",
+          "answer": 36
+         },
+         {
+          "label": "¿Es rectángulo?",
+          "kind": "pick",
+          "options": [
+           "Sí",
+           "No"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Eleva por separado los tres lados antes de comparar.",
+        "why": "4² + 5² = 41. 6² = 36. Difieren: no es rectángulo.",
+        "pasosSolucion": [
+         "De 4, 5 y 6, toma 6 como candidato a hipotenusa por ser el lado mayor. Calcula su cuadrado.",
+         "Suma 4² y 5². Si coincide con 6², los lados forman un triángulo rectángulo. Si difiere, no lo forman."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Traslación, reflexión y rotación",
+    "goal": "Transforma puntos en el plano sin cambiar el tamaño ni la forma.",
+    "steps": [
+     {
+      "title": "Qué se conserva",
+      "text": [
+       "Las isometrías conservan distancias y ángulos. Mueven la figura o cambian su orientación. A′ se lee «A prima» y representa la imagen de A."
+      ],
+      "flow": []
+     },
+     {
+      "title": "Traslación",
+      "text": [
+       "Una traslación desplaza toda la figura con el mismo vector. Al punto (x, y) súmale el vector (a, b): obtienes (x + a, y + b).",
+       "Para encontrar el vector a partir de dos puntos, resta las coordenadas del punto original a las de su imagen."
+      ],
+      "flow": [
+       "Punto + vector = imagen",
+       "Imagen − punto = vector"
+      ]
+     },
+     {
+      "title": "Reflexión",
+      "text": [
+       "Reflejar significa usar un eje como espejo. El punto y su imagen quedan a la misma distancia del eje, en lados opuestos salvo que estén sobre él.",
+       "En el eje X se conserva x y cambia el signo de y. En el eje Y se conserva y y cambia el signo de x."
+      ],
+      "flow": [
+       "Eje X · (x, −y)",
+       "Eje Y · (−x, y)"
+      ]
+     },
+     {
+      "title": "Rotación con centro en el origen",
+      "text": [
+       "En sentido antihorario, a 90° la regla es (x, y) → (−y, x). A 180° cambian ambos signos. A 270° la regla es (x, y) → (y, −x).",
+       "Identifica centro, sentido y ángulo antes de usar una regla."
+      ],
+      "flow": [
+       "90° · (−y, x)",
+       "180° · (−x, −y)",
+       "270° · (y, −x)"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Refleja el punto (3, −2) respecto del eje Y.",
+     "steps": [
+      "El eje Y es vertical.",
+      "La altura y sigue siendo −2. Cambia el lado horizontal del punto.",
+      "Cambia el signo de x: 3 pasa a −3."
+     ],
+     "result": "La imagen es (−3, −2). Queda a la misma distancia horizontal del eje."
+    },
+    "intro": "Activa una transformación. La figura punteada indica la posición original.",
+    "visual": {
+     "kind": "isometry",
+     "intro": "Activa una transformación. La figura punteada indica la posición original."
+    },
+    "exercises": [
+     {
+      "id": "m4-9",
+      "title": "Lo que se conserva",
+      "prompt": "¿Qué tienen en común las tres transformaciones isométricas?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Elige una respuesta",
+          "kind": "pick",
+          "options": [
+           "Tamaño y forma",
+           "La ubicación de todos los puntos",
+           "Solo el número de lados"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Una isometría conserva distancias y ángulos.",
+        "label": "",
+        "why": "No cambian la forma ni el tamaño de la figura; solo su posición.",
+        "pasosSolucion": [
+         "Compara dos puntos de la figura antes y después de transformarla. Observa qué pasa con su distancia.",
+         "Compara también la abertura de sus ángulos. Si distancias y ángulos se conservan, la forma y el tamaño se conservan."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-10",
+      "title": "Traslada los puntos",
+      "prompt": "Traslada los puntos según el vector: (a) A(3, −1) con v(4, 2); (b) B(−5, 2) con v(4, 4).",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "A′ · x",
+          "kind": "number",
+          "answer": 7
+         },
+         {
+          "label": "A′ · y",
+          "kind": "number",
+          "answer": 1
+         },
+         {
+          "label": "B′ · x",
+          "kind": "number",
+          "answer": -1
+         },
+         {
+          "label": "B′ · y",
+          "kind": "number",
+          "answer": 6
+         }
+        ],
+        "hint": "Suma la x y la y de cada vector al punto correspondiente.",
+        "label": "",
+        "why": "A’(7, 1). (b) B’(−1, 6).",
+        "pasosSolucion": [
+         "En cada punto, suma la primera componente de su vector a x para hallar x′.",
+         "Suma la segunda componente del mismo vector a y para hallar y′. Conserva los signos durante las sumas."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-11",
+      "title": "Encuentra los vectores",
+      "prompt": "Calcula el vector de traslación: (a) B(4, 2) → B’(12, 6); (b) C(20, −17) → C’(13, 11); (c) D(−6, 1) → D’(5, −8).",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Vector de B · x",
+          "kind": "number",
+          "answer": 8
+         },
+         {
+          "label": "Vector de B · y",
+          "kind": "number",
+          "answer": 4
+         },
+         {
+          "label": "Vector de C · x",
+          "kind": "number",
+          "answer": -7
+         },
+         {
+          "label": "Vector de C · y",
+          "kind": "number",
+          "answer": 28
+         },
+         {
+          "label": "Vector de D · x",
+          "kind": "number",
+          "answer": 11
+         },
+         {
+          "label": "Vector de D · y",
+          "kind": "number",
+          "answer": -9
+         }
+        ],
+        "hint": "Resta imagen − original por coordenada.",
+        "label": "",
+        "why": "v(8, 4). (b) v(−7, 28). (c) v(11, −9).",
+        "pasosSolucion": [
+         "El vector describe el desplazamiento desde el punto original al final. Para obtener su componente horizontal, calcula x final − x inicial.",
+         "Haz lo mismo con las coordenadas y. Escribe el par en el orden horizontal, vertical, y revisa los signos."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-12",
+      "title": "Refleja P en ambos ejes",
+      "prompt": "Refleja P(4, −3) respecto del eje X y respecto del eje Y.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Respecto de X · x",
+          "kind": "number",
+          "answer": 4
+         },
+         {
+          "label": "Respecto de X · y",
+          "kind": "number",
+          "answer": 3
+         },
+         {
+          "label": "Respecto de Y · x",
+          "kind": "number",
+          "answer": -4
+         },
+         {
+          "label": "Respecto de Y · y",
+          "kind": "number",
+          "answer": -3
+         }
+        ],
+        "hint": "Al reflejar sobre X se invierte y. Al reflejar sobre Y se invierte x.",
+        "label": "",
+        "why": "Eje X: (4, 3). Eje Y: (−4, −3).",
+        "pasosSolucion": [
+         "Respecto de X, conserva la posición horizontal y cambia el signo de y.",
+         "Respecto de Y, conserva la posición vertical y cambia el signo de x. Aplica ambas reglas al punto original por separado."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-13",
+      "title": "Tres giros antihorarios",
+      "prompt": "Rota Q(2, 5) en 90°, 180° y 270° en sentido antihorario con centro en el origen.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "90° · x",
+          "kind": "number",
+          "answer": -5
+         },
+         {
+          "label": "90° · y",
+          "kind": "number",
+          "answer": 2
+         },
+         {
+          "label": "180° · x",
+          "kind": "number",
+          "answer": -2
+         },
+         {
+          "label": "180° · y",
+          "kind": "number",
+          "answer": -5
+         },
+         {
+          "label": "270° · x",
+          "kind": "number",
+          "answer": 5
+         },
+         {
+          "label": "270° · y",
+          "kind": "number",
+          "answer": -2
+         }
+        ],
+        "hint": "Sigue (−y, x), (−x, −y) y (y, −x).",
+        "label": "",
+        "why": "90°: (−5, 2). 180°: (−2, −5). 270°: (5, −2).",
+        "pasosSolucion": [
+         "Con centro en el origen, girar 90° antihorario transforma (x, y) en (−y, x). Aplica esa regla a (2, 5).",
+         "Gira nuevamente el resultado con la misma regla para obtener 180°, y una vez más para obtener 270°."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-14",
+      "title": "Dibuja la reflexión de un triángulo",
+      "prompt": "Un triángulo tiene vértices A(1, 1), B(4, 1) y C(1, 3). Completa las coordenadas de la reflexión respecto del eje Y para dibujarla en el plano.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "A′ · x",
+          "kind": "number",
+          "answer": -1
+         },
+         {
+          "label": "A′ · y",
+          "kind": "number",
+          "answer": 1
+         },
+         {
+          "label": "B′ · x",
+          "kind": "number",
+          "answer": -4
+         },
+         {
+          "label": "B′ · y",
+          "kind": "number",
+          "answer": 1
+         },
+         {
+          "label": "C′ · x",
+          "kind": "number",
+          "answer": -1
+         },
+         {
+          "label": "C′ · y",
+          "kind": "number",
+          "answer": 3
+         }
+        ],
+        "hint": "Para el eje Y, reemplaza x por −x y conserva y.",
+        "kind": "pointBuild",
+        "points": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "label": "",
+        "why": "A’(−1, 1), B’(−4, 1), C’(−1, 3).",
+        "pasosSolucion": [
+         "Cada vértice debe quedar a la misma distancia del eje Y, al lado opuesto. Cambia el signo de x en A, B y C.",
+         "Conserva cada y. Escribe A′, B′ y C′ y comprueba que las alturas de los vértices coinciden con las del triángulo original."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Área y volumen de prismas",
+    "goal": "Identifica la base y calcula superficie y volumen con sus unidades.",
+    "steps": [
+     {
+      "title": "Dos bases iguales",
+      "text": [
+       "Un prisma tiene dos bases poligonales iguales y paralelas. Al desarmar un prisma recto aparecen las dos bases y las caras laterales rectangulares.",
+       "Área de un rectángulo = base × altura. Área de un triángulo = base × altura ÷ 2."
+      ],
+      "flow": []
+     },
+     {
+      "title": "Área total y volumen",
+      "text": [
+       "Volumen = área de la base × altura del prisma. Área total de un prisma recto = dos áreas de base + perímetro de la base × altura.",
+       "Cubo de arista a: A = 6a² y V = a³. Cuboide de lados l, w y h: A = 2(lw + lh + wh) y V = lwh."
+      ],
+      "flow": [
+       "Área · cm²",
+       "Volumen · cm³"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Prisma con una base en forma de triángulo rectángulo de catetos 3 y 4 cm. Distancia entre bases: 7 cm.",
+     "steps": [
+      "La hipotenusa de la base es 5 cm. Área de la base: 3 × 4 ÷ 2 = 6 cm².",
+      "Volumen: 6 × 7 = 42 cm³.",
+      "Área total: 2 × 6 + (3 + 4 + 5) × 7 = 96 cm²."
+     ],
+     "result": "El área total es 96 cm² y el volumen es 42 cm³."
+    },
+    "intro": "Elige una vista para comparar las ideas del tema.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Volumen",
+       [
+        "Área de la base",
+        "× altura del prisma",
+        "cm³"
+       ],
+       "La altura del prisma mide la distancia entre las dos bases."
+      ],
+      [
+       "Superficie",
+       [
+        "2 bases",
+        "+ caras laterales",
+        "cm²"
+       ],
+       "Para un prisma recto, la parte lateral vale perímetro de la base × altura."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "m4-15",
+      "title": "Área y volumen del cuboide",
+      "prompt": "Calcula el área total y el volumen de un cuboide de 4 cm × 3 cm × 5 cm.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Área total (cm²)",
+          "kind": "number",
+          "answer": 94
+         },
+         {
+          "label": "Volumen (cm³)",
+          "kind": "number",
+          "answer": 60
+         }
+        ],
+        "hint": "Para el área, suma las tres caras distintas y duplica.",
+        "label": "",
+        "why": "V = 60 cm³. A = 2 · (12 + 20 + 15) = 94 cm².",
+        "pasosSolucion": [
+         "Para el volumen, multiplica el área de la base de 4 × 3 por los 5 cm de altura.",
+         "Para el área, calcula 4 × 3, 4 × 5 y 3 × 5. Suma esas tres áreas y duplica porque cada cara tiene una opuesta igual."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-16",
+      "title": "Área y volumen del cubo",
+      "prompt": "Calcula el área total y el volumen de un cubo de 6 cm de arista.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Área total (cm²)",
+          "kind": "number",
+          "answer": 216
+         },
+         {
+          "label": "Volumen (cm³)",
+          "kind": "number",
+          "answer": 216
+         }
+        ],
+        "hint": "Cada cara tiene 6² de área. El volumen es 6³.",
+        "label": "",
+        "why": "A = 216 cm². V = 216 cm³.",
+        "pasosSolucion": [
+         "Las seis caras son cuadrados de lado 6 cm. Calcula el área de una y multiplica por seis.",
+         "Para el volumen, multiplica el área de la base por 6 cm de altura. Distingue cm² de cm³."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-17",
+      "title": "Prisma de base triangular",
+      "prompt": "Un prisma triangular tiene como base un triángulo rectángulo de catetos 6 cm y 8 cm, y un largo de 12 cm. Calcula la hipotenusa de la base, el volumen y el área total.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Hipotenusa (cm)",
+          "kind": "number",
+          "answer": 10
+         },
+         {
+          "label": "Volumen (cm³)",
+          "kind": "number",
+          "answer": 288
+         },
+         {
+          "label": "Área total (cm²)",
+          "kind": "number",
+          "answer": 336
+         }
+        ],
+        "hint": "Calcula primero el área y el perímetro de la base triangular.",
+        "label": "",
+        "why": "Hipotenusa 10 cm. Área de la base 24 cm². V = 288 cm³. A = 2 · 24 + (6 + 8 + 10) · 12 = 48 + 288 = 336 cm².",
+        "pasosSolucion": [
+         "Calcula la hipotenusa de la base con Pitágoras y su área con 6 × 8 ÷ 2.",
+         "Multiplica esa área por 12 para el volumen. Para el área total, suma dos bases y el perímetro del triángulo multiplicado por 12."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-18",
+      "title": "Altura de una caja",
+      "prompt": "Una caja tiene un volumen de 120 cm³, un largo de 6 cm y un ancho de 4 cm. ¿Cuál es su altura?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Altura (cm)",
+          "kind": "number",
+          "answer": 5
+         }
+        ],
+        "hint": "Divide el volumen por largo × ancho.",
+        "label": "",
+        "why": "120 / (6 · 4) = 5 cm.",
+        "pasosSolucion": [
+         "Halla el área de la base multiplicando los 6 cm de largo por los 4 cm de ancho.",
+         "Usa V = área de la base × altura. Despeja la altura dividiendo 120 cm³ por el área de la base."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Área y volumen de cilindros",
+    "goal": "Usa el radio y distingue base, área lateral y área total.",
+    "steps": [
+     {
+      "title": "Dos círculos y un rectángulo",
+      "text": [
+       "Al abrir la superficie del cilindro aparecen dos círculos iguales y un rectángulo. El alto del rectángulo es h. Su largo coincide con la vuelta completa al círculo: 2πr.",
+       "El radio va del centro al borde. El diámetro atraviesa el centro y mide dos radios."
+      ],
+      "flow": [
+       "2 círculos · 2πr²",
+       "Rectángulo · 2πr × h"
+      ]
+     },
+     {
+      "title": "Fórmulas y unidades",
+      "text": [
+       "Área de una base = πr². Área lateral = 2πrh. Área total = 2πr² + 2πrh. Volumen = πr²h.",
+       "Usa π ≈ 3,14 en los ejercicios de la guía. Antes de calcular, comprueba si el enunciado entrega r o diámetro."
+      ],
+      "flow": [
+       "Área · cm²",
+       "Volumen · cm³"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Cilindro de diámetro 4 cm y altura 5 cm. Usa π ≈ 3,14.",
+     "steps": [
+      "Radio: 4 ÷ 2 = 2 cm. Área de la base: 3,14 × 2² = 12,56 cm².",
+      "Área lateral: 2 × 3,14 × 2 × 5 = 62,8 cm². Suma dos bases: 87,92 cm².",
+      "Volumen: 12,56 × 5 = 62,8 cm³."
+     ],
+     "result": "Área total: 87,92 cm². Volumen: 62,8 cm³."
+    },
+    "intro": "Compara el cilindro con su desarrollo plano.",
+    "visual": {
+     "kind": "cylinder",
+     "intro": "Compara el cilindro con su desarrollo plano."
+    },
+    "exercises": [
+     {
+      "id": "m4-19",
+      "title": "Cilindro con radio conocido",
+      "prompt": "Calcula el volumen y el área total de un cilindro de radio 3 cm y altura 10 cm.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Volumen (cm³)",
+          "kind": "number",
+          "answer": 282.6,
+          "tolerance": 0.0051
+         },
+         {
+          "label": "Área total (cm²)",
+          "kind": "number",
+          "answer": 244.92,
+          "tolerance": 0.0051
+         }
+        ],
+        "hint": "Para el área total, cuenta dos círculos y una superficie lateral.",
+        "label": "",
+        "why": "V = 3,14 · 9 · 10 = 282,6 cm³. A = 56,52 + 188,4 = 244,92 cm².",
+        "pasosSolucion": [
+         "Calcula el área de un círculo con πr². Multiplícala por 10 cm de altura para obtener el volumen.",
+         "Para el área total, suma dos círculos y el rectángulo lateral, cuyo ancho es 2πr y cuya altura es 10 cm. Usa π = 3,14."
+        ]
+       }
+      ],
+      "reference": "Usa π ≈ 3,14. El radio es la mitad del diámetro. Área: cm². Volumen: cm³.",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-20",
+      "title": "Volumen y área de una lata",
+      "prompt": "Una lata tiene 10 cm de diámetro y 8 cm de altura. Calcula su volumen y su área total.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Radio (cm)",
+          "kind": "number",
+          "answer": 5
+         },
+         {
+          "label": "Volumen (cm³)",
+          "kind": "number",
+          "answer": 628,
+          "tolerance": 0.0051
+         },
+         {
+          "label": "Área total (cm²)",
+          "kind": "number",
+          "answer": 408.2,
+          "tolerance": 0.0051
+         }
+        ],
+        "hint": "El diámetro no se usa directamente en πr². Primero divídelo por 2.",
+        "label": "",
+        "why": "Radio 5 cm. V = 3,14 · 25 · 8 = 628 cm³. A = 2 · 3,14 · 25 + 2 · 3,14 · 5 · 8 = 157 + 251,2 = 408,2 cm².",
+        "pasosSolucion": [
+         "Divide el diámetro de 10 cm por dos. Usa ese radio para hallar πr² y multiplícalo por 8 cm para el volumen.",
+         "Para hallar el área total, suma dos bases circulares más el área lateral 2πr × 8. Usa π = 3,14."
+        ]
+       }
+      ],
+      "reference": "Usa π ≈ 3,14. El radio es la mitad del diámetro. Área: cm². Volumen: cm³.",
+      "excerpt": ""
+     },
+     {
+      "id": "m4-21",
+      "title": "Desarrollo del cilindro",
+      "prompt": "Al desarmar un cilindro, ¿qué figuras aparecen? ¿Qué medida del cilindro es el largo del rectángulo?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Elige una respuesta",
+          "kind": "pick",
+          "options": [
+           "1 rectángulo y 2 círculos",
+           "1 cuadrado y 1 círculo",
+           "2 rectángulos y 1 triángulo"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "Largo del rectángulo",
+          "kind": "pick",
+          "options": [
+           "2πr",
+           "πr²",
+           "r"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Imagina que envuelves el rectángulo alrededor de la base.",
+        "label": "",
+        "why": "Elige una respuesta: 1 rectángulo y 2 círculos. Largo del rectángulo: 2πr.",
+        "pasosSolucion": [
+         "Separa las dos tapas circulares. Imagina que haces un corte vertical y despliegas la superficie que las une.",
+         "La longitud horizontal del rectángulo recorre el borde de una tapa completa. Usa la fórmula de su circunferencia."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Teorema de Pitágoras",
+    "goal": "Aplica el teorema de Pitágoras y su recíproco para calcular lados y clasificar triángulos en problemas geométricos.",
+    "steps": [
+     {
+      "title": "El teorema",
+      "text": [
+       "En todo triángulo rectángulo, la suma de los cuadrados de los catetos es igual al cuadrado de la hipotenusa: a² + b² = c².",
+       "La hipotenusa es el lado opuesto al ángulo recto y es siempre el lado más largo."
+      ],
+      "flow": [
+       "c² = a² + b²",
+       "c = √(a² + b²)",
+       "a = √(c² − b²)"
+      ]
+     },
+     {
+      "title": "Calcular un cateto o la hipotenusa",
+      "text": [
+       "Si conoces los dos catetos, suma sus cuadrados y saca raíz para obtener la hipotenusa.",
+       "Si conoces la hipotenusa y un cateto, resta los cuadrados y saca raíz para obtener el otro cateto."
+      ],
+      "flow": [
+       "catetos 6 y 8 → c = √(36 + 64) = 10",
+       "hipotenusa 13 y cateto 5 → a = √(169 − 25) = 12"
+      ]
+     },
+     {
+      "title": "El recíproco",
+      "text": [
+       "Si en un triángulo se cumple a² + b² = c², entonces el triángulo es rectángulo. Si a² + b² > c² es acutángulo y si a² + b² < c² es obtusángulo.",
+       "Compara siempre el cuadrado del lado mayor con la suma de los cuadrados de los otros dos."
+      ],
+      "flow": [
+       "9² + 12² = 81 + 144 = 225 = 15²",
+       "por lo tanto es rectángulo"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Un rectángulo mide 12 cm de largo y 5 cm de ancho. Calcula su diagonal.",
+     "steps": [
+      "La diagonal es la hipotenusa de un triángulo rectángulo de catetos 12 y 5.",
+      "Aplica el teorema: d² = 12² + 5² = 144 + 25 = 169.",
+      "Saca raíz: d = √169 = 13 cm."
+     ],
+     "result": "La diagonal mide 13 cm."
+    },
+    "intro": "Identifica qué lado es la hipotenusa antes de reemplazar en la fórmula.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Hipotenusa",
+       [
+        "c² = a² + b²",
+        "c = √(a² + b²)"
+       ],
+       "Se suman los cuadrados de los catetos."
+      ],
+      [
+       "Cateto",
+       [
+        "a² = c² − b²",
+        "a = √(c² − b²)"
+       ],
+       "Se restan los cuadrados."
+      ],
+      [
+       "Recíproco",
+       [
+        "a² + b² = c²",
+        "el triángulo es rectángulo"
+       ],
+       "Sirve para clasificar el triángulo."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m4-1",
+      "title": "Contenido 4: Teorema de Pitágoras y su recíproco",
+      "prompt": "Resuelve los problemas geométricos y luego el desarrollo con la rúbrica.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Un triángulo rectángulo tiene catetos de 6 cm y 8 cm. La hipotenusa mide:",
+          "options": [
+           "10 cm",
+           "14 cm",
+           "48 cm",
+           "√28 cm"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Suma los cuadrados de los catetos y saca raíz.",
+        "why": "c² = 6² + 8² = 36 + 64 = 100, entonces c = 10 cm.",
+        "pasosSolucion": [
+         "Eleva al cuadrado: 36 y 64.",
+         "Suma: 100.",
+         "Raíz cuadrada: 10 cm."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Si la hipotenusa mide 13 cm y un cateto mide 5 cm, el otro cateto mide:",
+          "options": [
+           "8 cm",
+           "12 cm",
+           "18 cm",
+           "√194 cm"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Resta el cuadrado del cateto al cuadrado de la hipotenusa.",
+        "why": "a² = 13² − 5² = 169 − 25 = 144, entonces a = 12 cm.",
+        "pasosSolucion": [
+         "Eleva al cuadrado: 169 y 25.",
+         "Resta: 144.",
+         "Raíz cuadrada: 12 cm."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Un triángulo tiene lados 9 cm, 12 cm y 15 cm. Según el recíproco del teorema, es:",
+          "options": [
+           "acutángulo",
+           "rectángulo",
+           "obtusángulo",
+           "no forman un triángulo"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Compara el cuadrado del lado mayor con la suma de los otros dos cuadrados.",
+        "why": "9² + 12² = 81 + 144 = 225 = 15², por lo tanto el triángulo es rectángulo.",
+        "pasosSolucion": [
+         "Toma el lado mayor: 15.",
+         "Calcula 9² + 12² = 225.",
+         "Como 225 = 15², es rectángulo."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Una escalera de 5 m se apoya en una pared y su base queda a 3 m del muro. La altura que alcanza es:",
+          "options": [
+           "4 m",
+           "5,8 m",
+           "6 m",
+           "8 m"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "La escalera es la hipotenusa y la distancia al muro es un cateto.",
+        "why": "h² = 5² − 3² = 25 − 9 = 16, entonces h = 4 m.",
+        "pasosSolucion": [
+         "La escalera es la hipotenusa: 5 m.",
+         "Resta: 25 − 9 = 16.",
+         "Raíz cuadrada: 4 m."
+        ]
+       },
+       {
+        "kind": "written",
+        "label": "Un rectángulo mide 12 cm de largo y 5 cm de ancho. Calcula su diagonal y explica si un triángulo de lados 12 cm, 5 cm y 13 cm es rectángulo.",
+        "rubric": "Aplica el teorema de Pitágoras; obtiene la diagonal 13 cm; usa el recíproco; concluye que el triángulo es rectángulo",
+        "why": "La diagonal mide 13 cm y el triángulo es rectángulo porque 12² + 5² = 13².",
+        "hint": "La diagonal del rectángulo forma un triángulo rectángulo con sus lados.",
+        "pasosSolucion": [
+         "Diagonal: d² = 12² + 5² = 144 + 25 = 169.",
+         "d = √169 = 13 cm.",
+         "Recíproco: 144 + 25 = 169 = 13², por lo tanto el triángulo es rectángulo."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Conceptos básicos de geometría",
+    "goal": "Reconoce y relaciona los términos básicos de la geometría con sus definiciones.",
+    "steps": [
+     {
+      "title": "Elementos fundamentales",
+      "text": [
+       "El punto indica una ubicación exacta y no tiene dimensiones. La recta es un conjunto infinito de puntos alineados que se extiende en ambos sentidos.",
+       "El plano es una superficie plana e infinita que contiene puntos y rectas."
+      ],
+      "flow": [
+       "punto → ubicación",
+       "recta → infinita en ambos sentidos",
+       "plano → superficie infinita"
+      ]
+     },
+     {
+      "title": "Partes de una recta",
+      "text": [
+       "El segmento es la parte de una recta limitada por dos extremos. El rayo parte de un punto y se extiende en un solo sentido.",
+       "El ángulo se forma con dos rayos que comparten un vértice."
+      ],
+      "flow": [
+       "segmento → dos extremos",
+       "rayo → un extremo, un sentido",
+       "ángulo → dos rayos y un vértice"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Relaciona el término «segmento» con su definición.",
+     "steps": [
+      "Un segmento pertenece a una recta, pero está limitado por dos puntos.",
+      "Esos puntos se llaman extremos."
+     ],
+     "result": "Segmento: parte de una recta limitada por dos puntos llamados extremos."
+    },
+    "intro": "Fíjate en si la figura es infinita, tiene uno o dos extremos, o está formada por dos rayos.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Elementos",
+       [
+        "punto, recta, plano",
+        "sin dimensión / infinitos"
+       ],
+       "Distingue ubicación, línea y superficie."
+      ],
+      [
+       "Partes",
+       [
+        "segmento y rayo",
+        "dos extremos / un sentido"
+       ],
+       "El segmento se limita y el rayo no."
+      ],
+      [
+       "Ángulo",
+       [
+        "dos rayos",
+        "un vértice"
+       ],
+       "Los rayos comparten el punto de origen."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m4-2",
+      "title": "Contenido 5: Términos pareados de geometría",
+      "prompt": "Parea cada término con la definición que le corresponde.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 1: Punto",
+          "options": [
+           "Parte de una recta limitada por dos puntos llamados extremos.",
+           "Señala una ubicación exacta y no tiene dimensiones; se nombra con una letra mayúscula.",
+           "Parte de una recta que parte de un punto y se extiende sin fin en un solo sentido.",
+           "Conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos."
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "No ocupa espacio: solo marca un lugar.",
+        "why": "El punto indica una ubicación exacta, no tiene dimensiones y se nombra con mayúscula.",
+        "pasosSolucion": [
+         "Descarta las definiciones que hablan de extensión o extremos.",
+         "El punto solo ubica un lugar."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 2: Recta",
+          "options": [
+           "Superficie plana e infinita que contiene puntos y rectas.",
+           "Figura formada por dos rayos que comparten un vértice.",
+           "Conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos.",
+           "Parte de una recta limitada por dos puntos llamados extremos."
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "La recta no tiene extremos y se extiende en los dos sentidos.",
+        "why": "La recta es un conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos.",
+        "pasosSolucion": [
+         "Busca la definición sin extremos.",
+         "La recta es infinita en los dos sentidos."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 3: Segmento",
+          "options": [
+           "Parte de una recta limitada por dos puntos llamados extremos.",
+           "Parte de una recta que parte de un punto y se extiende sin fin en un solo sentido.",
+           "Superficie plana e infinita que contiene puntos y rectas.",
+           "Señala una ubicación exacta y no tiene dimensiones."
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Tiene un comienzo y un final: los extremos.",
+        "why": "El segmento es la parte de una recta limitada por dos puntos llamados extremos.",
+        "pasosSolucion": [
+         "El segmento está limitado por dos puntos.",
+         "Esos puntos son sus extremos."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 4: Rayo",
+          "options": [
+           "Conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos.",
+           "Superficie plana e infinita que contiene puntos y rectas.",
+           "Parte de una recta que parte de un punto y se extiende sin fin en un solo sentido.",
+           "Figura formada por dos rayos que comparten un vértice."
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Tiene un punto de origen, pero solo una dirección.",
+        "why": "El rayo parte de un punto y se extiende sin fin en un solo sentido.",
+        "pasosSolucion": [
+         "Tiene un solo extremo: el punto de origen.",
+         "Se prolonga en una sola dirección."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 5: Ángulo",
+          "options": [
+           "Señala una ubicación exacta y no tiene dimensiones.",
+           "Figura formada por dos rayos que comparten un vértice.",
+           "Parte de una recta limitada por dos puntos llamados extremos.",
+           "Conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos."
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Se forma con dos rayos que salen del mismo punto.",
+        "why": "El ángulo es la figura formada por dos rayos que comparten un vértice.",
+        "pasosSolucion": [
+         "Identifica los dos rayos.",
+         "El punto común es el vértice del ángulo."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Término pareado 6: Plano",
+          "options": [
+           "Parte de una recta que parte de un punto y se extiende sin fin en un solo sentido.",
+           "Conjunto infinito de puntos alineados que se extiende sin fin en ambos sentidos.",
+           "Figura formada por dos rayos que comparten un vértice.",
+           "Superficie plana e infinita que contiene puntos y rectas."
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Es una superficie, no una línea.",
+        "why": "El plano es una superficie plana e infinita que contiene puntos y rectas.",
+        "pasosSolucion": [
+         "Busca la definición que habla de superficie.",
+         "El plano es infinito y contiene rectas."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Área y volumen de prismas rectos y cilindros",
+    "goal": "Calcula el área total y el volumen de prismas rectos de distintas bases y de cilindros.",
+    "steps": [
+     {
+      "title": "Volumen de un prisma recto",
+      "text": [
+       "El volumen de un prisma recto es el área de su base multiplicada por la altura: V = A_base · h.",
+       "La base puede ser un rectángulo, un triángulo o cualquier polígono; primero calcula su área."
+      ],
+      "flow": [
+       "V = A_base · h",
+       "base rectangular: A = largo · ancho",
+       "base triangular: A = b · h ÷ 2"
+      ]
+     },
+     {
+      "title": "Volumen de un cilindro",
+      "text": [
+       "El cilindro se comporta como un prisma de base circular: V = π · r² · h.",
+       "Usa el radio, no el diámetro. Si te dan el diámetro, divídelo por 2."
+      ],
+      "flow": [
+       "V = π r² h",
+       "r = diámetro ÷ 2"
+      ]
+     },
+     {
+      "title": "Área total",
+      "text": [
+       "El área total suma el área de todas las caras. En un prisma rectangular es 2(largo · ancho + largo · alto + ancho · alto).",
+       "En un cubo de arista a, el área total es 6a² porque tiene seis caras cuadradas iguales."
+      ],
+      "flow": [
+       "cubo: A = 6a²",
+       "prisma rectangular: A = 2(lw + lh + wh)"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Un prisma de base rectangular mide 6 cm, 4 cm y 10 cm. Calcula su volumen y su área total.",
+     "steps": [
+      "El área de la base es 6 · 4 = 24 cm².",
+      "El volumen es 24 · 10 = 240 cm³.",
+      "El área total es 2(6·4 + 6·10 + 4·10) = 2(24 + 60 + 40) = 248 cm²."
+     ],
+     "result": "Volumen 240 cm³ y área total 248 cm²."
+    },
+    "intro": "Identifica la base antes de multiplicar por la altura.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Prisma",
+       [
+        "V = A_base · h",
+        "área de la base por altura"
+       ],
+       "La base puede ser cualquier polígono."
+      ],
+      [
+       "Cilindro",
+       [
+        "V = π r² h",
+        "base circular"
+       ],
+       "Usa el radio y no el diámetro."
+      ],
+      [
+       "Área total",
+       [
+        "suma de todas las caras",
+        "cubo: 6a²"
+       ],
+       "No confundas área con volumen."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m4-3",
+      "title": "Contenido 6: Área y volumen de prismas y cilindros",
+      "prompt": "Calcula áreas y volúmenes y luego resuelve el desarrollo con la rúbrica.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El área total de un cubo de arista 3 cm es:",
+          "options": [
+           "27 cm²",
+           "36 cm²",
+           "54 cm²",
+           "81 cm²"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Un cubo tiene seis caras cuadradas iguales.",
+        "why": "Cada cara mide 3² = 9 cm²; el área total es 6 · 9 = 54 cm².",
+        "pasosSolucion": [
+         "Área de una cara: 3² = 9 cm².",
+         "Multiplica por 6 caras: 54 cm²."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El volumen de un prisma de base rectangular de 4 cm, 3 cm y 5 cm es:",
+          "options": [
+           "12 cm³",
+           "60 cm³",
+           "47 cm³",
+           "94 cm³"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Área de la base por altura.",
+        "why": "La base mide 4 · 3 = 12 cm²; el volumen es 12 · 5 = 60 cm³.",
+        "pasosSolucion": [
+         "Área de la base: 4 · 3 = 12 cm².",
+         "Multiplica por la altura: 12 · 5 = 60 cm³."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El volumen de un cilindro de radio 3 cm y altura 10 cm es:",
+          "options": [
+           "30π cm³",
+           "60π cm³",
+           "90π cm³",
+           "900π cm³"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "V = π r² h; eleva el radio al cuadrado.",
+        "why": "V = π · 3² · 10 = 90π cm³.",
+        "pasosSolucion": [
+         "Eleva el radio: 3² = 9.",
+         "Multiplica por la altura: 9 · 10 = 90.",
+         "El volumen es 90π cm³."
+        ]
+       },
+       {
+        "kind": "written",
+        "label": "Un prisma recto de base rectangular mide 6 cm de largo, 4 cm de ancho y 10 cm de alto. Calcula su volumen y su área total.",
+        "rubric": "Calcula el volumen con el área de la base por la altura; obtiene 240 cm³; calcula el área de las seis caras; obtiene 248 cm²",
+        "why": "El volumen es 240 cm³ y el área total es 248 cm².",
+        "hint": "Calcula primero el área de la base y luego usa las fórmulas de volumen y área total.",
+        "pasosSolucion": [
+         "Área de la base: 6 · 4 = 24 cm².",
+         "Volumen: 24 · 10 = 240 cm³.",
+         "Área total: 2(6·4 + 6·10 + 4·10) = 2(24 + 60 + 40) = 248 cm²."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Guía de síntesis: teorema de Pitágoras",
+    "goal": "Aplica el teorema de Pitágoras y su recíproco para calcular lados y reconocer triángulos rectángulos.",
+    "steps": [
+     {
+      "title": "El teorema",
+      "text": [
+       "En todo triángulo rectángulo se cumple a² + b² = c², donde c es la hipotenusa (el lado opuesto al ángulo recto) y a y b son los catetos.",
+       "Para hallar la hipotenusa se suman los cuadrados; para hallar un cateto se restan."
+      ],
+      "flow": [
+       "c² = a² + b²",
+       "c = √(a² + b²)"
+      ]
+     },
+     {
+      "title": "Recíproco del teorema",
+      "text": [
+       "Si en un triángulo el cuadrado del lado más largo es igual a la suma de los cuadrados de los otros dos, el triángulo es rectángulo.",
+       "Comprueba siempre con el lado mayor como posible hipotenusa."
+      ],
+      "flow": [
+       "17² = 8² + 15²",
+       "289 = 64 + 225",
+       "rectángulo"
+      ]
+     },
+     {
+      "title": "Problemas con contexto",
+      "text": [
+       "Dibuja el triángulo, identifica la hipotenusa y reemplaza los datos. Una escalera apoyada forma un triángulo rectángulo con la pared y el suelo.",
+       "Al final calcula la raíz cuadrada y comprueba que la respuesta sea razonable."
+      ],
+      "flow": [
+       "escalera → hipotenusa",
+       "pared y suelo → catetos"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Un triángulo rectángulo tiene catetos de 6 cm y 8 cm. ¿Cuánto mide su hipotenusa?",
+     "steps": [
+      "Aplica c² = 6² + 8² = 36 + 64 = 100.",
+      "Calcula la raíz: c = 10 cm."
+     ],
+     "result": "La hipotenusa mide 10 cm."
+    },
+    "intro": "Compara el cálculo de la hipotenusa, del cateto y la comprobación del recíproco.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Hipotenusa",
+       [
+        "c² = 6² + 8²",
+        "c = 10"
+       ],
+       "Suma los cuadrados de los catetos."
+      ],
+      [
+       "Cateto",
+       [
+        "b² = 13² − 5²",
+        "b = 12"
+       ],
+       "Resta el cuadrado conocido."
+      ],
+      [
+       "Recíproco",
+       [
+        "17² = 8² + 15²",
+        "sí es rectángulo"
+       ],
+       "Compara el cuadrado del lado mayor."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "guia-m4-1",
+      "title": "Contenido 12: Aplica el teorema de Pitágoras y su recíproco en la resolución de problemas geométricos",
+      "prompt": "Aplica el teorema de Pitágoras y su recíproco en la resolución de problemas geométricos. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 45",
+        "fields": [
+         {
+          "label": "Un triángulo rectángulo tiene catetos de 6 cm y 8 cm. ¿Cuánto mide su hipotenusa?",
+          "kind": "pick",
+          "options": [
+           "14 cm",
+           "10 cm",
+           "12 cm",
+           "48 cm"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Suma los cuadrados de los catetos y saca raíz.",
+        "why": "c² = 6² + 8² = 36 + 64 = 100, así que c = 10 cm.",
+        "pasosSolucion": [
+         "Eleva al cuadrado: 36 y 64.",
+         "Suma: 100.",
+         "Raíz cuadrada: 10 cm."
+        ]
+       },
+       {
+        "label": "Pregunta 46",
+        "fields": [
+         {
+          "label": "En un triángulo rectángulo, la hipotenusa mide 13 cm y uno de los catetos mide 5 cm. ¿Cuánto mide el otro cateto?",
+          "kind": "pick",
+          "options": [
+           "8 cm",
+           "18 cm",
+           "12 cm",
+           "144 cm"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Para un cateto, resta al cuadrado de la hipotenusa el cuadrado del cateto conocido.",
+        "why": "b² = 13² − 5² = 169 − 25 = 144, entonces b = 12 cm.",
+        "pasosSolucion": [
+         "Eleva: 169 y 25.",
+         "Resta: 144.",
+         "Raíz cuadrada: 12 cm."
+        ]
+       },
+       {
+        "label": "Pregunta 47",
+        "fields": [
+         {
+          "label": "Según el recíproco del teorema de Pitágoras, ¿cuál de las siguientes ternas de medidas corresponde a un triángulo rectángulo?",
+          "kind": "pick",
+          "options": [
+           "8 cm, 15 cm, 17 cm",
+           "5 cm, 6 cm, 7 cm",
+           "4 cm, 5 cm, 6 cm",
+           "7 cm, 8 cm, 9 cm"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Prueba si el cuadrado del lado mayor iguala la suma de los otros dos cuadrados.",
+        "why": "Para 8, 15, 17: 8² + 15² = 64 + 225 = 289 = 17². Las demás ternas no cumplen la igualdad.",
+        "pasosSolucion": [
+         "Toma el lado mayor como hipotenusa.",
+         "Comprueba 8² + 15² = 17².",
+         "64 + 225 = 289, por lo que es rectángulo."
+        ]
+       },
+       {
+        "label": "Pregunta 48",
+        "fields": [
+         {
+          "label": "Una escalera de 5 m de largo se apoya en una pared, quedando su base a 3 m de ella. ¿A qué altura de la pared llega la escalera?",
+          "kind": "pick",
+          "options": [
+           "2 m",
+           "8 m",
+           "√34 m",
+           "4 m"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "La escalera es la hipotenusa y la altura es un cateto.",
+        "why": "h² = 5² − 3² = 25 − 9 = 16, entonces h = 4 m.",
+        "pasosSolucion": [
+         "Reconoce la escalera como hipotenusa de 5 m.",
+         "Resta: 25 − 9 = 16.",
+         "Raíz cuadrada: 4 m."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Guía de síntesis: área y volumen",
+    "goal": "Calcula áreas y volúmenes de prismas, cubos y cilindros usando las fórmulas correspondientes.",
+    "steps": [
+     {
+      "title": "Volumen de prismas y cilindros",
+      "text": [
+       "El volumen de un prisma es área de la base por altura. En el cilindro, la base es un círculo de área πr², por lo que V = πr²h.",
+       "En un prisma triangular, el área de la base es base del triángulo por altura del triángulo dividido por 2."
+      ],
+      "flow": [
+       "V prisma = A_base × h",
+       "V cilindro = πr²h"
+      ]
+     },
+     {
+      "title": "Área total de un cuerpo",
+      "text": [
+       "El área total suma todas las caras. Un cubo de arista a tiene 6 caras cuadradas: A = 6a².",
+       "Un prisma rectangular de lados a, b, c tiene A = 2(ab + ac + bc)."
+      ],
+      "flow": [
+       "cubo → 6a²",
+       "prisma → 2(ab + ac + bc)"
+      ]
+     },
+     {
+      "title": "Área del cilindro",
+      "text": [
+       "El área lateral del cilindro es 2πrh (el rectángulo que se enrolla).",
+       "El área total suma las dos bases: A = 2πrh + 2πr². Si el diámetro está dado, primero divide por 2 para obtener el radio."
+      ],
+      "flow": [
+       "lateral = 2πrh",
+       "total = 2πrh + 2πr²"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Calcula el volumen de un cilindro de 3 cm de radio y 5 cm de altura.",
+     "steps": [
+      "Usa V = πr²h = π · 3² · 5.",
+      "Calcula 9 · 5 = 45 y conserva π: 45π cm³."
+     ],
+     "result": "El volumen es 45π cm³."
+    },
+    "intro": "Compara las fórmulas de volumen y de área.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Volumen prisma",
+       [
+        "A_base × h",
+        "3 × 4 × 10"
+       ],
+       "Área de la base por la altura."
+      ],
+      [
+       "Cubo",
+       [
+        "6a²",
+        "6 × 5²"
+       ],
+       "Seis caras cuadradas iguales."
+      ],
+      [
+       "Cilindro",
+       [
+        "πr²h",
+        "π × 9 × 5"
+       ],
+       "Base circular por altura."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "guia-m4-2",
+      "title": "Contenido 13: Calcula área y volumen de prismas",
+      "prompt": "Calcula área y volumen de prismas. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 49",
+        "fields": [
+         {
+          "label": "¿Cuál es el volumen de un prisma de base rectangular de 3 cm por 4 cm y de 10 cm de altura?",
+          "kind": "pick",
+          "options": [
+           "120 cm³",
+           "40 cm³",
+           "17 cm³",
+           "12 cm³"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Multiplica el área de la base rectangular por la altura.",
+        "why": "A_base = 3 · 4 = 12 cm²; V = 12 · 10 = 120 cm³.",
+        "pasosSolucion": [
+         "Calcula el área de la base: 3 × 4 = 12.",
+         "Multiplica por la altura: 12 × 10 = 120 cm³."
+        ]
+       },
+       {
+        "label": "Pregunta 50",
+        "fields": [
+         {
+          "label": "¿Cuál es el área total de un cubo de 5 cm de arista?",
+          "kind": "pick",
+          "options": [
+           "25 cm²",
+           "100 cm²",
+           "150 cm²",
+           "125 cm²"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Un cubo tiene 6 caras cuadradas iguales.",
+        "why": "Cada cara mide 5² = 25 cm²; el área total es 6 · 25 = 150 cm².",
+        "pasosSolucion": [
+         "Área de una cara: 5 × 5 = 25 cm².",
+         "Multiplica por las 6 caras: 150 cm²."
+        ]
+       },
+       {
+        "label": "Pregunta 51",
+        "fields": [
+         {
+          "label": "Un prisma de base triangular tiene una base de 6 cm y una altura del triángulo de 4 cm. Si la altura del prisma es 7 cm, ¿cuál es su volumen?",
+          "kind": "pick",
+          "options": [
+           "168 cm³",
+           "84 cm³",
+           "24 cm³",
+           "42 cm³"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Primero calcula el área del triángulo y luego multiplica por la altura del prisma.",
+        "why": "A_base = (6 · 4) ÷ 2 = 12 cm²; V = 12 · 7 = 84 cm³.",
+        "pasosSolucion": [
+         "Área del triángulo: (6 × 4) ÷ 2 = 12 cm².",
+         "Multiplica por la altura del prisma: 12 × 7 = 84 cm³."
+        ]
+       },
+       {
+        "label": "Pregunta 52",
+        "fields": [
+         {
+          "label": "¿Cuál es el área total de un prisma rectangular de dimensiones 2 cm, 3 cm y 4 cm?",
+          "kind": "pick",
+          "options": [
+           "24 cm²",
+           "26 cm²",
+           "48 cm²",
+           "52 cm²"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Suma las áreas de las tres parejas de caras iguales.",
+        "why": "A = 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 2 · 26 = 52 cm².",
+        "pasosSolucion": [
+         "Calcula las tres caras distintas: 6, 8 y 12.",
+         "Súmalas: 26.",
+         "Multiplica por 2: 52 cm²."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m4-3",
+      "title": "Contenido 14: Calcula área y volumen de cilindro",
+      "prompt": "Calcula área y volumen de cilindro. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 53",
+        "fields": [
+         {
+          "label": "¿Cuál es el volumen de un cilindro de 3 cm de radio y 5 cm de altura?",
+          "kind": "pick",
+          "options": [
+           "45π cm³",
+           "15π cm³",
+           "30π cm³",
+           "90π cm³"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Usa V = πr²h: primero eleva el radio al cuadrado.",
+        "why": "V = π · 3² · 5 = 45π cm³.",
+        "pasosSolucion": [
+         "Eleva el radio: 3² = 9.",
+         "Multiplica por la altura: 9 × 5 = 45.",
+         "Agrega π: 45π cm³."
+        ]
+       },
+       {
+        "label": "Pregunta 54",
+        "fields": [
+         {
+          "label": "¿Cuál es el área lateral de un cilindro de 4 cm de radio y 10 cm de altura?",
+          "kind": "pick",
+          "options": [
+           "40π cm²",
+           "160π cm²",
+           "80π cm²",
+           "120π cm²"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "El área lateral es 2πrh, sin las tapas.",
+        "why": "A_lateral = 2π · 4 · 10 = 80π cm².",
+        "pasosSolucion": [
+         "Multiplica 2 por el radio: 2 × 4 = 8.",
+         "Multiplica por la altura: 8 × 10 = 80.",
+         "Agrega π: 80π cm²."
+        ]
+       },
+       {
+        "label": "Pregunta 55",
+        "fields": [
+         {
+          "label": "¿Cuál es el área total de un cilindro de 2 cm de radio y 6 cm de altura?",
+          "kind": "pick",
+          "options": [
+           "24π cm²",
+           "32π cm²",
+           "40π cm²",
+           "16π cm²"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Suma el área lateral y las dos bases.",
+        "why": "A = 2πrh + 2πr² = 2π · 2 · 6 + 2π · 2² = 24π + 8π = 32π cm².",
+        "pasosSolucion": [
+         "Área lateral: 2π × 2 × 6 = 24π.",
+         "Dos bases: 2π × 2² = 8π.",
+         "Suma: 24π + 8π = 32π cm²."
+        ]
+       },
+       {
+        "label": "Pregunta 56",
+        "fields": [
+         {
+          "label": "Un tarro cilíndrico tiene 10 cm de diámetro y 12 cm de altura. ¿Cuál es su volumen?",
+          "kind": "pick",
+          "options": [
+           "1200π cm³",
+           "600π cm³",
+           "120π cm³",
+           "300π cm³"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Con el diámetro, primero calcula el radio dividiendo por 2.",
+        "why": "El radio es 5 cm; V = π · 5² · 12 = 300π cm³.",
+        "pasosSolucion": [
+         "Radio: 10 ÷ 2 = 5 cm.",
+         "Eleva: 5² = 25.",
+         "V = 25 × 12 × π = 300π cm³."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Autoevaluación",
+    "recap": true,
+    "goal": "Cierra la unidad con un repaso de verdadero o falso.",
+    "exercises": [
+     {
+      "id": "m4-repaso-1",
+      "title": "Hipotenusa",
+      "prompt": "La hipotenusa es el lado más largo del triángulo rectángulo.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "Es el lado más largo, frente al ángulo recto.",
+        "pasosSolucion": [
+         "Ubica el ángulo de 90° de un triángulo rectángulo. El lado que no toca ese ángulo es la hipotenusa.",
+         "Por Pitágoras, su cuadrado es la suma de los cuadrados de los dos catetos. Compáralo con el cuadrado de cualquiera de ellos."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m4-repaso-2",
+      "title": "Cómo hallar un cateto",
+      "prompt": "Para calcular un cateto se suman los cuadrados.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "Al cuadrado de la hipotenusa se le resta el cuadrado del cateto conocido. Luego se saca la raíz.",
+        "pasosSolucion": [
+         "Escribe cateto desconocido² + cateto conocido² = hipotenusa².",
+         "Para dejar solo el cateto desconocido, resta el cuadrado del conocido y luego saca la raíz."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m4-repaso-3",
+      "title": "Traslación",
+      "prompt": "En una traslación la figura cambia de tamaño.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "La traslación cambia la posición y conserva forma y tamaño.",
+        "pasosSolucion": [
+         "En una traslación, aplica el mismo vector a todos los vértices.",
+         "La diferencia de coordenadas entre cada par de vértices se mantiene. Por eso sus distancias y el tamaño no cambian."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m4-repaso-4",
+      "title": "Volumen del prisma",
+      "prompt": "El volumen de un prisma es área de la base por altura.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "Se multiplica el área de la base por la altura del prisma.",
+        "pasosSolucion": [
+         "Imagina el prisma como secciones iguales a su base que se repiten a lo largo de su altura.",
+         "Multiplica el área de una sección por la altura perpendicular entre bases. Así pasas de unidades cuadradas a cúbicas."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m4-repaso-5",
+      "title": "Área lateral del cilindro",
+      "prompt": "El área lateral de un cilindro es 2 · π · r · h.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "La superficie lateral desplegada es un rectángulo de lados 2πr y h.",
+        "pasosSolucion": [
+         "Despliega la pared curva del cilindro. Su forma plana es un rectángulo de altura h.",
+         "El otro lado recorre toda la circunferencia de la base, 2πr. Multiplica ambos lados para obtener el área lateral."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "t": "Punto",
+   "d": "Lugar exacto del plano que no tiene tamaño; se nombra con una letra.",
+   "e": "El vértice A del triángulo."
+  },
+  {
+   "t": "Recta",
+   "d": "Conjunto infinito de puntos que se extiende en dos direcciones, sin empezar ni terminar.",
+   "e": "La recta que pasa por A y B sigue hacia ambos lados."
+  },
+  {
+   "t": "Segmento",
+   "d": "Parte de la recta que hay entre dos puntos; se mide en centímetros.",
+   "e": "AB = 5 cm."
+  },
+  {
+   "t": "Ángulo",
+   "d": "Abertura entre dos semirrectas que comparten origen; el ángulo recto mide 90°.",
+   "e": "En el triángulo rectángulo, el ángulo de 90° está entre los catetos."
+  },
+  {
+   "t": "Perímetro",
+   "d": "Suma de los lados de una figura plana; se mide en centímetros.",
+   "e": "Rectángulo de 6 cm y 4 cm: 2 × (6 + 4) = 20 cm."
+  },
+  {
+   "t": "Área",
+   "d": "Superficie que cubre una figura; se mide en centímetros cuadrados.",
+   "e": "Rectángulo de 6 cm y 4 cm: 6 × 4 = 24 cm²."
+  },
+  {
+   "t": "Volumen",
+   "d": "Espacio que ocupa un cuerpo; se mide en centímetros cúbicos.",
+   "e": "Caja de 6 × 4 × 5 cm: 6 × 4 × 5 = 120 cm³."
+  },
+  {
+   "t": "Prisma",
+   "d": "Sólido con dos bases poligonales iguales y paralelas y caras laterales rectangulares.",
+   "e": "Volumen = área de la base × altura: 6 cm² × 7 cm = 42 cm³."
+  },
+  {
+   "t": "Triángulo rectángulo",
+   "d": "Triángulo con un ángulo de 90°; el lado de enfrente es la hipotenusa.",
+   "e": "El triángulo de lados 3, 4 y 5 cumple 3² + 4² = 5²."
+  },
+  {
+   "t": "Cateto",
+   "d": "Cada uno de los dos lados que forman el ángulo recto.",
+   "e": "En el triángulo 5-12-13, los catetos miden 5 y 12."
+  },
+  {
+   "t": "Hipotenusa",
+   "d": "Lado opuesto al ángulo recto y el más largo del triángulo rectángulo.",
+   "e": "Catetos 6 y 8: √(6² + 8²) = √100 = 10."
+  },
+  {
+   "t": "Teorema de Pitágoras",
+   "d": "En un triángulo rectángulo, la suma de los cuadrados de los catetos vale el cuadrado de la hipotenusa: a² + b² = c².",
+   "e": "9² + 12² = 81 + 144 = 225 = 15²."
+  },
+  {
+   "t": "Recíproco de Pitágoras",
+   "d": "Si tomando el lado mayor como c se cumple a² + b² = c², entonces el triángulo es rectángulo.",
+   "e": "7, 24 y 25: 49 + 576 = 625 = 25² → es rectángulo."
+  },
+  {
+   "t": "Isometría",
+   "d": "Transformación que conserva distancias y ángulos; la figura no cambia de tamaño ni de forma.",
+   "e": "Reflejar (3, −2) en el eje Y da (−3, −2)."
+  },
+  {
+   "t": "Traslación",
+   "d": "Desplazamiento de todos los puntos en la misma dirección y distancia; se suma un vector (a, b).",
+   "e": "(3, −1) con v(4, 2) → (7, 1)."
+  },
+  {
+   "t": "Reflexión",
+   "d": "Cambio de lado respecto de un eje que hace de espejo.",
+   "e": "En el eje X: (4, −3) → (4, 3)."
+  },
+  {
+   "t": "Rotación",
+   "d": "Giro de la figura alrededor de un centro, con un ángulo y un sentido dados.",
+   "e": "90° antihorario: (2, 5) → (−5, 2)."
+  },
+  {
+   "t": "Cilindro",
+   "d": "Sólido con dos círculos iguales y paralelos unidos por una superficie lateral; su desarrollo es dos círculos y un rectángulo.",
+   "e": "r = 2 cm y h = 5 cm: V = 3,14 × 2² × 5 = 62,8 cm³."
+  }
+ ],
+ "labs": {
+  "pitagoras": {
+   "id": "pitagoras",
+   "type": "clasificador",
+   "title": "Clasificador: ¿qué cálculo corresponde?",
+   "intro": "Lee cada situación y elige qué hacer con el teorema de Pitágoras y su recíproco. Los datos están inventados para practicar.",
+   "options": [
+    {
+     "id": "hip",
+     "label": "Hallar la hipotenusa",
+     "def": "Conoces los dos catetos: suma sus cuadrados y aplica la raíz cuadrada."
+    },
+    {
+     "id": "cat",
+     "label": "Hallar un cateto",
+     "def": "Conoces la hipotenusa y un cateto: resta sus cuadrados y aplica la raíz cuadrada."
+    },
+    {
+     "id": "rec",
+     "label": "Verificar con el recíproco",
+     "def": "Tomas el lado mayor como c, eleva los tres al cuadrado y compruebas si a² + b² = c²."
+    },
+    {
+     "id": "nop",
+     "label": "No corresponde Pitágoras",
+     "def": "La pregunta no pide un lado del triángulo rectángulo ni verificarlo."
+    }
+   ],
+   "items": [
+    {
+     "text": "Catetos de 6 cm y 8 cm; preguntan el lado opuesto al ángulo recto.",
+     "answer": "hip",
+     "why": "El lado opuesto al ángulo recto es la hipotenusa: √(6² + 8²) = √100 = 10 cm."
+    },
+    {
+     "text": "Hipotenusa de 13 cm y un cateto de 5 cm; falta el otro lado del ángulo recto.",
+     "answer": "cat",
+     "why": "Con la hipotenusa y un cateto se resta: √(13² − 5²) = √144 = 12 cm."
+    },
+    {
+     "text": "Lados 9, 12 y 15; preguntan si el triángulo es rectángulo.",
+     "answer": "rec",
+     "why": "El mayor es 15 y 9² + 12² = 81 + 144 = 225 = 15²."
+    },
+    {
+     "text": "Catetos de 5 cm y 12 cm; preguntan el lado más largo.",
+     "answer": "hip",
+     "why": "El lado más largo es la hipotenusa: √(5² + 12²) = √169 = 13 cm."
+    },
+    {
+     "text": "Lados 5, 6 y 8; preguntan si forman un triángulo rectángulo.",
+     "answer": "rec",
+     "why": "El mayor es 8 y 5² + 6² = 61, mientras 8² = 64; los resultados no coinciden."
+    },
+    {
+     "text": "Una escalera de 13 m está apoyada y su base queda a 5 m de la pared; preguntan a qué altura llega.",
+     "answer": "cat",
+     "why": "La altura es un cateto: √(13² − 5²) = √144 = 12 m."
+    },
+    {
+     "text": "Una pantalla mide 80 cm de ancho y 60 cm de alto; preguntan cuánto mide su diagonal.",
+     "answer": "hip",
+     "why": "La diagonal es la hipotenusa de un triángulo rectángulo: √(80² + 60²) = √10 000 = 100 cm."
+    },
+    {
+     "text": "Preguntan el perímetro de un rectángulo de 80 cm por 60 cm.",
+     "answer": "nop",
+     "why": "El perímetro es 2 × (80 + 60) = 280 cm; no hay triángulo rectángulo que calcular."
+    }
+   ]
+  },
+  "medidas": {
+   "id": "medidas",
+   "type": "clasificador",
+   "title": "Clasificador: ¿qué medida calculas?",
+   "intro": "Lee cada situación y elige la medida que pide el enunciado: volumen, área total, área lateral o perímetro. Los datos están inventados para practicar.",
+   "options": [
+    {
+     "id": "volumen",
+     "label": "Volumen",
+     "def": "El volumen mide el espacio interior: área de la base por altura, en cm³."
+    },
+    {
+     "id": "atotal",
+     "label": "Área total",
+     "def": "El área total suma las dos bases y las caras laterales, en cm²."
+    },
+    {
+     "id": "alateral",
+     "label": "Área lateral",
+     "def": "El área lateral es solo el costado: perímetro de la base × altura, o 2πrh en el cilindro, en cm²."
+    },
+    {
+     "id": "perimetro",
+     "label": "Perímetro",
+     "def": "El perímetro es la suma de los lados de una figura plana, en cm."
+    }
+   ],
+   "items": [
+    {
+     "text": "Cilindro de radio 3 cm y altura 10 cm: preguntan cuánto cabe en su interior.",
+     "answer": "volumen",
+     "why": "V = πr²h = 3,14 × 3² × 10 = 282,6 cm³."
+    },
+    {
+     "text": "Cubide de 4 cm, 3 cm y 5 cm: preguntan cuánto papel se necesita para pintar todas sus caras.",
+     "answer": "atotal",
+     "why": "A = 2(lw + lh + wh) = 2(12 + 20 + 15) = 94 cm²."
+    },
+    {
+     "text": "Cilindro de radio 3 cm y altura 10 cm: preguntan solo el área de la cara curva, sin las tapas.",
+     "answer": "alateral",
+     "why": "A lateral = 2πrh = 2 × 3,14 × 3 × 10 = 188,4 cm²."
+    },
+    {
+     "text": "Rectángulo de 6 cm por 4 cm: preguntan la suma de sus cuatro lados.",
+     "answer": "perimetro",
+     "why": "P = 2 × (6 + 4) = 20 cm."
+    },
+    {
+     "text": "Prisma con base triangular de área 6 cm² y altura 7 cm: preguntan cuánto cabe en su interior.",
+     "answer": "volumen",
+     "why": "V = área de la base × altura = 6 × 7 = 42 cm³."
+    },
+    {
+     "text": "Prisma recto con base de área 6 cm², perímetro 12 cm y altura 7 cm: preguntan toda su superficie.",
+     "answer": "atotal",
+     "why": "A = 2 × 6 + 12 × 7 = 12 + 84 = 96 cm²."
+    },
+    {
+     "text": "Prisma recto con perímetro de base 12 cm y altura 7 cm: preguntan solo el área de sus caras laterales.",
+     "answer": "alateral",
+     "why": "A lateral = perímetro de la base × altura = 12 × 7 = 84 cm²."
+    },
+    {
+     "text": "Triángulo de lados 3 cm, 4 cm y 5 cm: preguntan la suma de sus lados.",
+     "answer": "perimetro",
+     "why": "P = 3 + 4 + 5 = 12 cm."
+    }
+   ]
+  }
+ }
+}

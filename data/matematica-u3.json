@@ -1,0 +1,3522 @@
+{
+ "unit": {
+  "id": "m3",
+  "unit": "Unidad 3",
+  "title": "Medidas de posición",
+  "description": "Ordena datos, encuentra percentiles y construye diagramas de cajón y bigotes.",
+  "lessons": [
+   {
+    "title": "Percentiles y equivalencias",
+    "goal": "Traduce cada medida a un porcentaje acumulado.",
+    "steps": [
+     {
+      "title": "Ordenar primero",
+      "text": [
+       "Las medidas de posición indican hasta dónde se acumula una fracción de los datos ordenados. Un percentil de orden 30 indica el punto alrededor del cual se alcanza el 30 % acumulado.",
+       "El resto queda hacia arriba, aproximadamente. Cuando hay empates, el porcentaje exacto de datos estrictamente sobre o bajo el valor puede variar."
+      ],
+      "flow": [
+       "P₃₀",
+       "≈ 30 % acumulado",
+       "≈ 70 % hacia arriba"
+      ]
+     },
+     {
+      "title": "Cuatro nombres para partir la lista",
+      "text": [
+       "Percentiles dividen en 100, deciles en 10, quintiles en 5 y cuartiles en 4. Usa la notación de la guía: P para percentil, D para decil, Q para quintil y C para cuartil.",
+       "Traduce a percentil multiplicando por 10, 20 o 25. C₂, D₅ y P₅₀ señalan el centro de los datos. Algunos gráficos escriben Q para cuartiles; en este archivo usamos C."
+      ],
+      "flow": [
+       "Cₖ → 25k",
+       "Qₖ → 20k",
+       "Dₖ → 10k"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "¿El segundo quintil es igual al quinto decil?",
+     "steps": [
+      "Q₂ = P₄₀ porque 2 × 20 = 40.",
+      "D₅ = P₅₀ porque 5 × 10 = 50.",
+      "Compara los percentiles."
+     ],
+     "result": "No representan la misma posición. Q₂ equivale a D₄."
+    },
+    "intro": "Elige una vista para comparar las ideas del tema.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Cuartiles",
+       [
+        "4 partes",
+        "25 %",
+        "C₃ = P₇₅"
+       ],
+       "Cada salto de cuartil equivale a 25 puntos porcentuales."
+      ],
+      [
+       "Quintiles",
+       [
+        "5 partes",
+        "20 %",
+        "Q₂ = P₄₀"
+       ],
+       "Cada salto de quintil equivale a 20."
+      ],
+      [
+       "Deciles",
+       [
+        "10 partes",
+        "10 %",
+        "D₆ = P₆₀"
+       ],
+       "Cada salto de decil equivale a 10."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "m3-1",
+      "title": "Cuatro medidas",
+      "prompt": "Explica con tus palabras qué es un percentil, un cuartil, un quintil y un decil.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Percentiles",
+          "kind": "pick",
+          "options": [
+           "100 partes",
+           "4 partes",
+           "5 partes",
+           "10 partes"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "Cuartiles",
+          "kind": "pick",
+          "options": [
+           "100 partes",
+           "4 partes",
+           "5 partes",
+           "10 partes"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "Quintiles",
+          "kind": "pick",
+          "options": [
+           "100 partes",
+           "4 partes",
+           "5 partes",
+           "10 partes"
+          ],
+          "answer": 2
+         },
+         {
+          "label": "Deciles",
+          "kind": "pick",
+          "options": [
+           "100 partes",
+           "4 partes",
+           "5 partes",
+           "10 partes"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Relaciona cada nombre con el número de partes.",
+        "label": "",
+        "why": "Percentiles: 100 partes. Cuartiles: 4 partes. Quintiles: 5 partes. Deciles: 10 partes.",
+        "pasosSolucion": [
+         "Ordena mentalmente los datos de menor a mayor. Estas medidas marcan posiciones de corte en el conjunto ordenado.",
+         "Asocia el prefijo de cada medida con la cantidad de partes en que divide el conjunto."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m3-2",
+      "title": "Igual o distinto",
+      "prompt": "Escribe = o ≠: (a) D₁ __ P₁₀; (b) P₇₅ __ C₃; (c) C₂ __ D₄; (d) mediana __ D₅; (e) D₃ __ P₃₀; (f) P₈₀ __ Q₄; (g) Q₂ __ D₅; (h) P₄₀ __ Q₂.",
+      "cases": [
+       {
+        "label": "Primer grupo",
+        "fields": [
+         {
+          "label": "D₁ y P₁₀",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "P₇₅ y C₃",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "C₂ y D₄",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "Mediana y D₅",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Convierte todos a percentil.",
+        "why": "D₁ = P₁₀ y C₃ = P₇₅. C₂ = P₅₀ y D₄ = P₄₀. La mediana corresponde al centro, D₅.",
+        "pasosSolucion": [
+         "Pasa a porcentajes los deciles D₁, D₄ y D₅ y los cuartiles C₂ y C₃. Distingue qué marca el punto central.",
+         "Compara los dos porcentajes de cada par. Usa igualdad solo si ambas expresiones ubican el mismo corte."
+        ]
+       },
+       {
+        "label": "Segundo grupo",
+        "fields": [
+         {
+          "label": "D₃ y P₃₀",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "P₈₀ y Q₄",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "Q₂ y D₅",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "P₄₀ y Q₂",
+          "kind": "pick",
+          "options": [
+           "Iguales",
+           "Distintos"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Un salto de decil vale 10 puntos y uno de quintil, 20.",
+        "why": "D₃ = P₃₀, Q₄ = P₈₀ y Q₂ = P₄₀. D₅ = P₅₀, por eso no equivale a Q₂.",
+        "pasosSolucion": [
+         "Convierte D₃ y D₅ multiplicando por 10. Convierte Q₂ y Q₄ multiplicando por 20.",
+         "Compara los dos porcentajes de cada par. Fíjate especialmente en que D₅ está en el centro y Q₂ está antes del centro."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m3-3",
+      "title": "Sobre o debajo",
+      "prompt": "Completa con “sobre” o “debajo”: (a) El 30 % de los datos queda por ______ de P₃₀. (b) El 75 % queda por ______ de C₁. (c) El 80 % queda por ______ de D₈. (d) El 60 % queda por ______ de Q₃. (e) El 40 % queda por ______ de D₆.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "El 30 % respecto de P₃₀",
+          "kind": "pick",
+          "options": [
+           "Sobre",
+           "Debajo"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "El 75 % respecto de C₁",
+          "kind": "pick",
+          "options": [
+           "Sobre",
+           "Debajo"
+          ],
+          "answer": 0
+         },
+         {
+          "label": "El 80 % respecto de D₈",
+          "kind": "pick",
+          "options": [
+           "Sobre",
+           "Debajo"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "El 60 % respecto de Q₃",
+          "kind": "pick",
+          "options": [
+           "Sobre",
+           "Debajo"
+          ],
+          "answer": 1
+         },
+         {
+          "label": "El 40 % respecto de D₆",
+          "kind": "pick",
+          "options": [
+           "Sobre",
+           "Debajo"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Si el porcentaje acumulado va por debajo, lo que falta para llegar al 100 % va por sobre.",
+        "why": "P₃₀ acumula el 30 %; C₁, el 25 %; D₈, el 80 %; Q₃ y D₆, el 60 %. Para D₆ queda aproximadamente un 40 % por sobre.",
+        "label": "",
+        "pasosSolucion": [
+         "Convierte cada medida a su percentil equivalente. Ese número indica aproximadamente el porcentaje por debajo.",
+         "Resta cada porcentaje a 100 para hallar cuánto queda por encima. Compáralo con lo que pide cada frase."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Datos sueltos y agrupados sin intervalos",
+    "goal": "Calcula la posición y encuentra el dato que la ocupa.",
+    "steps": [
+     {
+      "title": "Ubicar un dato en la lista",
+      "text": [
+       "Ordena de menor a mayor. N es el número de datos. Para un percentil, multiplica k × N ÷ 100. Para decil divide por 10, para quintil por 5 y para cuartil por 4.",
+       "Según la regla usada en la guía, una posición decimal se aproxima al entero superior. Si es 4,2, toma el 5.º dato; si es 4, toma el 4.º dato."
+      ],
+      "flow": [
+       "Ordena",
+       "Calcula lugar",
+       "Lee el valor"
+      ]
+     },
+     {
+      "title": "Construir la frecuencia acumulada",
+      "text": [
+       "La f de una fila cuenta cuántas veces aparece su valor. La F acumula todas las f hasta esa fila. La última F es igual a N.",
+       "Busca la primera F que alcanza o supera la posición. Esa fila contiene el dato buscado. Esta es la regla de la guía; para una mediana de una lista par algunos métodos promedian los dos valores centrales."
+      ],
+      "flow": []
+     }
+    ],
+    "worked": {
+     "prompt": "Hay 3 personas con 1 hora, 5 con 2 horas y 2 con 3 horas. Encuentra P₆₀.",
+     "steps": [
+      "La F va en 3, 8 y 10. Hay N = 10 datos.",
+      "Calcula la posición: 60 × 10 ÷ 100 = 6.",
+      "La primera F que alcanza 6 es 8, en la fila de 2 horas."
+     ],
+     "result": "P₆₀ = 2 h con la regla de posición de la guía."
+    },
+    "intro": "Elige una vista para comparar las ideas del tema.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Lista",
+       [
+        "Ordenar",
+        "→ calcular posición",
+        "→ contar"
+       ],
+       "Para datos sueltos encuentra el lugar directamente."
+      ],
+      [
+       "Tabla",
+       [
+        "f de cada valor",
+        "→ F acumulada",
+        "→ primera F suficiente"
+       ],
+       "F va sumando los datos de las filas anteriores."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "m3-4",
+      "title": "Completa la frecuencia acumulada",
+      "prompt": "Completa la columna F y calcula N.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "F hasta 1 h",
+          "kind": "number",
+          "answer": 4
+         },
+         {
+          "label": "F hasta 2 h",
+          "kind": "number",
+          "answer": 10
+         },
+         {
+          "label": "F hasta 3 h",
+          "kind": "number",
+          "answer": 19
+         },
+         {
+          "label": "F hasta 4 h",
+          "kind": "number",
+          "answer": 26
+         },
+         {
+          "label": "F hasta 5 h",
+          "kind": "number",
+          "answer": 30
+         },
+         {
+          "label": "Total N",
+          "kind": "number",
+          "answer": 30
+         }
+        ],
+        "hint": "Suma la frecuencia de cada fila a la F anterior.",
+        "label": "",
+        "why": "F: 4, 10, 19, 26, 30. N = 30.",
+        "pasosSolucion": [
+         "Copia la frecuencia de la primera fila como primer valor de F.",
+         "Para cada fila siguiente, suma su frecuencia al total anterior. La última F también es el total de observaciones N."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": "",
+      "table": [
+       [
+        "Horas (x)",
+        "f"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "2",
+        "6"
+       ],
+       [
+        "3",
+        "9"
+       ],
+       [
+        "4",
+        "7"
+       ],
+       [
+        "5",
+        "4"
+       ]
+      ]
+     },
+     {
+      "id": "m3-5",
+      "title": "Cuartiles en la tabla",
+      "prompt": "Calcula C₁, C₂ y C₃.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "C₁ (h)",
+          "kind": "number",
+          "answer": 2
+         },
+         {
+          "label": "C₂ (h)",
+          "kind": "number",
+          "answer": 3
+         },
+         {
+          "label": "C₃ (h)",
+          "kind": "number",
+          "answer": 4
+         }
+        ],
+        "hint": "Posiciones: 7,5; 15; 22,5. Ubica cada una con F.",
+        "label": "",
+        "why": "C₁: 30/4 = 7,5 → F = 10 → 2 h. C₂: 15 → F = 19 → 3 h. C₃: 22,5 → F = 26 → 4 h.",
+        "pasosSolucion": [
+         "Con N = 30, multiplica por 0,25, 0,50 y 0,75 para ubicar las posiciones de los tres cuartiles.",
+         "Para cada posición, busca la primera frecuencia acumulada F que llegue a ella. Lee las horas de esa fila."
+        ]
+       }
+      ],
+      "reference": "Pₖ: posición k × N ÷ 100. Cₖ: k × N ÷ 4. Dₖ: k × N ÷ 10. Si la posición es decimal, se busca la primera F que la alcanza.",
+      "excerpt": "",
+      "table": [
+       [
+        "Horas (x)",
+        "f"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "2",
+        "6"
+       ],
+       [
+        "3",
+        "9"
+       ],
+       [
+        "4",
+        "7"
+       ],
+       [
+        "5",
+        "4"
+       ]
+      ]
+     },
+     {
+      "id": "m3-6",
+      "title": "Percentil y decil en la tabla",
+      "prompt": "Calcula P₈₀ y D₃. Interpreta P₈₀ en una oración.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "P₈₀ (h)",
+          "kind": "number",
+          "answer": 4
+         },
+         {
+          "label": "D₃ (h)",
+          "kind": "number",
+          "answer": 2
+         },
+         {
+          "label": "Elige una respuesta",
+          "kind": "pick",
+          "options": [
+           "Aproximadamente el 80 % hace 4 h o menos",
+           "El 80 % hace más de 4 h"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Calcula las posiciones 24 y 9 antes de elegir la fila.",
+        "label": "",
+        "why": "P₈₀: 80 · 30/100 = 24 → F = 26 → 4 h: el 80 % hace 4 horas o menos. D₃: 3 · 30/10 = 9 → F = 10 → 2 h.",
+        "pasosSolucion": [
+         "Calcula las posiciones con 0,80 × 30 y 0,30 × 30. El tercer decil equivale al percentil 30.",
+         "Ubica cada posición en la primera F que la alcanza. Para interpretar P₈₀, lee el valor de horas que acumula al menos el 80 %."
+        ]
+       }
+      ],
+      "reference": "Pₖ: posición k × N ÷ 100. Cₖ: k × N ÷ 4. Dₖ: k × N ÷ 10. Si la posición es decimal, se busca la primera F que la alcanza.",
+      "excerpt": "",
+      "table": [
+       [
+        "Horas (x)",
+        "f"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "2",
+        "6"
+       ],
+       [
+        "3",
+        "9"
+       ],
+       [
+        "4",
+        "7"
+       ],
+       [
+        "5",
+        "4"
+       ]
+      ]
+     },
+     {
+      "id": "m3-8",
+      "title": "Cuartiles con datos sueltos",
+      "prompt": "Ordena y calcula C₁, C₂ y C₃ (posición = k · 16 / 4): 12, 3, 20, 9, 15, 7, 25, 12, 5, 18, 10, 30, 8, 14, 21, 16.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "C₁",
+          "kind": "number",
+          "answer": 8
+         },
+         {
+          "label": "C₂",
+          "kind": "number",
+          "answer": 12
+         },
+         {
+          "label": "C₃",
+          "kind": "number",
+          "answer": 18
+         }
+        ],
+        "hint": "En la lista ordenada busca los datos 4.º, 8.º y 12.º.",
+        "why": "Orden: 3, 5, 7, 8, 9, 10, 12, 12, 14, 15, 16, 18, 20, 21, 25, 30. Con la regla de la guía, C₁ = 8, C₂ = 12 y C₃ = 18. Si en clases se promedia cuando la posición es exacta, salen 8,5; 13 y 19.",
+        "label": "",
+        "pasosSolucion": [
+         "Ordena los 16 datos de menor a mayor. Conserva los dos 12 porque son dos observaciones.",
+         "Calcula las posiciones 1 × 16/4, 2 × 16/4 y 3 × 16/4. Sigue la regla de esta guía y lee el dato que ocupa cada posición."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "m3-9",
+      "title": "Calcula el rango",
+      "prompt": "¿Cuál es el rango de esos datos? Usa los mismos datos: 12, 3, 20, 9, 15, 7, 25, 12, 5, 18, 10, 30, 8, 14, 21, 16.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Rango",
+          "kind": "number",
+          "answer": 27
+         }
+        ],
+        "hint": "Resta el menor valor al mayor.",
+        "label": "",
+        "why": "30 − 3 = 27.",
+        "pasosSolucion": [
+         "Busca el menor valor y el mayor en la lista. Si ordenaste los datos en el ejercicio anterior, son los de los extremos.",
+         "Resta el mínimo al máximo. El rango mide la distancia entre esos valores."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Datos agrupados en intervalos",
+    "goal": "Ubica el tramo correcto y estima un valor dentro de él.",
+    "steps": [
+     {
+      "title": "Frecuencia acumulada e intervalo",
+      "text": [
+       "Crea F sumando las frecuencias f. Calcula la posición k × N ÷ 100 (o k × N ÷ 4 para cuartiles). Busca la primera F que la alcanza o supera.",
+       "Lee el límite inferior del intervalo. La amplitud A es límite superior menos inferior."
+      ],
+      "flow": []
+     },
+     {
+      "title": "Calcular el avance dentro del intervalo",
+      "text": [
+       "Resta F de la fila anterior a la posición. Divide ese resultado por f del intervalo. Multiplica por la amplitud y suma el límite inferior.",
+       "Para la primera fila usa F anterior = 0. En intervalos la guía usa interpolación para aproximar el valor, sin conocer los datos exactos dentro de cada tramo."
+      ],
+      "flow": [
+       "Límite inferior",
+       "＋ A × (posición − F anterior) ÷ f"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Hay 10 datos de 0 a 10 min, 20 de 10 a 20 min y 10 de 20 a 30 min. Estima P₅₀.",
+     "steps": [
+      "Posición: 50 × 40 ÷ 100 = 20.",
+      "F: 10, 30, 40. La posición 20 está en 10–20.",
+      "Reemplaza: 10 + 10 × (20 − 10) ÷ 20 = 15."
+     ],
+     "result": "P₅₀ se estima en 15 minutos."
+    },
+    "intro": "Elige una vista para comparar las ideas del tema.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Ubica",
+       [
+        "Posición",
+        "→",
+        "Primera F que la alcanza"
+       ],
+       "La fila elegida da el intervalo."
+      ],
+      [
+       "Estima",
+       [
+        "Límite inferior",
+        "＋ avance dentro del intervalo"
+       ],
+       "Usa amplitud, F anterior y f de la fila."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "m3-10",
+      "title": "Acumula y calcula la amplitud",
+      "prompt": "Completa F e indica la amplitud de los intervalos.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "F en intervalo 1",
+          "kind": "number",
+          "answer": 5
+         },
+         {
+          "label": "F en intervalo 2",
+          "kind": "number",
+          "answer": 17
+         },
+         {
+          "label": "F en intervalo 3",
+          "kind": "number",
+          "answer": 32
+         },
+         {
+          "label": "F en intervalo 4",
+          "kind": "number",
+          "answer": 40
+         },
+         {
+          "label": "Amplitud (min)",
+          "kind": "number",
+          "answer": 10
+         }
+        ],
+        "hint": "Resta límite inferior al superior para la amplitud.",
+        "label": "",
+        "why": "F: 5, 17, 32, 40. Amplitud 10.",
+        "pasosSolucion": [
+         "Acumula las frecuencias de arriba hacia abajo, sumando la de cada fila al total anterior.",
+         "Para la amplitud, toma el límite superior menos el inferior de un intervalo. Comprueba que los demás intervalos tengan el mismo ancho."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": "",
+      "table": [
+       [
+        "Minutos",
+        "f"
+       ],
+       [
+        "10 – 20",
+        "5"
+       ],
+       [
+        "20 – 30",
+        "12"
+       ],
+       [
+        "30 – 40",
+        "15"
+       ],
+       [
+        "40 – 50",
+        "8"
+       ]
+      ]
+     },
+     {
+      "id": "m3-11",
+      "title": "Interpola los tres cuartiles",
+      "prompt": "Calcula P₂₅ (= C₁), P₅₀ (= C₂) y P₇₅ (= C₃) con la fórmula.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "P₂₅ (min)",
+          "kind": "number",
+          "answer": 24.17,
+          "tolerance": 0.0051
+         },
+         {
+          "label": "P₅₀ (min)",
+          "kind": "number",
+          "answer": 32
+         },
+         {
+          "label": "P₇₅ (min)",
+          "kind": "number",
+          "answer": 38.67,
+          "tolerance": 0.0051
+         }
+        ],
+        "hint": "Posiciones: 10, 20 y 30. Usa F anterior de cada intervalo elegido.",
+        "label": "",
+        "why": "P₂₅: posición 10 → intervalo 20–30; 20 + 10 · (10 − 5)/12 = 24,17 min. P₅₀: posición 20 → 30–40; 30 + 10 · (20 − 17)/15 = 32 min. P₇₅: posición 30 → 30–40; 30 + 10 · (30 − 17)/15 = 38,67 min.",
+        "pasosSolucion": [
+         "Calcula las posiciones 0,25N, 0,50N y 0,75N. Para cada una, ubica el primer intervalo cuya F la alcance.",
+         "En cada intervalo usa límite inferior + amplitud × (posición − F anterior) ÷ frecuencia del intervalo. Así estimas el valor dentro de la clase."
+        ]
+       }
+      ],
+      "reference": "Fórmula: límite inferior + amplitud × (posición − F anterior) ÷ f del intervalo. Redondea el resultado a dos decimales cuando corresponda.",
+      "excerpt": "",
+      "table": [
+       [
+        "Minutos",
+        "f"
+       ],
+       [
+        "10 – 20",
+        "5"
+       ],
+       [
+        "20 – 30",
+        "12"
+       ],
+       [
+        "30 – 40",
+        "15"
+       ],
+       [
+        "40 – 50",
+        "8"
+       ]
+      ]
+     },
+     {
+      "id": "m3-12",
+      "title": "Interpreta el P₉₀",
+      "prompt": "Calcula P₉₀ e interprétalo.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "P₉₀ (min)",
+          "kind": "number",
+          "answer": 45
+         },
+         {
+          "label": "Elige una respuesta",
+          "kind": "pick",
+          "options": [
+           "Aproximadamente el 90 % demora 45 min o menos",
+           "El 90 % demora más de 45 min"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "La posición 36 cae en el intervalo 40–50.",
+        "label": "",
+        "why": "Posición 36 → 40–50; 40 + 10 · (36 − 32)/8 = 45 min. El 90 % demora 45 minutos o menos.",
+        "pasosSolucion": [
+         "Calcula 0,9 × 40 y localiza la posición resultante en la primera F que la alcanza.",
+         "En el intervalo elegido, interpola a partir del límite inferior. Interpreta el tiempo obtenido como el que acumula aproximadamente el 90 % de los viajes."
+        ]
+       }
+      ],
+      "reference": "Fórmula: límite inferior + amplitud × (posición − F anterior) ÷ f del intervalo. Redondea el resultado a dos decimales cuando corresponda.",
+      "excerpt": "",
+      "table": [
+       [
+        "Minutos",
+        "f"
+       ],
+       [
+        "10 – 20",
+        "5"
+       ],
+       [
+        "20 – 30",
+        "12"
+       ],
+       [
+        "30 – 40",
+        "15"
+       ],
+       [
+        "40 – 50",
+        "8"
+       ]
+      ]
+     },
+     {
+      "id": "m3-13",
+      "title": "Cuartiles de las ampolletas",
+      "prompt": "Del ejercicio de la profesora (ampolletas): intervalos [100,150[ f 10; [150,200[ 25; [200,250[ 21; [250,300[ 19; [300,350[ 20; [350,400] 45; N = 140. Calcula C₁ y C₂.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "C₁ (h)",
+          "kind": "number",
+          "answer": 200
+         },
+         {
+          "label": "C₂ (h)",
+          "kind": "number",
+          "answer": 286.84,
+          "tolerance": 0.0051
+         }
+        ],
+        "hint": "Las posiciones son 35 y 70. La amplitud vale 50.",
+        "label": "",
+        "why": "F: 10, 35, 56, 75, 95, 140; A = 50. C₁: posición 35 → [150,200[; 150 + 50 · (35 − 10)/25 = 200 h. C₂: posición 70 → [250,300[; 250 + 50 · (70 − 56)/19 = 250 + 36,84 = 286,84 h.",
+        "pasosSolucion": [
+         "Suma las frecuencias para construir F. Busca las clases que contienen las posiciones N/4 y N/2.",
+         "Usa la amplitud de 50 horas y aplica la interpolación dentro de cada clase con su F anterior y su propia frecuencia."
+        ]
+       }
+      ],
+      "reference": "Fórmula: límite inferior + amplitud × (posición − F anterior) ÷ f del intervalo. Redondea el resultado a dos decimales cuando corresponda.",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Diagrama de cajón y bigotes",
+    "goal": "Dibuja la caja y explica qué muestran sus tramos.",
+    "steps": [
+     {
+      "title": "Cinco datos resumen la lista",
+      "text": [
+       "Ubica mínimo, C₁, C₂, C₃ y máximo en una recta. Dibuja la caja entre C₁ y C₃. Marca C₂ con una raya dentro de la caja.",
+       "Un bigote une el mínimo con C₁ y el otro une C₃ con el máximo. Si un extremo coincide con su cuartil, el bigote de ese lado tiene longitud cero."
+      ],
+      "flow": [
+       "Mínimo",
+       "C₁",
+       "C₂",
+       "C₃",
+       "Máximo"
+      ]
+     },
+     {
+      "title": "Comparar dispersión",
+      "text": [
+       "El cajón abarca el 50 % central. Compara los cuatro tramos. Un tramo más corto agrupa esa porción de datos en un intervalo más pequeño.",
+       "El rango se calcula como máximo menos mínimo. El ancho de la caja C₃ − C₁ es el rango intercuartílico."
+      ],
+      "flow": []
+     }
+    ],
+    "worked": {
+     "prompt": "Tienes mínimo 2, C₁ = 2, C₂ = 5, C₃ = 7 y máximo 9.",
+     "steps": [
+      "Dibuja la caja de 2 a 7 y marca C₂ en 5.",
+      "A la izquierda C₁ coincide con el mínimo. No aparece un bigote con longitud.",
+      "A la derecha conecta C₃ = 7 con 9."
+     ],
+     "result": "El 50 % central está entre 2 y 7. Solo se ve el bigote derecho."
+    },
+    "intro": "Selecciona cada valor para identificarlo en la recta numérica.",
+    "visual": {
+     "kind": "mathBox",
+     "intro": "Selecciona cada valor para identificarlo en la recta numérica."
+    },
+    "exercises": [
+     {
+      "id": "m3-7",
+      "title": "Construye el diagrama de horas",
+      "prompt": "Construye el diagrama de cajón y bigotes. ¿Hay algún lado sin bigote?",
+      "cases": [
+       {
+        "fields": [
+         {
+          "label": "Mínimo",
+          "kind": "number",
+          "answer": 1
+         },
+         {
+          "label": "C₁",
+          "kind": "number",
+          "answer": 2
+         },
+         {
+          "label": "C₂",
+          "kind": "number",
+          "answer": 3
+         },
+         {
+          "label": "C₃",
+          "kind": "number",
+          "answer": 4
+         },
+         {
+          "label": "Máximo",
+          "kind": "number",
+          "answer": 5
+         },
+         {
+          "label": "Bigotes",
+          "kind": "pick",
+          "options": [
+           "Ambos",
+           "Solo uno",
+           "Ninguno"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Completa los cinco valores en orden. Compara mínimo con C₁ y C₃ con máximo.",
+        "kind": "boxBuild",
+        "label": "",
+        "why": "Mínimo 1, C₁ 2, C₂ 3, C₃ 4, máximo 5. Hay bigote a ambos lados (de 1 a 2 y de 4 a 5).",
+        "pasosSolucion": [
+         "Encuentra el mínimo y el máximo en la tabla. Calcula C₁, C₂ y C₃ con las posiciones N/4, N/2 y 3N/4.",
+         "Dibuja el cajón entre C₁ y C₃, marca C₂ dentro y une los extremos con los bigotes si no coinciden con el borde del cajón."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": "",
+      "table": [
+       [
+        "Horas (x)",
+        "f"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "2",
+        "6"
+       ],
+       [
+        "3",
+        "9"
+       ],
+       [
+        "4",
+        "7"
+       ],
+       [
+        "5",
+        "4"
+       ]
+      ]
+     },
+     {
+      "id": "m3-14",
+      "title": "Dibuja y lee un diagrama de tiempos",
+      "prompt": "Un diagrama de los tiempos de una carrera del curso A tiene: mínimo 10 s, C₁ 14 s, C₂ 15 s, C₃ 17 s, máximo 19 s. (a) Dibújalo. (b) ¿Qué porcentaje de estudiantes demoró 15 s o menos? (c) ¿Entre qué tiempos está el 50 % central? (d) ¿Los datos están más concentrados entre C₁ y C₂ o entre C₂ y C₃?",
+      "cases": [
+       {
+        "label": "Construcción",
+        "fields": [
+         {
+          "label": "Mínimo",
+          "kind": "number",
+          "answer": 10
+         },
+         {
+          "label": "C₁",
+          "kind": "number",
+          "answer": 14
+         },
+         {
+          "label": "C₂",
+          "kind": "number",
+          "answer": 15
+         },
+         {
+          "label": "C₃",
+          "kind": "number",
+          "answer": 17
+         },
+         {
+          "label": "Máximo",
+          "kind": "number",
+          "answer": 19
+         }
+        ],
+        "hint": "Lleva los datos del enunciado a los cinco lugares del diagrama.",
+        "why": "La caja va de 14 a 17, con mediana 15. Los bigotes llegan a 10 y 19.",
+        "kind": "boxBuild",
+        "pasosSolucion": [
+         "Ubica en la recta los cinco tiempos dados, en orden. Usa 14 y 17 como bordes del cajón.",
+         "Marca la mediana en 15 dentro del cajón. Une cada borde con su extremo, 10 por la izquierda y 19 por la derecha."
+        ]
+       },
+       {
+        "label": "Lectura",
+        "fields": [
+         {
+          "label": "Porcentaje que demora 15 s o menos",
+          "kind": "number",
+          "answer": 50
+         },
+         {
+          "label": "Desde (s), en el 50 % central",
+          "kind": "number",
+          "answer": 14
+         },
+         {
+          "label": "Hasta (s), en el 50 % central",
+          "kind": "number",
+          "answer": 17
+         },
+         {
+          "label": "Mayor concentración",
+          "kind": "pick",
+          "options": [
+           "Entre C₁ y C₂",
+           "Entre C₂ y C₃"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Compara las longitudes 15 − 14 y 17 − 15.",
+        "why": "La mediana corresponde al 50 %. La caja va de 14 a 17 s. Entre C₁ y C₂ hay más concentración; el tramo mide solo 1 s.",
+        "diagram": [
+         10,
+         14,
+         15,
+         17,
+         19
+        ],
+        "pasosSolucion": [
+         "La línea dentro del cajón es la mediana. Los extremos del cajón identifican el intervalo que contiene la mitad central de los datos.",
+         "Compara cuánto mide cada mitad del cajón, de C₁ a C₂ y de C₂ a C₃. La misma proporción de datos está más concentrada en el tramo más corto."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Expresiones algebraicas",
+    "goal": "Formula expresiones, multiplica y despliega paréntesis, desarrolla con un paréntesis y factoriza extrayendo el mayor factor común.",
+    "steps": [
+     {
+      "title": "Formular una expresión",
+      "text": [
+       "«El doble» es 2x, «el triple» es 3x y «aumentado en 5» suma 5. Si la suma completa se multiplica, usa paréntesis: 3(x + 4) triplica toda la suma, mientras que 3x + 4 solo triplica x.",
+       "Palabras como «la suma entre» o «el producto de» indican qué operación va primero."
+      ],
+      "flow": [
+       "doble → 2x",
+       "triple → 3x",
+       "la suma entre x y 4 → x + 4"
+      ]
+     },
+     {
+      "title": "Multiplicar y desplegar dos paréntesis",
+      "text": [
+       "Multiplica cada término del primer binomio por cada término del segundo y luego reduce los términos semejantes.",
+       "Cuida los signos: un término negativo cambia el signo del producto."
+      ],
+      "flow": [
+       "(x + 3)(x + 5)",
+       "x² + 5x + 3x + 15",
+       "x² + 8x + 15"
+      ]
+     },
+     {
+      "title": "Desarrollar un paréntesis y factorizar",
+      "text": [
+       "Un factor delante de un paréntesis se multiplica por cada término de adentro. Un signo menos cambia el signo de todos los términos.",
+       "Para factorizar en un solo paréntesis busca el mayor factor común: el número y la letra que aparecen en todos los términos, con el menor exponente."
+      ],
+      "flow": [
+       "−2(3x − 4) → −6x + 8",
+       "12x² + 18x → 6x(2x + 3)"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Desarrolla y reduce (x + 2)(x + 6) y luego factoriza 12x² + 18x.",
+     "steps": [
+      "Multiplica: (x + 2)(x + 6) = x² + 6x + 2x + 12.",
+      "Reduce los semejantes: x² + 8x + 12.",
+      "En 12x² + 18x el mayor factor común es 6x: 12x² ÷ 6x = 2x y 18x ÷ 6x = 3."
+     ],
+     "result": "(x + 2)(x + 6) = x² + 8x + 12 y 12x² + 18x = 6x(2x + 3)."
+    },
+    "intro": "Repasa cómo se pasa de un enunciado o de un producto a una expresión reducida.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Formular",
+       [
+        "el triple de x más 4",
+        "3x + 4"
+       ],
+       "La palabra «más» queda fuera del triple."
+      ],
+      [
+       "Desplegar",
+       [
+        "3(x + 4)",
+        "3x + 12"
+       ],
+       "El factor se multiplica por cada término del paréntesis."
+      ],
+      [
+       "Factorizar",
+       [
+        "12x² + 18x",
+        "6x(2x + 3)"
+       ],
+       "Se extrae el mayor factor común de todos los términos."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m3-1",
+      "title": "Contenido 1: Expresiones algebraicas",
+      "prompt": "Resuelve las preguntas y luego el desarrollo con la rúbrica.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "¿Qué expresión representa «el triple de la suma entre un número y 4»?",
+          "options": [
+           "3x + 4",
+           "3(x + 4)",
+           "x + 12",
+           "3x − 4"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Observa si el triple afecta solo al número o a toda la suma.",
+        "why": "El triple afecta a la suma completa, por eso se escribe 3(x + 4). La opción 3x + 4 triplica solo el número.",
+        "pasosSolucion": [
+         "Identifica la suma: x + 4.",
+         "Aplica el triple a toda la suma: 3(x + 4)."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Al desarrollar (x + 3)(x + 5) se obtiene:",
+          "options": [
+           "x² + 15",
+           "x² + 8x + 15",
+           "x² + 8x + 8",
+           "2x + 8"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Multiplica cada término del primer binomio por cada término del segundo.",
+        "why": "(x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15.",
+        "pasosSolucion": [
+         "Multiplica x por x y por 5: x² + 5x.",
+         "Multiplica 3 por x y por 5: 3x + 15.",
+         "Reduce: x² + 8x + 15."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El desarrollo de −2(3x − 4) es:",
+          "options": [
+           "−6x − 8",
+           "6x − 8",
+           "−6x + 8",
+           "−6x + 4"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "El signo menos cambia el signo de cada término del paréntesis.",
+        "why": "−2 · 3x = −6x y −2 · (−4) = +8, entonces −2(3x − 4) = −6x + 8.",
+        "pasosSolucion": [
+         "Multiplica −2 por 3x: −6x.",
+         "Multiplica −2 por −4: +8.",
+         "Escribe −6x + 8."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "La factorización de 12x² + 18x en un solo paréntesis es:",
+          "options": [
+           "6x(2x + 3)",
+           "6x(2x + 18)",
+           "6x²(2 + 3x)",
+           "6x(2x − 3)"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Busca el mayor número y la mayor potencia de x que dividen ambos términos.",
+        "why": "El mayor factor común es 6x: 12x² ÷ 6x = 2x y 18x ÷ 6x = 3, así 12x² + 18x = 6x(2x + 3).",
+        "pasosSolucion": [
+         "Descompón: 12x² = 6x · 2x y 18x = 6x · 3.",
+         "Extrae 6x: 6x(2x + 3)."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El área de un rectángulo de lados (x + 2) y (x + 6) se expresa como:",
+          "options": [
+           "2x + 8",
+           "x² + 8x + 8",
+           "x² + 12",
+           "x² + 8x + 12"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "El área de un rectángulo es el producto de sus lados.",
+        "why": "(x + 2)(x + 6) = x² + 6x + 2x + 12 = x² + 8x + 12.",
+        "pasosSolucion": [
+         "Plantea el producto (x + 2)(x + 6).",
+         "Multiplica y reduce: x² + 8x + 12."
+        ]
+       },
+       {
+        "kind": "written",
+        "label": "Desarrolla y reduce (2x − 3)(x + 5) − 4(x − 2).",
+        "rubric": "Multiplica cada término de los binomios; reduce los términos semejantes; distribuye el −4 con el signo correcto; obtiene 2x² + 3x − 7",
+        "why": "La respuesta es 2x² + 3x − 7.",
+        "hint": "Primero desarrolla el producto de binomios y, por separado, distribuye el −4.",
+        "pasosSolucion": [
+         "(2x − 3)(x + 5) = 2x² + 10x − 3x − 15 = 2x² + 7x − 15.",
+         "−4(x − 2) = −4x + 8.",
+         "Suma: 2x² + 7x − 15 − 4x + 8 = 2x² + 3x − 7."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Ecuaciones e inecuaciones",
+    "goal": "Resuelve ecuaciones e inecuaciones con paréntesis e incógnitas en ambos lados, forma desigualdades y aplica el cambio de signo al dividir por un negativo.",
+    "steps": [
+     {
+      "title": "Resolver con paréntesis",
+      "text": [
+       "Primero distribuye el factor en el paréntesis y luego agrupa las incógnitas en un lado y los números en el otro.",
+       "Cada operación que aplicas a un lado debes aplicarla también al otro para mantener la igualdad."
+      ],
+      "flow": [
+       "3(x − 2) = 12",
+       "3x − 6 = 12",
+       "x = 6"
+      ]
+     },
+     {
+      "title": "Incógnitas en ambos lados",
+      "text": [
+       "Pasa los términos con x a un lado y los números al otro, cambiando el signo de lo que cambia de lado.",
+       "Reduce y divide por el coeficiente de x."
+      ],
+      "flow": [
+       "5x + 4 = 2x + 19",
+       "3x = 15",
+       "x = 5"
+      ]
+     },
+     {
+      "title": "Formar y resolver desigualdades",
+      "text": [
+       "«A lo más» se escribe ≤, «a lo menos» se escribe ≥, «menor que» se escribe < y «mayor que» se escribe >.",
+       "Al multiplicar o dividir una inecuación por un número negativo, el sentido de la desigualdad se invierte."
+      ],
+      "flow": [
+       "2x − 5 ≤ 11",
+       "x ≤ 8",
+       "−3x ≥ 12 → x ≤ −4"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Resuelve 4(x − 3) = 2x + 6 y luego −3x ≥ 12.",
+     "steps": [
+      "Distribuye: 4x − 12 = 2x + 6.",
+      "Agrupa: 4x − 2x = 6 + 12, es decir 2x = 18.",
+      "Divide: x = 9.",
+      "En −3x ≥ 12 se divide por −3 y se invierte el signo: x ≤ −4."
+     ],
+     "result": "La ecuación tiene solución x = 9 y la inecuación x ≤ −4."
+    },
+    "intro": "Distingue cuándo el sentido de la desigualdad se mantiene y cuándo se invierte.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Con paréntesis",
+       [
+        "3(x − 2) = 12",
+        "x = 6"
+       ],
+       "Distribuye y luego despeja."
+      ],
+      [
+       "Ambos lados",
+       [
+        "5x + 4 = 2x + 19",
+        "x = 5"
+       ],
+       "Agrupa las incógnitas en un solo lado."
+      ],
+      [
+       "Dividir por negativo",
+       [
+        "−3x ≥ 12",
+        "x ≤ −4"
+       ],
+       "El signo de la desigualdad se invierte."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m3-2",
+      "title": "Contenido 2: Ecuaciones e inecuaciones",
+      "prompt": "Resuelve cada ecuación o inecuación y comprueba tu respuesta.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El valor de x en 3(x − 2) = 12 es:",
+          "options": [
+           "2",
+           "4",
+           "6",
+           "18"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Distribuye el 3 y luego suma 6 en ambos lados.",
+        "why": "3x − 6 = 12 → 3x = 18 → x = 6.",
+        "pasosSolucion": [
+         "Distribuye: 3x − 6 = 12.",
+         "Suma 6: 3x = 18.",
+         "Divide por 3: x = 6."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Al resolver 5x + 4 = 2x + 19, se obtiene:",
+          "options": [
+           "3",
+           "5",
+           "7",
+           "15"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Resta 2x en ambos lados y luego resta 4.",
+        "why": "5x − 2x = 19 − 4 → 3x = 15 → x = 5.",
+        "pasosSolucion": [
+         "Agrupa: 3x = 15.",
+         "Divide por 3: x = 5."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "La solución de 2(x + 1) < 10 es:",
+          "options": [
+           "x < 4",
+           "x > 4",
+           "x < 5",
+           "x > 5"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Distribuye y resta 2 en ambos lados antes de dividir.",
+        "why": "2x + 2 < 10 → 2x < 8 → x < 4.",
+        "pasosSolucion": [
+         "Distribuye: 2x + 2 < 10.",
+         "Resta 2: 2x < 8.",
+         "Divide por 2: x < 4."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "La solución de −3x ≥ 12 es:",
+          "options": [
+           "x ≥ −4",
+           "x ≥ 4",
+           "x ≤ −4",
+           "x ≤ 4"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Al dividir por un número negativo cambia el sentido de la desigualdad.",
+        "why": "x ≤ 12 ÷ (−3) → x ≤ −4. El sentido se invierte porque se divide por −3.",
+        "pasosSolucion": [
+         "Divide por −3 e invierte el signo: x ≤ −4.",
+         "Comprueba con x = 0: 0 ≥ 12 es falso, coherente con x ≤ −4."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "«El doble de un número disminuido en 5 es a lo más 11» se escribe:",
+          "options": [
+           "2x − 5 < 11",
+           "2x + 5 ≤ 11",
+           "2x − 5 ≥ 11",
+           "2x − 5 ≤ 11"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "«Disminuido en 5» resta 5 y «a lo más» incluye la igualdad.",
+        "why": "El doble es 2x, disminuido en 5 es 2x − 5 y «a lo más 11» es ≤ 11.",
+        "pasosSolucion": [
+         "Traduce «disminuido en 5»: 2x − 5.",
+         "Traduce «a lo más»: ≤ 11."
+        ]
+       },
+       {
+        "kind": "written",
+        "label": "Resuelve la inecuación −2(x − 3) ≥ 4x + 6 y explica qué ocurre con el sentido de la desigualdad.",
+        "rubric": "Distribuye el −2 con los signos correctos; agrupa las incógnitas; al dividir por −6 invierte la desigualdad; obtiene x ≤ 0",
+        "why": "La respuesta es x ≤ 0, porque al dividir por −6 se invierte el sentido.",
+        "hint": "Después de agrupar queda −6x ≥ 0; cuida el signo al dividir.",
+        "pasosSolucion": [
+         "Distribuye: −2x + 6 ≥ 4x + 6.",
+         "Resta 4x y resta 6: −6x ≥ 0.",
+         "Divide por −6 e invierte: x ≤ 0."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Síntesis: Medidas de posición",
+    "goal": "Compara medidas por equivalencias, calcula cuartiles y percentiles, y construye e interpreta diagramas de caja.",
+    "steps": [
+     {
+      "title": "Equivalencias entre medidas",
+      "text": [
+       "Los cuartiles dividen los datos ordenados en cuatro partes iguales. Q1 deja el 25 % de los datos por debajo, Q2 el 50 % y Q3 el 75 %.",
+       "Por eso Q1 = P25, Q2 = P50 = mediana y Q3 = P75. El decil D5 también coincide con la mediana."
+      ],
+      "flow": [
+       "Q1 = P25",
+       "Q2 = P50 = Me = D5",
+       "Q3 = P75"
+      ]
+     },
+     {
+      "title": "Calcular cuartiles",
+      "text": [
+       "Ordena los datos de menor a mayor y ubica la mediana (Q2).",
+       "Q1 es la mediana de la mitad inferior y Q3 la mediana de la mitad superior. Si el número de datos es par, la mediana es el promedio de los dos centrales."
+      ],
+      "flow": [
+       "datos ordenados",
+       "Q2 = mediana",
+       "Q1 y Q3 = medianas de cada mitad"
+      ]
+     },
+     {
+      "title": "Construir e interpretar un diagrama de caja",
+      "text": [
+       "El diagrama de caja (box plot) marca el mínimo, Q1, la mediana, Q3 y el máximo. La caja va de Q1 a Q3 y la línea interior es la mediana.",
+       "Entre Q1 y Q3 está el 50 % central de los datos; el largo de la caja es el rango intercuartílico, Q3 − Q1.",
+       "Notación: el material de la profesora escribe los cuartiles como Q1, Q2 y Q3, mientras que el cuaderno usa C1, C2 y C3. Son las mismas medidas."
+      ],
+      "flow": [
+       "mínimo — Q1 | mediana | Q3 — máximo",
+       "caja = Q1 a Q3",
+       "Q3 − Q1 = rango intercuartílico"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Para los datos 3, 5, 6, 8, 9, 11, 12, calcula Q1, Q2 y Q3.",
+     "steps": [
+      "Son 7 datos ordenados, la mediana es el cuarto: Q2 = 8.",
+      "La mitad inferior es 3, 5, 6; su mediana es Q1 = 5.",
+      "La mitad superior es 9, 11, 12; su mediana es Q3 = 11."
+     ],
+     "result": "Q1 = 5, Q2 = 8 y Q3 = 11."
+    },
+    "intro": "Relaciona cada medida con el porcentaje de datos que deja por debajo.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Equivalencias",
+       [
+        "Q1 = P25",
+        "Q2 = P50 = Me"
+       ],
+       "Cada cuartil corresponde a un percentil."
+      ],
+      [
+       "Calcular",
+       [
+        "datos ordenados",
+        "mediana de cada mitad"
+       ],
+       "Q1 y Q3 son medianas de las mitades."
+      ],
+      [
+       "Diagrama de caja",
+       [
+        "Q1 | mediana | Q3",
+        "caja central"
+       ],
+       "La caja muestra el 50 % central de los datos."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "prep-m3-3",
+      "title": "Contenido 3: Compara medidas por equivalencias",
+      "prompt": "Elige la equivalencia correcta entre medidas de posición.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "¿Con qué percentil coincide Q3?",
+          "options": [
+           "P25",
+           "P50",
+           "P75",
+           "P90"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Q3 deja el 75 % de los datos por debajo.",
+        "why": "Q3 deja el 75 % de los datos por debajo, por lo tanto Q3 = P75.",
+        "pasosSolucion": [
+         "Recuerda que cada cuartil avanza 25 %.",
+         "Q3 = 3 · 25 % = 75 %, es decir P75."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "El percentil 50 equivale a:",
+          "options": [
+           "D3",
+           "Q2",
+           "Q3",
+           "P90"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "El percentil 50 deja la mitad de los datos por debajo.",
+        "why": "P50 es la mediana, que también se escribe Q2.",
+        "pasosSolucion": [
+         "P50 deja el 50 % por debajo.",
+         "La mediana coincide con Q2."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "prep-m3-4",
+      "title": "Contenido 3: Calcula medidas de posición",
+      "prompt": "Ordena los datos y calcula la medida pedida.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Para los datos 3, 5, 6, 8, 9, 11, 12, el valor de Q1 es:",
+          "options": [
+           "5",
+           "3",
+           "8",
+           "11"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Q1 es la mediana de la mitad inferior de los datos.",
+        "why": "La mediana es 8; la mitad inferior es 3, 5, 6, cuya mediana es 5. Entonces Q1 = 5.",
+        "pasosSolucion": [
+         "Ordena y ubica la mediana: 8.",
+         "Toma la mitad inferior 3, 5, 6.",
+         "Su mediana es 5."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Para los datos 2, 4, 4, 5, 7, 9, 10, 12, la mediana es:",
+          "options": [
+           "5",
+           "7",
+           "6",
+           "8"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Con 8 datos, promedia los dos valores centrales.",
+        "why": "Los centrales son el cuarto y quinto: 5 y 7. La mediana es (5 + 7) ÷ 2 = 6.",
+        "pasosSolucion": [
+         "Cuenta 8 datos, los centrales son 5 y 7.",
+         "Promedia: (5 + 7) ÷ 2 = 6."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Para los datos 4, 6, 7, 8, 10, 12, 14, 15, el valor de Q3 es:",
+          "options": [
+           "12",
+           "14",
+           "13",
+           "15"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Q3 es la mediana de la mitad superior.",
+        "why": "La mitad superior es 10, 12, 14, 15; su mediana es (12 + 14) ÷ 2 = 13. Entonces Q3 = 13.",
+        "pasosSolucion": [
+         "Divide en mitades: 4, 6, 7, 8 y 10, 12, 14, 15.",
+         "Mediana superior: (12 + 14) ÷ 2 = 13."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "prep-m3-5",
+      "title": "Contenido 3: Construye e interpreta un diagrama de caja",
+      "prompt": "Interpreta las partes del diagrama de caja.",
+      "cases": [
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "En un diagrama de caja, la caja se extiende entre:",
+          "options": [
+           "el mínimo y el máximo",
+           "Q1 y Q3",
+           "la mediana y Q3",
+           "Q1 y la mediana"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "La caja encierra el 50 % central de los datos.",
+        "why": "La caja va desde Q1 hasta Q3 y contiene el 50 % central de los datos.",
+        "pasosSolucion": [
+         "Recuerda qué porcentaje representa la caja.",
+         "Sus extremos son Q1 y Q3."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "La línea que se dibuja dentro de la caja representa:",
+          "options": [
+           "la media",
+           "el rango",
+           "la mediana",
+           "el mínimo"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Es la medida que divide los datos en dos mitades.",
+        "why": "La línea interior del diagrama de caja marca la mediana, es decir Q2.",
+        "pasosSolucion": [
+         "La mediana divide los datos en dos mitades.",
+         "En el box plot se dibuja dentro de la caja."
+        ]
+       },
+       {
+        "fields": [
+         {
+          "kind": "pick",
+          "label": "Si Q1 = 10 y Q3 = 18, ¿qué porcentaje de los datos está entre esos valores?",
+          "options": [
+           "25 %",
+           "50 %",
+           "75 %",
+           "100 %"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Entre Q1 y Q3 está la mitad central de los datos.",
+        "why": "Entre Q1 y Q3 se encuentra el 50 % central de los datos.",
+        "pasosSolucion": [
+         "Q1 deja 25 % por debajo y Q3 deja 75 %.",
+         "Entre ambos queda 75 % − 25 % = 50 %."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Guía de síntesis: expresiones algebraicas",
+    "goal": "Traduce enunciados a expresiones, despliega paréntesis y factoriza extrayendo el mayor factor común.",
+    "steps": [
+     {
+      "title": "Del enunciado a la expresión",
+      "text": [
+       "«El doble» es 2x, «el triple» es 3x, «aumentado en 5» suma 5 y «el triple de la edad de Juan más 5» es 3x + 5. El orden de las operaciones cambia el resultado.",
+       "Si la suma completa se multiplica, usa paréntesis: 2(x + 5) duplica toda la suma, mientras que 2x + 5 solo duplica x."
+      ],
+      "flow": [
+       "doble → 2x",
+       "triple → 3x",
+       "aumentado en 5 → + 5"
+      ]
+     },
+     {
+      "title": "Desplegar un paréntesis",
+      "text": [
+       "Multiplica el factor por cada término de adentro conservando los signos. Un signo menos delante cambia el signo de todos los términos.",
+       "Para dos binomios, multiplica cada término del primero por cada término del segundo y reduce los términos semejantes."
+      ],
+      "flow": [
+       "a(b + c) → ab + ac",
+       "(x + p)(x + q) → x² + (p + q)x + pq"
+      ]
+     },
+     {
+      "title": "Factorizar con el mayor factor común",
+      "text": [
+       "Busca el número y la potencia de cada letra que aparecen en todos los términos con el menor exponente. Ese es el mayor factor común.",
+       "Divide cada término por ese factor y escríbelo delante del paréntesis."
+      ],
+      "flow": [
+       "6x + 12 → 6(x + 2)",
+       "4x² + 8x → 4x(x + 2)"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Expresa «el triple de un número más 5» y luego despliega 3(x + 4).",
+     "steps": [
+      "El triple del número es 3x y sumar 5 da 3x + 5.",
+      "Para desplegar, multiplica 3 por x y por 4: 3x + 12."
+     ],
+     "result": "La expresión es 3x + 5 y 3(x + 4) = 3x + 12."
+    },
+    "intro": "Compara las transformaciones algebraicas antes de responder la guía.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Desplegar",
+       [
+        "3(x + 4)",
+        "3x + 12"
+       ],
+       "Distribuye el factor por cada término del paréntesis."
+      ],
+      [
+       "Productos",
+       [
+        "(x + 2)(x + 3)",
+        "x² + 5x + 6"
+       ],
+       "Multiplica cada término y reduce los semejantes."
+      ],
+      [
+       "Factorizar",
+       [
+        "6x + 12",
+        "6(x + 2)"
+       ],
+       "Saca el mayor factor común de todos los términos."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "guia-m3-1",
+      "title": "Contenido 1: Formula expresiones algebraicas",
+      "prompt": "Formula expresiones algebraicas. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 1",
+        "fields": [
+         {
+          "label": "¿Qué expresión algebraica representa «el doble de un número, aumentado en 5»?",
+          "kind": "pick",
+          "options": [
+           "2(x + 5)",
+           "2x + 5",
+           "x² + 5",
+           "2 + x + 5"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Distingue entre duplicar todo el resultado y duplicar solo el número y luego sumar.",
+        "why": "El doble del número es 2x; aumentado en 5 queda 2x + 5. La opción 2(x + 5) duplicaría también el 5.",
+        "pasosSolucion": [
+         "Traduce «el doble de un número» como 2x.",
+         "Aumentar en 5 suma 5 al final: 2x + 5."
+        ]
+       },
+       {
+        "label": "Pregunta 2",
+        "fields": [
+         {
+          "label": "La suma de tres números consecutivos, siendo x el menor de ellos, se expresa como:",
+          "kind": "pick",
+          "options": [
+           "3x",
+           "x + 3",
+           "3x + 3",
+           "x³"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Escribe los tres números consecutivos a partir de x y suma.",
+        "why": "Los consecutivos son x, x + 1 y x + 2; al sumar queda x + (x + 1) + (x + 2) = 3x + 3.",
+        "pasosSolucion": [
+         "Escribe el segundo número como x + 1 y el tercero como x + 2.",
+         "Suma los tres: 3x + 3."
+        ]
+       },
+       {
+        "label": "Pregunta 3",
+        "fields": [
+         {
+          "label": "El perímetro de un rectángulo de largo (a + 3) y ancho a se expresa como:",
+          "kind": "pick",
+          "options": [
+           "4a + 6",
+           "2a + 3",
+           "4a + 3",
+           "a² + 3a"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "El perímetro es el doble de la suma del largo y el ancho.",
+        "why": "Perímetro = 2[(a + 3) + a] = 2(2a + 3) = 4a + 6.",
+        "pasosSolucion": [
+         "Suma largo y ancho: (a + 3) + a = 2a + 3.",
+         "Multiplica por 2: 2(2a + 3) = 4a + 6."
+        ]
+       },
+       {
+        "label": "Pregunta 4",
+        "fields": [
+         {
+          "label": "Juan tiene x años. Su padre tiene 5 años más que el triple de la edad de Juan. ¿Qué expresión representa la edad del padre?",
+          "kind": "pick",
+          "options": [
+           "3(x + 5)",
+           "5x + 3",
+           "x + 15",
+           "3x + 5"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Primero el triple de la edad de Juan y después suma 5.",
+        "why": "El triple de x es 3x; 5 años más da 3x + 5. La opción 3(x + 5) triplicaría también esos 5 años.",
+        "pasosSolucion": [
+         "Traduce «el triple de la edad de Juan»: 3x.",
+         "Suma 5 años: 3x + 5."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-2",
+      "title": "Contenido 2: Multiplica y despliega paréntesis",
+      "prompt": "Multiplica y despliega paréntesis. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 5",
+        "fields": [
+         {
+          "label": "Al desplegar el paréntesis en 3(x + 4) se obtiene:",
+          "kind": "pick",
+          "options": [
+           "3x + 4",
+           "3x + 12",
+           "x + 12",
+           "3x + 7"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Multiplica el 3 por cada uno de los dos términos.",
+        "why": "3(x + 4) = 3·x + 3·4 = 3x + 12.",
+        "pasosSolucion": [
+         "Multiplica 3 por x: 3x.",
+         "Multiplica 3 por 4: 12.",
+         "Junta: 3x + 12."
+        ]
+       },
+       {
+        "label": "Pregunta 6",
+        "fields": [
+         {
+          "label": "Al desplegar el paréntesis en −2(a − 5) se obtiene:",
+          "kind": "pick",
+          "options": [
+           "−2a − 10",
+           "−2a − 5",
+           "−2a + 10",
+           "2a + 10"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Cuidado con el signo menos multiplicado por un número negativo.",
+        "why": "−2(a − 5) = −2·a + (−2)·(−5) = −2a + 10.",
+        "pasosSolucion": [
+         "Multiplica −2 por a: −2a.",
+         "Multiplica −2 por −5: +10.",
+         "Resultado: −2a + 10."
+        ]
+       },
+       {
+        "label": "Pregunta 7",
+        "fields": [
+         {
+          "label": "El producto (x + 2)(x + 3) es igual a:",
+          "kind": "pick",
+          "options": [
+           "x² + 5x + 6",
+           "x² + 6x + 5",
+           "x² + 5",
+           "x² + 6"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Multiplica cada término del primer binomio por cada término del segundo.",
+        "why": "(x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6.",
+        "pasosSolucion": [
+         "x·x = x², x·3 = 3x, 2·x = 2x, 2·3 = 6.",
+         "Reduce 3x + 2x = 5x y obtienes x² + 5x + 6."
+        ]
+       },
+       {
+        "label": "Pregunta 8",
+        "fields": [
+         {
+          "label": "El producto (a − 4)(a + 1) es igual a:",
+          "kind": "pick",
+          "options": [
+           "a² − 4",
+           "a² + 3a − 4",
+           "a² − 5a − 4",
+           "a² − 3a − 4"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Vigila los signos al multiplicar el término negativo.",
+        "why": "(a − 4)(a + 1) = a² + a − 4a − 4 = a² − 3a − 4.",
+        "pasosSolucion": [
+         "a·a = a², a·1 = a, −4·a = −4a, −4·1 = −4.",
+         "Reduce a − 4a = −3a y obtienes a² − 3a − 4."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-3",
+      "title": "Contenido 3: Desarrolla en un solo paréntesis",
+      "prompt": "Desarrolla en un solo paréntesis. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 9",
+        "fields": [
+         {
+          "label": "Al expresar 3(x + 2) + 5(x + 2) en un solo paréntesis, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "8(x + 2)",
+           "15(x + 2)",
+           "8(x + 4)",
+           "8x + 2"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Los dos términos comparten exactamente el mismo paréntesis.",
+        "why": "3(x + 2) + 5(x + 2) = (3 + 5)(x + 2) = 8(x + 2).",
+        "pasosSolucion": [
+         "Reconoce el factor común (x + 2).",
+         "Suma los coeficientes 3 + 5 = 8 y conserva el paréntesis."
+        ]
+       },
+       {
+        "label": "Pregunta 10",
+        "fields": [
+         {
+          "label": "Al expresar 7(a − 1) − 2(a − 1) en un solo paréntesis, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "9(a − 1)",
+           "5(a − 2)",
+           "5(a − 1)",
+           "5a − 1"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Restar 2 veces el paréntesis deja 7 − 2 coeficientes.",
+        "why": "7(a − 1) − 2(a − 1) = (7 − 2)(a − 1) = 5(a − 1).",
+        "pasosSolucion": [
+         "El factor común es (a − 1).",
+         "Resta los coeficientes 7 − 2 = 5 y conserva el paréntesis."
+        ]
+       },
+       {
+        "label": "Pregunta 11",
+        "fields": [
+         {
+          "label": "Al expresar 4(2m + n) + (2m + n) en un solo paréntesis, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "4(2m + n)",
+           "5(2m + n)",
+           "5(2m + 2n)",
+           "8m + n"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "El término suelto (2m + n) equivale a 1(2m + n).",
+        "why": "4(2m + n) + 1(2m + n) = (4 + 1)(2m + n) = 5(2m + n).",
+        "pasosSolucion": [
+         "Escribe el término suelto como 1(2m + n).",
+         "Suma 4 + 1 = 5 y conserva el paréntesis."
+        ]
+       },
+       {
+        "label": "Pregunta 12",
+        "fields": [
+         {
+          "label": "Al expresar x(y + 3) + 2(y + 3) en un solo paréntesis, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "x(y + 3)",
+           "(x + 2)y + 3",
+           "2x(y + 3)",
+           "(x + 2)(y + 3)"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "El factor común es el paréntesis completo (y + 3).",
+        "why": "x(y + 3) + 2(y + 3) = (x + 2)(y + 3).",
+        "pasosSolucion": [
+         "Identifica el factor común (y + 3).",
+         "Suma los coeficientes x + 2 y multiplica por el paréntesis."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-4",
+      "title": "Contenido 4: Factoriza en un solo paréntesis",
+      "prompt": "Factoriza en un solo paréntesis. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 13",
+        "fields": [
+         {
+          "label": "Al factorizar 6x + 12 extrayendo el mayor factor común, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "6(x + 12)",
+           "6(x + 6)",
+           "6(x + 2)",
+           "12(x + 6)"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Divide cada término por el factor que es común a ambos.",
+        "why": "El mayor factor común es 6; 6x ÷ 6 = x y 12 ÷ 6 = 2, así que 6x + 12 = 6(x + 2).",
+        "pasosSolucion": [
+         "Busca el mayor número que divide a 6 y 12: es 6.",
+         "Divide cada término por 6: x y 2.",
+         "Escribe 6(x + 2)."
+        ]
+       },
+       {
+        "label": "Pregunta 14",
+        "fields": [
+         {
+          "label": "Al factorizar 10a − 15 extrayendo el mayor factor común, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "5(2a − 3)",
+           "5(2a + 3)",
+           "10(a − 5)",
+           "5(a − 3)"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "El factor común numérico de 10 y 15 es 5.",
+        "why": "10a ÷ 5 = 2a y −15 ÷ 5 = −3, entonces 10a − 15 = 5(2a − 3).",
+        "pasosSolucion": [
+         "El mayor divisor común de 10 y 15 es 5.",
+         "Divide: 2a y −3.",
+         "Escribe 5(2a − 3)."
+        ]
+       },
+       {
+        "label": "Pregunta 15",
+        "fields": [
+         {
+          "label": "Al factorizar 4x² + 8x extrayendo el mayor factor común, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "4(x + 2)",
+           "2x(x + 4)",
+           "x(4x + 2)",
+           "4x(x + 2)"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "El factor común debe incluir también la potencia de x presente en ambos términos.",
+        "why": "El factor común es 4x: 4x² ÷ 4x = x y 8x ÷ 4x = 2, así que 4x² + 8x = 4x(x + 2).",
+        "pasosSolucion": [
+         "El mayor factor numérico es 4 y la x aparece en ambos términos.",
+         "Divide por 4x: x y 2.",
+         "Escribe 4x(x + 2)."
+        ]
+       },
+       {
+        "label": "Pregunta 16",
+        "fields": [
+         {
+          "label": "Al factorizar 9m³ − 6m² extrayendo el mayor factor común, se obtiene:",
+          "kind": "pick",
+          "options": [
+           "3m(3m² − 2)",
+           "3m²(3m − 2)",
+           "3m²(3m + 2)",
+           "9m(m − 6)"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Toma el menor exponente de m que aparece en los dos términos.",
+        "why": "El factor común es 3m²: 9m³ ÷ 3m² = 3m y −6m² ÷ 3m² = −2, así que 9m³ − 6m² = 3m²(3m − 2).",
+        "pasosSolucion": [
+         "El divisor común de 9 y 6 es 3; la menor potencia de m es m².",
+         "Divide por 3m²: 3m y −2.",
+         "Escribe 3m²(3m − 2)."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Guía de síntesis: ecuaciones e inecuaciones",
+    "goal": "Resuelve ecuaciones con paréntesis, forma desigualdades y despeja inecuaciones con incógnitas en ambos lados.",
+    "steps": [
+     {
+      "title": "Despejar paso a paso",
+      "text": [
+       "Despliega los paréntesis, agrupa los términos con la incógnita en un lado y los números en el otro, y finalmente divide por el coeficiente.",
+       "Al pasar un término al otro lado cambia su signo; lo que multiplica pasa dividiendo."
+      ],
+      "flow": [
+       "3(x − 2) = 12",
+       "x − 2 = 4",
+       "x = 6"
+      ]
+     },
+     {
+      "title": "Formar desigualdades",
+      "text": [
+       "«Menor que» se escribe <, «mayor que» >, «al menos» o «como mínimo» ≥ y «a lo más» ≤.",
+       "Al resolver una inecuación se despeja igual que una ecuación."
+      ],
+      "flow": [
+       "es menor que → <",
+       "es al menos → ≥",
+       "a lo más → ≤"
+      ]
+     },
+     {
+      "title": "Multiplicar o dividir por un negativo",
+      "text": [
+       "Si multiplicas o divides una inecuación por un número negativo, cambia el sentido de la desigualdad.",
+       "Con incógnitas en ambos lados, primero reúne las variables en un solo lado."
+      ],
+      "flow": [
+       "−2x < 10",
+       "x > −5"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Resuelve 5(x − 1) − 3(x + 2) = 1.",
+     "steps": [
+      "Despliega: 5x − 5 − 3x − 6 = 1.",
+      "Reduce: 2x − 11 = 1.",
+      "Suma 11 y divide por 2: 2x = 12, x = 6."
+     ],
+     "result": "x = 6."
+    },
+    "intro": "Repasa el despeje y las reglas de las desigualdades.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Ecuación",
+       [
+        "3x + 3 = 2x + 15",
+        "x = 4"
+       ],
+       "Agrupa las incógnitas en un lado y los números en el otro."
+      ],
+      [
+       "Inecuación",
+       [
+        "6x − 5 > 2x + 7",
+        "x > 3"
+       ],
+       "Despeja como una ecuación y conserva el sentido."
+      ],
+      [
+       "Signo negativo",
+       [
+        "−2x < 10",
+        "x > −5"
+       ],
+       "Al dividir por un negativo se invierte la desigualdad."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "guia-m3-5",
+      "title": "Contenido 5: Resuelve ecuaciones utilizando paréntesis",
+      "prompt": "Resuelve ecuaciones utilizando paréntesis. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 17",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 3(x − 2) = 12?",
+          "kind": "pick",
+          "options": [
+           "2",
+           "4",
+           "6",
+           "10"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Puedes dividir ambos lados por 3 antes de despejar.",
+        "why": "3(x − 2) = 12 lleva a x − 2 = 4 y luego x = 6.",
+        "pasosSolucion": [
+         "Divide ambos lados por 3: x − 2 = 4.",
+         "Suma 2: x = 6."
+        ]
+       },
+       {
+        "label": "Pregunta 18",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 2(x + 5) = x + 14?",
+          "kind": "pick",
+          "options": [
+           "4",
+           "2",
+           "6",
+           "8"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Despliega el paréntesis y reúne las x en un solo lado.",
+        "why": "2x + 10 = x + 14; restando x queda x + 10 = 14, así que x = 4.",
+        "pasosSolucion": [
+         "Despliega: 2x + 10 = x + 14.",
+         "Resta x: x + 10 = 14.",
+         "Resta 10: x = 4."
+        ]
+       },
+       {
+        "label": "Pregunta 19",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 5(x − 1) − 3(x + 2) = 1?",
+          "kind": "pick",
+          "options": [
+           "3",
+           "6",
+           "9",
+           "12"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Despliega ambos paréntesis cuidando los signos del segundo.",
+        "why": "5x − 5 − 3x − 6 = 1 reduce a 2x − 11 = 1, entonces 2x = 12 y x = 6.",
+        "pasosSolucion": [
+         "Despliega: 5x − 5 − 3x − 6.",
+         "Reduce: 2x − 11 = 1.",
+         "Suma 11 y divide por 2: x = 6."
+        ]
+       },
+       {
+        "label": "Pregunta 20",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 4(2x − 3) = 2(x + 3)?",
+          "kind": "pick",
+          "options": [
+           "1",
+           "2",
+           "4",
+           "3"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Despliega ambos lados y junta las incógnitas.",
+        "why": "8x − 12 = 2x + 6 lleva a 6x = 18, así que x = 3.",
+        "pasosSolucion": [
+         "Despliega: 8x − 12 = 2x + 6.",
+         "Resta 2x y suma 12: 6x = 18.",
+         "Divide por 6: x = 3."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-6",
+      "title": "Contenido 6: Forma y resuelve desigualdades",
+      "prompt": "Forma y resuelve desigualdades. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 21",
+        "fields": [
+         {
+          "label": "¿Qué desigualdad representa «un número aumentado en 7 es menor que 20»?",
+          "kind": "pick",
+          "options": [
+           "x + 7 > 20",
+           "x + 7 < 20",
+           "x − 7 < 20",
+           "7x < 20"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "«Aumentado en 7» es sumar y «menor que» es <.",
+        "why": "Un número aumentado en 7 es x + 7; ser menor que 20 se escribe x + 7 < 20.",
+        "pasosSolucion": [
+         "Traduce «aumentado en 7»: x + 7.",
+         "Traduce «menor que 20»: < 20."
+        ]
+       },
+       {
+        "label": "Pregunta 22",
+        "fields": [
+         {
+          "label": "¿Qué desigualdad representa «el triple de un número es al menos 18»?",
+          "kind": "pick",
+          "options": [
+           "3x ≤ 18",
+           "3x > 18",
+           "3x ≥ 18",
+           "x + 3 ≥ 18"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "«Al menos» significa mayor o igual.",
+        "why": "El triple es 3x y «al menos 18» se escribe ≥ 18, así que la desigualdad es 3x ≥ 18.",
+        "pasosSolucion": [
+         "Traduce «el triple»: 3x.",
+         "«Al menos 18» es ≥ 18."
+        ]
+       },
+       {
+        "label": "Pregunta 23",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la desigualdad x + 5 > 12?",
+          "kind": "pick",
+          "options": [
+           "x > 7",
+           "x < 7",
+           "x > 17",
+           "x < 17"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Resta 5 en ambos lados sin cambiar el sentido.",
+        "why": "Restando 5 queda x > 7.",
+        "pasosSolucion": [
+         "Resta 5 en ambos lados.",
+         "12 − 5 = 7, por lo que x > 7."
+        ]
+       },
+       {
+        "label": "Pregunta 24",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la desigualdad −2x < 10?",
+          "kind": "pick",
+          "options": [
+           "x < −5",
+           "x < 5",
+           "x > 5",
+           "x > −5"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Al dividir por un número negativo, la desigualdad se invierte.",
+        "why": "−2x < 10 se divide por −2 y cambia el sentido: x > −5.",
+        "pasosSolucion": [
+         "Divide ambos lados por −2.",
+         "Invierte el signo: x > −5."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-7",
+      "title": "Contenido 7: Resuelve inecuaciones",
+      "prompt": "Resuelve inecuaciones. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 25",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 3x − 4 < 11?",
+          "kind": "pick",
+          "options": [
+           "x > 5",
+           "x < 5",
+           "x < 7",
+           "x < 3"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Suma 4 y luego divide por el coeficiente positivo de x.",
+        "why": "3x < 15, entonces x < 5.",
+        "pasosSolucion": [
+         "Suma 4: 3x < 15.",
+         "Divide por 3: x < 5."
+        ]
+       },
+       {
+        "label": "Pregunta 26",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 2x + 7 ≥ 1?",
+          "kind": "pick",
+          "options": [
+           "x ≥ 3",
+           "x ≤ −3",
+           "x ≥ −3",
+           "x ≥ −4"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Resta 7 y divide por 2, que no cambia el sentido.",
+        "why": "2x ≥ −6 y x ≥ −3.",
+        "pasosSolucion": [
+         "Resta 7: 2x ≥ −6.",
+         "Divide por 2: x ≥ −3."
+        ]
+       },
+       {
+        "label": "Pregunta 27",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 5 − x > 2?",
+          "kind": "pick",
+          "options": [
+           "x > 3",
+           "x > −3",
+           "x < −3",
+           "x < 3"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Al aislar −x y multiplicar por −1, invierte el signo.",
+        "why": "5 − x > 2 lleva a −x > −3; multiplicando por −1 queda x < 3.",
+        "pasosSolucion": [
+         "Resta 5: −x > −3.",
+         "Multiplica por −1 e invierte: x < 3."
+        ]
+       },
+       {
+        "label": "Pregunta 28",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 4(x − 1) ≤ 12?",
+          "kind": "pick",
+          "options": [
+           "x ≤ 4",
+           "x ≤ 2",
+           "x ≤ 13",
+           "x ≥ 4"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Puedes dividir ambos lados por 4 antes de despejar.",
+        "why": "4(x − 1) ≤ 12 da x − 1 ≤ 3 y x ≤ 4.",
+        "pasosSolucion": [
+         "Divide por 4: x − 1 ≤ 3.",
+         "Suma 1: x ≤ 4."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-8",
+      "title": "Contenido 8: Resuelve ecuaciones e inecuaciones con incógnitas en ambos lados",
+      "prompt": "Resuelve ecuaciones e inecuaciones con incógnitas en ambos lados. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 29",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 5x + 3 = 2x + 15?",
+          "kind": "pick",
+          "options": [
+           "3",
+           "6",
+           "4",
+           "18"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Resta 2x en ambos lados y luego el 3.",
+        "why": "3x + 3 = 15, entonces 3x = 12 y x = 4.",
+        "pasosSolucion": [
+         "Resta 2x: 3x + 3 = 15.",
+         "Resta 3: 3x = 12.",
+         "Divide por 3: x = 4."
+        ]
+       },
+       {
+        "label": "Pregunta 30",
+        "fields": [
+         {
+          "label": "¿Cuál es el valor de x en la ecuación 7x − 8 = 3x + 4?",
+          "kind": "pick",
+          "options": [
+           "3",
+           "1",
+           "2",
+           "12"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Junta las x restando 3x en ambos lados.",
+        "why": "4x − 8 = 4, entonces 4x = 12 y x = 3.",
+        "pasosSolucion": [
+         "Resta 3x: 4x − 8 = 4.",
+         "Suma 8: 4x = 12.",
+         "Divide por 4: x = 3."
+        ]
+       },
+       {
+        "label": "Pregunta 31",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 6x − 5 > 2x + 7?",
+          "kind": "pick",
+          "options": [
+           "x < 3",
+           "x > 3",
+           "x > 12",
+           "x > 2"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Resta 2x y suma 5 para agrupar.",
+        "why": "4x > 12, entonces x > 3.",
+        "pasosSolucion": [
+         "Resta 2x: 4x − 5 > 7.",
+         "Suma 5: 4x > 12.",
+         "Divide por 4: x > 3."
+        ]
+       },
+       {
+        "label": "Pregunta 32",
+        "fields": [
+         {
+          "label": "¿Cuál es la solución de la inecuación 3x + 10 ≤ 5x − 2?",
+          "kind": "pick",
+          "options": [
+           "x ≤ 6",
+           "x ≤ 4",
+           "x ≥ 4",
+           "x ≥ 6"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Pasa las x a un lado; cuidado con restar 5x y quedar con coeficiente negativo.",
+        "why": "10 ≤ 2x − 2 lleva a 12 ≤ 2x, es decir x ≥ 6.",
+        "pasosSolucion": [
+         "Resta 3x: 10 ≤ 2x − 2.",
+         "Suma 2: 12 ≤ 2x.",
+         "Divide por 2: x ≥ 6."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Guía de síntesis: medidas de posición",
+    "goal": "Compara percentiles, deciles, cuartiles y quintiles, calcula medidas de posición e interpreta diagramas de cajón.",
+    "steps": [
+     {
+      "title": "Equivalencias entre medidas",
+      "text": [
+       "Un decil Dₖ equivale al percentil 10k; un cuartil Cₖ al percentil 25k y un quintil Qₖ al percentil 20k. La mediana es D₅, C₂ o P₅₀.",
+       "Para comparar medidas, conviértelas todas a percentil y luego compara."
+      ],
+      "flow": [
+       "Dₖ → P₁₀ₖ",
+       "Cₖ → P₂₅ₖ",
+       "Qₖ → P₂₀ₖ"
+      ]
+     },
+     {
+      "title": "Calcular cuartiles",
+      "text": [
+       "Ordena los datos. La mediana es Q₂. El primer cuartil es la mediana de la mitad inferior y el tercer cuartil la mediana de la mitad superior.",
+       "En un diagrama de cajón, la caja va de Q₁ a Q₃ y la línea central es Q₂; el rango intercuartil es Q₃ − Q₁."
+      ],
+      "flow": [
+       "Q₁",
+       "Q₂ = mediana",
+       "Q₃"
+      ]
+     },
+     {
+      "title": "Ojo con la notación de esta guía",
+      "text": [
+       "En esta guía los cuartiles se escriben con Q (Q₁, Q₂, Q₃).",
+       "En cambio, las lecciones del cuadernillo escriben los cuartiles con C (C₁, C₂, C₃) y reservan la Q para los quintiles. Al pasar de un texto a otro, revisa qué significa cada letra."
+      ],
+      "flow": [
+       "guía: Q = cuartil",
+       "cuadernillo: C = cuartil",
+       "cuadernillo: Q = quintil"
+      ]
+     }
+    ],
+    "worked": {
+     "prompt": "Dados 2, 4, 6, 8, 10, 12, 14, 16, calcula Q₂ y el rango intercuartil si Q₁ = 5 y Q₃ = 13.",
+     "steps": [
+      "Con 8 datos ordenados, Q₂ es el promedio de los dos centrales: (8 + 10) ÷ 2 = 9.",
+      "El rango intercuartil es Q₃ − Q₁ = 13 − 5 = 8."
+     ],
+     "result": "Q₂ = 9 y el rango intercuartil es 8."
+    },
+    "intro": "Compara los nombres de las medidas y su cálculo.",
+    "visual": {
+     "kind": "scenes",
+     "choices": [
+      [
+       "Equivalencias",
+       [
+        "D₇ = P₇₀",
+        "Q₂ (cuartil) = P₅₀"
+       ],
+       "Convierte a percentil para comparar."
+      ],
+      [
+       "Cuartiles",
+       [
+        "Q₁ = P₂₅",
+        "Q₃ = P₇₅"
+       ],
+       "Cada cuartil abarca un 25 % acumulado."
+      ],
+      [
+       "Diagrama de cajón",
+       [
+        "Q₁ — Q₂ — Q₃",
+        "caja central"
+       ],
+       "El 50 % central está entre Q₁ y Q₃."
+      ]
+     ]
+    },
+    "exercises": [
+     {
+      "id": "guia-m3-9",
+      "title": "Contenido 9: Compara medidas de posición, mediante equivalencias",
+      "prompt": "Compara medidas de posición, mediante equivalencias. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 33",
+        "fields": [
+         {
+          "label": "¿Qué percentil equivale al segundo cuartil (Q2)?",
+          "kind": "pick",
+          "options": [
+           "P25",
+           "P50",
+           "P75",
+           "P100"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "El segundo cuartil divide los datos por la mitad.",
+        "why": "Q₂ equivale a P₅₀, porque 2 × 25 = 50; coincide con la mediana.",
+        "pasosSolucion": [
+         "Un cuartil avanza 25 puntos porcentuales.",
+         "El segundo cuartil llega a 2 × 25 = 50, es decir P₅₀."
+        ]
+       },
+       {
+        "label": "Pregunta 34",
+        "fields": [
+         {
+          "label": "El decil 7 (D7) equivale al percentil:",
+          "kind": "pick",
+          "options": [
+           "P7",
+           "P17",
+           "P70",
+           "P77"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Cada decil avanza 10 puntos porcentuales.",
+        "why": "D₇ = P₇₀ porque 7 × 10 = 70.",
+        "pasosSolucion": [
+         "Multiplica el orden del decil por 10.",
+         "7 × 10 = 70, así que D₇ = P₇₀."
+        ]
+       },
+       {
+        "label": "Pregunta 35",
+        "fields": [
+         {
+          "label": "¿Cuál de las siguientes medidas es equivalente a la mediana?",
+          "kind": "pick",
+          "options": [
+           "D5",
+           "Q3",
+           "P5",
+           "D10"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "La mediana es el punto que deja 50 % a cada lado.",
+        "why": "La mediana es D₅, porque el quinto decil llega al 50 %.",
+        "pasosSolucion": [
+         "La mediana corresponde al percentil 50.",
+         "El decil que llega a 50 es D₅."
+        ]
+       },
+       {
+        "label": "Pregunta 36",
+        "fields": [
+         {
+          "label": "¿Cuál de las siguientes igualdades entre medidas de posición es correcta?",
+          "kind": "pick",
+          "options": [
+           "Q1 = P50",
+           "Q3 = P25",
+           "D5 = P75",
+           "D2 = P20"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "Convierte cada medida a percentil y busca la que coincide.",
+        "why": "D₂ = P₂₀ porque 2 × 10 = 20. Las otras no coinciden: Q₁ = P₂₅, Q₃ = P₇₅ y D₅ = P₅₀.",
+        "pasosSolucion": [
+         "Convierte cada opción a percentil.",
+         "Solo D₂ = P₂₀ coincide."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-10",
+      "title": "Contenido 10: Calcula medidas de posición",
+      "prompt": "Calcula medidas de posición. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 37",
+        "fields": [
+         {
+          "label": "Dados los datos 2, 4, 6, 8, 10, 12, 14, 16, ¿cuál es el valor del segundo cuartil (Q2)?",
+          "kind": "pick",
+          "options": [
+           "8",
+           "10",
+           "9",
+           "12"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Con una cantidad par de datos, promedia los dos valores centrales.",
+        "why": "Los dos datos centrales son 8 y 10; su promedio es 9, que es Q₂ y la mediana.",
+        "pasosSolucion": [
+         "Ordena: 2, 4, 6, 8, 10, 12, 14, 16.",
+         "Toma los centrales 8 y 10 y promedia: (8 + 10) ÷ 2 = 9."
+        ]
+       },
+       {
+        "label": "Pregunta 38",
+        "fields": [
+         {
+          "label": "Dados los datos 3, 5, 7, 9, 11, 13, 15, 17, ¿cuál es el valor del primer cuartil (Q1)?",
+          "kind": "pick",
+          "options": [
+           "6",
+           "5",
+           "7",
+           "9"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "El primer cuartil es la mediana de la mitad inferior.",
+        "why": "La mitad inferior es 3, 5, 7, 9; su mediana es (5 + 7) ÷ 2 = 6.",
+        "pasosSolucion": [
+         "Separa la mitad inferior: 3, 5, 7, 9.",
+         "Promedia los centrales 5 y 7: Q₁ = 6."
+        ]
+       },
+       {
+        "label": "Pregunta 39",
+        "fields": [
+         {
+          "label": "En un grupo de 40 estudiantes, ¿cuántos de ellos se ubican por debajo del percentil 25?",
+          "kind": "pick",
+          "options": [
+           "4",
+           "10",
+           "15",
+           "25"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "El percentil 25 deja por debajo el 25 % de los datos.",
+        "why": "El 25 % de 40 es 0,25 × 40 = 10 estudiantes.",
+        "pasosSolucion": [
+         "Calcula el 25 % de 40.",
+         "0,25 × 40 = 10."
+        ]
+       },
+       {
+        "label": "Pregunta 40",
+        "fields": [
+         {
+          "label": "Dados los datos 2, 3, 5, 6, 8, 9, 11, 12, ¿cuál es el valor del tercer cuartil (Q3)?",
+          "kind": "pick",
+          "options": [
+           "8,5",
+           "9",
+           "11",
+           "10"
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "El tercer cuartil es la mediana de la mitad superior.",
+        "why": "La mitad superior es 8, 9, 11, 12; su mediana es (9 + 11) ÷ 2 = 10.",
+        "pasosSolucion": [
+         "Separa la mitad superior: 8, 9, 11, 12.",
+         "Promedia los centrales 9 y 11: Q₃ = 10."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     },
+     {
+      "id": "guia-m3-11",
+      "title": "Contenido 11: Construye e interpreta medidas de posición",
+      "prompt": "Construye e interpreta medidas de posición. Elige la alternativa correcta en cada pregunta.",
+      "cases": [
+       {
+        "label": "Pregunta 41",
+        "fields": [
+         {
+          "label": "Una estudiante obtuvo un puntaje en el percentil 80 en una prueba. Esto significa que:",
+          "kind": "pick",
+          "options": [
+           "respondió correctamente el 80 % de las preguntas.",
+           "el 20 % de los estudiantes obtuvo un puntaje menor que el suyo.",
+           "su puntaje fue de 80 puntos.",
+           "aproximadamente el 80 % de los estudiantes obtuvo un puntaje igual o inferior al suyo."
+          ],
+          "answer": 3
+         }
+        ],
+        "hint": "El percentil mide la posición respecto del grupo, no el porcentaje de logro.",
+        "why": "Estar en el percentil 80 indica que cerca del 80 % del grupo obtuvo un puntaje igual o menor; no significa acertar el 80 % ni tener 80 puntos.",
+        "pasosSolucion": [
+         "Recuerda que el percentil es una posición acumulada del grupo.",
+         "P₈₀ deja bajo sí alrededor del 80 % de los puntajes."
+        ]
+       },
+       {
+        "label": "Pregunta 42",
+        "fields": [
+         {
+          "label": "En un diagrama de cajón, el valor mínimo es 10, Q1 = 20, Q2 = 30, Q3 = 50 y el valor máximo es 70. El 50 % central de los datos se encuentra entre:",
+          "kind": "pick",
+          "options": [
+           "20 y 50",
+           "20 y 30",
+           "30 y 50",
+           "10 y 70"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "El 50 % central está entre el primer y el tercer cuartil.",
+        "why": "La caja va de Q₁ a Q₃, es decir de 20 a 50, y contiene el 50 % central de los datos.",
+        "pasosSolucion": [
+         "Ubica Q₁ = 20 y Q₃ = 50.",
+         "La caja entre ellos encierra el 50 % central."
+        ]
+       },
+       {
+        "label": "Pregunta 43",
+        "fields": [
+         {
+          "label": "En un diagrama de cajón, el valor mínimo es 10, Q1 = 20, Q2 = 30, Q3 = 50 y el valor máximo es 70. ¿Qué porcentaje de los datos es menor o igual que 30?",
+          "kind": "pick",
+          "options": [
+           "25 %",
+           "75 %",
+           "50 %",
+           "30 %"
+          ],
+          "answer": 2
+         }
+        ],
+        "hint": "Q₂ es la mediana y acumula la mitad de los datos.",
+        "why": "Como Q₂ = 30 es la mediana, aproximadamente el 50 % de los datos es menor o igual que 30.",
+        "pasosSolucion": [
+         "Reconoce que Q₂ = 30 es la mediana.",
+         "La mediana deja el 50 % de los datos por debajo."
+        ]
+       },
+       {
+        "label": "Pregunta 44",
+        "fields": [
+         {
+          "label": "En las edades de un grupo de personas, el primer cuartil es Q1 = 12 y el tercer cuartil es Q3 = 18. ¿Cuál es el rango intercuartil (Q3 − Q1)?",
+          "kind": "pick",
+          "options": [
+           "30",
+           "6",
+           "15",
+           "3"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "El rango intercuartil es la diferencia entre Q₃ y Q₁.",
+        "why": "Q₃ − Q₁ = 18 − 12 = 6.",
+        "pasosSolucion": [
+         "Identifica Q₁ = 12 y Q₃ = 18.",
+         "Resta: 18 − 12 = 6."
+        ]
+       }
+      ],
+      "reference": "",
+      "excerpt": ""
+     }
+    ]
+   },
+   {
+    "title": "Autoevaluación",
+    "recap": true,
+    "goal": "Cierra la unidad con un repaso de verdadero o falso.",
+    "exercises": [
+     {
+      "id": "m3-repaso-1",
+      "title": "Segundo cuartil",
+      "prompt": "El segundo cuartil es igual a la mediana.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "C₂ representa la posición central, el equivalente a P₅₀ en la guía.",
+        "pasosSolucion": [
+         "Cada cuartil acumula un 25 % adicional. Ubica la posición del segundo.",
+         "Compara ese punto con el dato central. Ambos dividen los datos ordenados en dos mitades."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m3-repaso-2",
+      "title": "Decil 7",
+      "prompt": "El decil 7 equivale al percentil 7.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 1
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "D₇ equivale a P₇₀.",
+        "pasosSolucion": [
+         "Los deciles dividen los datos en diez partes. Cada paso corresponde a 10 puntos porcentuales.",
+         "Multiplica el número del decil por 10 para encontrar su percentil equivalente."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m3-repaso-3",
+      "title": "Frecuencia anterior",
+      "prompt": "Para datos en intervalos se usa la frecuencia acumulada de la fila anterior.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "La fórmula usa F anterior y también f de la fila elegida.",
+        "pasosSolucion": [
+         "Elige el primer intervalo cuya F alcanza la posición buscada.",
+         "Resta la frecuencia acumulada de la fila anterior a la posición. La diferencia dice cuántos datos avanzas dentro del intervalo elegido."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m3-repaso-4",
+      "title": "El cajón",
+      "prompt": "El cajón contiene el 50 % central de los datos.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "Va de C₁ a C₃ e indica el 50 % central.",
+        "pasosSolucion": [
+         "Ubica C₁ y C₃ como los bordes del cajón. Marcan el 25 % y el 75 % acumulados.",
+         "Resta ambos porcentajes para obtener la proporción comprendida dentro del cajón."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "m3-repaso-5",
+      "title": "Posición decimal",
+      "prompt": "Si la posición es 39,2, se busca la primera F mayor o igual a 40.",
+      "reference": "",
+      "cases": [
+       {
+        "label": "",
+        "fields": [
+         {
+          "label": "Elige tu respuesta",
+          "kind": "pick",
+          "options": [
+           "Verdadero",
+           "Falso"
+          ],
+          "answer": 0
+         }
+        ],
+        "hint": "Revisa el concepto en los temas de esta unidad.",
+        "why": "La primera F que alcanza 39,2 es la primera F igual o superior a 40.",
+        "pasosSolucion": [
+         "El dato de posición 39,2 requiere buscar una posición entera que la alcance.",
+         "Como F siempre es entera, la primera que cumple F ≥ 39,2 también es la primera que cumple F ≥ 40."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "t": "Percentil",
+   "d": "Divide los datos ordenados en 100 partes: P_k deja aproximadamente k % de los datos por debajo.",
+   "e": "P₃₀ ≈ 30 % acumulado y ≈ 70 % hacia arriba."
+  },
+  {
+   "t": "Decil",
+   "d": "Divide los datos ordenados en 10 partes; cada salto equivale a 10 puntos de percentil.",
+   "e": "D₅ = P₅₀ porque 5 × 10 = 50."
+  },
+  {
+   "t": "Quintil",
+   "d": "Divide los datos ordenados en 5 partes; se escribe Q y cada salto vale 20 puntos de percentil.",
+   "e": "Q₂ = P₄₀ porque 2 × 20 = 40."
+  },
+  {
+   "t": "Cuartil",
+   "d": "Divide los datos ordenados en 4 partes; se escribe C y cada salto vale 25 puntos de percentil.",
+   "e": "C₃ = P₇₅ porque 3 × 25 = 75."
+  },
+  {
+   "t": "Mediana",
+   "d": "Valor central de la lista ordenada; coincide con el segundo cuartil y el quinto decil.",
+   "e": "C₂ = D₅ = P₅₀."
+  },
+  {
+   "t": "Rango",
+   "d": "Diferencia entre el máximo y el mínimo de los datos.",
+   "e": "Máximo 9 y mínimo 2: rango = 9 − 2 = 7."
+  },
+  {
+   "t": "Rango intercuartílico",
+   "d": "Ancho de la caja del diagrama: se obtiene restando C₃ − C₁.",
+   "e": "C₁ = 2 y C₃ = 7: 7 − 2 = 5."
+  },
+  {
+   "t": "Frecuencia (f)",
+   "d": "Número de veces que aparece un valor o un intervalo en la tabla.",
+   "e": "5 estudiantes con 2 h: f = 5."
+  },
+  {
+   "t": "Frecuencia acumulada (F)",
+   "d": "Suma de las f hasta esa fila; la última F siempre es igual a N.",
+   "e": "f: 3, 5, 2 → F: 3, 8, 10 y N = 10."
+  },
+  {
+   "t": "Posición",
+   "d": "Lugar que ocupa la medida en los datos ordenados: k × N ÷ 100 (o ÷ 4, ÷ 5, ÷ 10); si sale decimal, sube al entero siguiente.",
+   "e": "P₆₀ con N = 10: 60 × 10 ÷ 100 = 6, se busca el 6.º dato."
+  },
+  {
+   "t": "Intervalo de clase",
+   "d": "Tramo en que se agrupan los datos, con límite inferior y superior; su amplitud es A = superior − inferior.",
+   "e": "[10, 20[ tiene A = 20 − 10 = 10."
+  },
+  {
+   "t": "Interpolación",
+   "d": "Método para estimar un valor dentro de un intervalo cuando no se conocen los datos exactos del tramo.",
+   "e": "10 + 10 × (20 − 10) ÷ 20 = 15."
+  },
+  {
+   "t": "Diagrama de cajón y bigotes",
+   "d": "Resumen gráfico: caja entre C₁ y C₃ con una raya en C₂, y bigotes que unen el mínimo con C₁ y C₃ con el máximo.",
+   "e": "Con mín 10, C₁ 14, C₂ 15, C₃ 17 y máx 19, la caja va de 14 a 17."
+  },
+  {
+   "t": "Expresión algebraica",
+   "d": "Combinación de números, letras y operaciones con sentido matemático.",
+   "e": "2x + 5 es una expresión algebraica."
+  },
+  {
+   "t": "Término semejante",
+   "d": "Términos con la misma letra y el mismo exponente; se pueden sumar o restar entre sí.",
+   "e": "3x y 5x son semejantes; 3x y 3x² no lo son."
+  },
+  {
+   "t": "Factorizar",
+   "d": "Escribir una expresión como producto de sus factores.",
+   "e": "6x + 9 = 3(2x + 3)."
+  },
+  {
+   "t": "Ecuación",
+   "d": "Igualdad con una incógnita; se resuelve hallando el valor que la hace verdadera.",
+   "e": "2x + 5 = 13 → 2x = 8 → x = 4."
+  },
+  {
+   "t": "Inecuación",
+   "d": "Desigualdad con una incógnita; la solución es un conjunto de valores que la cumplen.",
+   "e": "3x + 2 > 11 → 3x > 9 → x > 3."
+  }
+ ],
+ "labs": {
+  "equivalencias": {
+   "id": "equivalencias",
+   "type": "clasificador",
+   "title": "Clasificador: ¿qué medida de posición es?",
+   "intro": "Lee cada enunciado y elige la medida de posición que describe. Usa la notación de la guía: P percentil, D decil, Q quintil y C cuartil.",
+   "options": [
+    {
+     "id": "percentil",
+     "label": "Percentil",
+     "def": "El percentil P divide los datos en 100 partes; cada salto vale 1 punto porcentual."
+    },
+    {
+     "id": "decil",
+     "label": "Decil",
+     "def": "El decil D divide los datos en 10 partes; cada salto vale 10 puntos de percentil."
+    },
+    {
+     "id": "quintil",
+     "label": "Quintil",
+     "def": "El quintil Q divide los datos en 5 partes; cada salto vale 20 puntos de percentil."
+    },
+    {
+     "id": "cuartil",
+     "label": "Cuartil",
+     "def": "El cuartil C divide los datos en 4 partes; cada salto vale 25 puntos de percentil."
+    }
+   ],
+   "items": [
+    {
+     "text": "Se escribe con Q y, cuando es Q₂, deja el 40 % de los datos por debajo.",
+     "answer": "quintil",
+     "why": "El quintil usa Q y cada salto vale 20 puntos: Q₂ = P₄₀."
+    },
+    {
+     "text": "C₃ deja aproximadamente el 75 % de los datos por debajo.",
+     "answer": "cuartil",
+     "why": "El cuartil usa C y cada salto vale 25 puntos: 3 × 25 = 75."
+    },
+    {
+     "text": "D₇ equivale al percentil 70.",
+     "answer": "decil",
+     "why": "El decil usa D y cada salto vale 10 puntos: 7 × 10 = 70."
+    },
+    {
+     "text": "P₉₀ señala el punto donde se acumula aproximadamente el 90 % de los datos.",
+     "answer": "percentil",
+     "why": "La notación P indica percentil y el número es el porcentaje acumulado."
+    },
+    {
+     "text": "C₂ siempre coincide con la mediana de los datos ordenados.",
+     "answer": "cuartil",
+     "why": "El segundo cuartil parte la lista en dos mitades, así que es la mediana."
+    },
+    {
+     "text": "Q₄ = P₈₀ porque 4 × 20 = 80.",
+     "answer": "quintil",
+     "why": "Para traducir un quintil a percentil se multiplica por 20."
+    },
+    {
+     "text": "Cada salto de esta medida vale 10 puntos de percentil: por eso D₆ = P₆₀.",
+     "answer": "decil",
+     "why": "El decil divide los datos en 10 partes, así que su salto es 10."
+    },
+    {
+     "text": "Se escribe con P y su salto más pequeño es de 1 punto: P₃₀.",
+     "answer": "percentil",
+     "why": "El percentil avanza de 1 en 1 punto porcentual."
+    }
+   ]
+  },
+  "procedimientos": {
+   "id": "procedimientos",
+   "type": "clasificador",
+   "title": "Clasificador: ¿qué procedimiento corresponde?",
+   "intro": "Lee cada situación y elige el procedimiento de la unidad que corresponde usar.",
+   "options": [
+    {
+     "id": "sueltos",
+     "label": "Datos sueltos",
+     "def": "Con datos sueltos ordenas la lista y buscas el lugar directamente con k × N ÷ 100."
+    },
+    {
+     "id": "intervalos",
+     "label": "Datos en intervalos",
+     "def": "Con datos en intervalos usas la F acumulada y estimas el valor dentro del tramo con interpolación."
+    },
+    {
+     "id": "equiv",
+     "label": "Traducir medidas",
+     "def": "Traducir entre P, D, Q y C multiplicando por 10, 20 o 25 según la medida."
+    },
+    {
+     "id": "cajon",
+     "label": "Diagrama de cajón",
+     "def": "El diagrama resume mínimo, C₁, C₂, C₃ y máximo en una caja con sus bigotes."
+    }
+   ],
+   "items": [
+    {
+     "text": "Tienes N = 10 y calculas P₆₀: 60 × 10 ÷ 100 = 6, así que buscas el 6.º dato de la lista ordenada.",
+     "answer": "sueltos",
+     "why": "La posición se lee directo en la lista ordenada, sin tabla de intervalos."
+    },
+    {
+     "text": "Traduces Q₂ a percentil: 2 × 20 = 40, así que Q₂ = P₄₀.",
+     "answer": "equiv",
+     "why": "Es una equivalencia entre medidas: el quintil se multiplica por 20."
+    },
+    {
+     "text": "Estás en el tramo [10, 20[ y calculas 10 + 10 × (20 − 10) ÷ 20 = 15.",
+     "answer": "intervalos",
+     "why": "Se interpola dentro del intervalo con el límite inferior, la amplitud y la F anterior."
+    },
+    {
+     "text": "Dibujas una caja que va de C₁ = 14 a C₃ = 17 con una raya en C₂ = 15.",
+     "answer": "cajon",
+     "why": "Es el diagrama de cajón y bigotes: la caja son los cuartiles centrales."
+    },
+    {
+     "text": "Hay intervalos [100, 150[ con f = 10 y [150, 200[ con f = 25; con N = 140 buscas C₁ y la posición 35 cae en el segundo tramo.",
+     "answer": "intervalos",
+     "why": "La posición 35 = 25 × 140 ÷ 100 se busca en la primera F ≥ 35, dentro de un intervalo."
+    },
+    {
+     "text": "Un extremo de la caja coincide con su cuartil, así que el bigote de ese lado no se dibuja porque mide 0.",
+     "answer": "cajon",
+     "why": "El bigote une el mínimo con C₁ o C₃ con el máximo; si coinciden, su longitud es cero."
+    },
+    {
+     "text": "D₃ = P₃₀ porque 3 × 10 = 30.",
+     "answer": "equiv",
+     "why": "Para traducir un decil a percentil se multiplica por 10."
+    },
+    {
+     "text": "Antes de calcular cualquier posición ordenas los datos de menor a mayor.",
+     "answer": "sueltos",
+     "why": "Toda medida de posición trabaja sobre la lista ordenada."
+    }
+   ]
+  }
+ }
+}
