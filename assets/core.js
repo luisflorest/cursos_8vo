@@ -108,6 +108,12 @@
     });
   }
 
+  /* Respaldo y almacenamiento persistente: se carga junto al núcleo en todas las páginas */
+  try {
+    const me = document.currentScript;
+    if (me && me.src) { const ps = document.createElement("script"); ps.src = me.src.replace(/core\.js(\?.*)?$/, "persist.js"); ps.defer = true; document.head.append(ps); }
+  } catch { /* sin respaldo */ }
+
   window.Core = Object.freeze({ $, $$, el, norm, store, announce, initOnce: true });
   const boot = () => { initTheme(); initComfort(); initReadProgress(); initSearch(); initMisc(); };
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", boot) : boot();
